@@ -74,10 +74,44 @@ class T(unittest.TestCase):
         self.assertIn(str(day), hist["niftybank"])
 
     def test_one_publisher_cannot_fill_the_brief(self):
-        news = [{"id": f"n{i}", "title": "t", "summary": "s", "url": f"https://same.example/{i}"} for i in range(5)]
+        news = [{"id": f"n{i}", "title": "t", "summary": "s", "url": f"https://same.example/{i}", "when": NOW} for i in range(5)]
         st = [{**{k: "x" for k in b.STORY_KEYS}, "source_id": f"n{i}", "model_id": list(b.MODELS)[i], "model_why": "w", "model_apply": "a", "lesson_id": "value"} for i in range(5)]
         bad = b.check_stories({"headline": "h", "thread": "t", "stories": st}, news, {})
         self.assertEqual(len(bad), 1)
+
+    def test_dates_and_number_words_are_allowed(self):
+        src = {"title": "Two banks merge", "summary": "s", "when": dt.datetime(2026, 12, 27, 20, tzinfo=dt.timezone.utc)}
+        self.assertLessEqual({"2", "27", "28", "2026"}, b.allowed_numbers(src))
+        self.assertNotIn("99", b.allowed_numbers(src))
+
+    def run_with(self, change):
+        def ai(url, headers=None, body=None, **k):
+            raw = fake_get(url, headers, body, **k)
+            return change(raw, json.loads(body)["messages"][1]["content"]) if "openrouter" in url else raw
+        fake_get.calls = 5
+        env = {"OPENROUTER_API_KEY": "k", "FINNHUB_API_KEY": "k", "FRED_API_KEY": "k"}
+        with tempfile.TemporaryDirectory() as t, mock.patch.object(b, "DATA", Path(t)), mock.patch.object(b, "get", ai), mock.patch.dict(os.environ, env), mock.patch.object(b.time, "sleep"):
+            b.main()
+            return json.loads((Path(t) / "latest.json").read_text())
+
+    def test_one_bad_story_does_not_stop_the_brief(self):
+        def change(raw, prompt):
+            if "Part 1." in prompt:
+                return raw
+            a = b.parse_json(json.loads(raw)["choices"][0]["message"]["content"]); a["stories"][2]["what"] = "It fell 777%."
+            return json.dumps({"choices": [{"message": {"content": json.dumps(a)}}]}).encode()
+        out = self.run_with(change)
+        self.assertEqual(len(out["stories"]), 4)
+        self.assertNotIn("777", json.dumps(out))
+
+    def test_failed_market_notes_do_not_stop_the_brief(self):
+        out = self.run_with(lambda raw, prompt: b'{"error": {}}' if "Part 1." in prompt else raw)
+        self.assertEqual(len(out["stories"]), 5)
+        self.assertEqual(out["forecasts"], [])
+
+    def test_too_many_bad_stories_stops(self):
+        with self.assertRaises(RuntimeError):
+            self.run_with(lambda raw, prompt: raw.replace(b"12%", b"888%"))
 
     def test_odds(self):
         for r in ({"up": 100, "flat": 0, "down": 0}, {"up": 33, "flat": 33, "down": 33}, {"up": 41, "flat": 29, "down": 30}):

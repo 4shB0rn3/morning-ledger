@@ -323,46 +323,99 @@ def parse_json(text):
     return json.loads(text[text.index("{"):text.rindex("}") + 1])
 
 
+KEY_HELP = {"HTTP 401": "OpenRouter did not accept the key. Check the OPENROUTER_API_KEY secret.",
+            "HTTP 402": "OpenRouter says there is not enough credit. Add credit or raise the key's limit.",
+            "HTTP 403": "OpenRouter refused this key. Check the key's limits and permissions."}
+
+
 def ask_ai(messages):
-    key = os.environ.get("OPENROUTER_API_KEY")
+    key = (os.environ.get("OPENROUTER_API_KEY") or "").strip()
     if not key:
         raise SystemExit("OPENROUTER_API_KEY is not set. Add it in GitHub: Settings, Secrets and variables, Actions.")
     body = {"model": os.environ.get("BRIEF_MODEL") or CFG["model"], "messages": messages, "max_tokens": 16000, "temperature": 0.4,
             "reasoning": {"effort": "low"}, "response_format": {"type": "json_object"}}
-    raw = get("https://openrouter.ai/api/v1/chat/completions", {"Authorization": f"Bearer {key}", "Content-Type": "application/json", "X-Title": "Morning Ledger"},
-              json.dumps(body).encode(), timeout=420)
-    res = json.loads(raw)
-    if "choices" not in res:
-        raise RuntimeError("AI service returned an error: " + str(res.get("error", {}).get("message", "unknown"))[:200])
-    return res["choices"][0]["message"]["content"] or ""
+    try:
+        raw = get("https://openrouter.ai/api/v1/chat/completions", {"Authorization": f"Bearer {key}", "Content-Type": "application/json", "X-Title": "Morning Ledger"},
+                  json.dumps(body).encode(), timeout=420)
+    except RuntimeError as e:
+        if str(e) in KEY_HELP:
+            raise SystemExit(KEY_HELP[str(e)]) from None
+        raise RuntimeError(f"the AI service did not answer ({e})") from None
+    try:
+        return json.loads(raw)["choices"][0]["message"]["content"] or ""
+    except (ValueError, KeyError, IndexError, TypeError):
+        raise RuntimeError("the AI service sent back an error instead of an answer") from None
 
 
-def ask_checked(prompt, check):
-    """Ask, check the answer, and give the AI its mistakes to fix, up to three times."""
-    msgs = [{"role": "system", "content": RULES.format(reader=CFG["reader"])}, {"role": "user", "content": prompt}]
-    problems = []
-    for _ in range(3):
-        text = ask_ai(msgs)
+def ask_checked(prompt, check, rescue=None):
+    """Ask, check the answer, and give the AI its mistakes to fix, up to three times.
+    If mistakes remain, `rescue` may keep the parts that did pass."""
+    first = [{"role": "system", "content": RULES.format(reader=CFG["reader"])}, {"role": "user", "content": prompt}]
+    msgs, problems, best = first, [], None
+    for n in range(1, 4):
+        data = None
         try:
+            text = ask_ai(msgs)
             data = parse_json(text)
             problems = check(data)
+        except RuntimeError as e:
+            problems = [str(e)]
+            print(f"AI try {n}: {e}")
+            time.sleep(10 * n)
+            continue
         except (ValueError, KeyError, TypeError, AttributeError) as e:
             data, problems = None, [f"the answer was not in the required shape ({type(e).__name__}: {e})"]
         if not problems:
+            print(f"AI try {n}: passed the checks")
             return data
-        msgs = msgs[:2] + [{"role": "assistant", "content": text}, {"role": "user", "content": "Fix these problems and return the full JSON again:\n- " + "\n- ".join(problems[:12])}]
-    raise RuntimeError("AI answer failed the checks: " + "; ".join(problems[:4]))
+        print(f"AI try {n}: " + "; ".join(problems))
+        if data is not None and rescue:
+            kept = rescue(data)
+            if kept and (best is None or len(kept["stories"]) > len(best["stories"])):
+                best = kept
+        msgs = first + [{"role": "assistant", "content": text}, {"role": "user", "content": "Fix these problems and return the full JSON again:\n- " + "\n- ".join(problems[:12])}]
+    if best:
+        print(f"Kept the {len(best['stories'])} stories that passed")
+        return best
+    raise RuntimeError("No usable AI answer after three tries: " + "; ".join(problems[:4]))
 
 
 def numbers(t):
     return {x.replace(",", "").rstrip(".") for x in re.findall(r"\d[\d,]*\.?\d*", t)}
 
 
-def check_stories(data, news, prices):
+WORDS = dict(zip("one two three four five six seven eight nine ten eleven twelve".split(), map(str, range(1, 13))))
+
+
+def allowed_numbers(src):
+    """Numbers a story may use: those in its news item, written as digits or words, and the item's own date."""
+    text = src["title"] + " " + src["summary"]
+    out = numbers(text) | {WORDS[w] for w in re.findall(r"[a-z]+", text.lower()) if w in WORDS}
+    when = src["when"]
+    for t in (when, when.astimezone(IST)):
+        out |= {str(t.day), str(t.year)}
+    return out
+
+
+def rescue_stories(data, news, prices):
+    """Keep the stories that pass on their own. Fewer than three is too thin to publish."""
+    kept = []
+    for s in data.get("stories") or []:
+        try:
+            if not check_stories({**data, "stories": kept + [s]}, news, prices, want=None):
+                kept.append(s)
+        except (KeyError, TypeError, AttributeError):
+            continue
+    if len(kept) < 3:
+        return None
+    return {**data, "stories": kept[:5], "headline": kept[0]["title"], "thread": f"{min(len(kept), 5)} stories passed today's checks. Stories that did not pass were left out."}
+
+
+def check_stories(data, news, prices, want=5):
     by = {n["id"]: n for n in news}
     bad, seen, used, sites = [], set(), set(), {}
     price_nums = numbers(json.dumps(prices))
-    if len(data["stories"]) != 5:
+    if want and len(data["stories"]) != want:
         bad.append(f"there must be exactly 5 stories, you gave {len(data['stories'])}")
     if not data.get("headline") or not data.get("thread"):
         bad.append("headline and thread are required")
@@ -382,7 +435,7 @@ def check_stories(data, news, prices):
         used.add(s.get("model_id"))
         if s.get("lesson_id") not in LESSONS:
             bad.append(f"story {i}: lesson_id is not valid")
-        extra = numbers(f"{s.get('title')} {s.get('what')} {s.get('why')}") - numbers(src["title"] + " " + src["summary"]) - price_nums
+        extra = numbers(f"{s.get('title')} {s.get('what')} {s.get('why')}") - allowed_numbers(src) - price_nums
         if extra:
             bad.append(f"story {i}: these numbers are not in its news item, remove them: {', '.join(sorted(extra))}")
     return bad
@@ -429,9 +482,14 @@ def main():
     days = sorted((p.stem for p in (DATA / "days").glob("*.json")), reverse=True)
     recent = [s["title"] for d in days[:3] if d != today.isoformat() for s in load(DATA / "days" / f"{d}.json", {}).get("stories", [])]
     slim = {g: [{k: v for k, v in r.items() if k not in ("line", "id")} for r in rows] for g, rows in prices.items()}
-    st = ask_checked(story_prompt(news, slim, recent), lambda d: check_stories(d, news, slim))
+    st = ask_checked(story_prompt(news, slim, recent), lambda d: check_stories(d, news, slim), lambda d: rescue_stories(d, news, slim))
     wanted = needed_forecasts(forecasts, hist, today)
-    mk = ask_checked(market_prompt(news, slim, wanted), lambda d: check_markets(d, wanted))
+    try:
+        mk = ask_checked(market_prompt(news, slim, wanted), lambda d: check_markets(d, wanted))
+    except RuntimeError as e:  # still publish the stories and prices
+        print(f"::warning::Market notes were left out. {e}")
+        none = {"summary": "No market explanation passed the checks today. The prices are up to date.", "difference": "Not available today.", "drivers": [], "watch": []}
+        mk, wanted = {"markets": {"india": none, "world": none}, "outlook": {}}, []
 
     by = {n["id"]: n for n in news}
     stories = []
@@ -457,5 +515,6 @@ def main():
 if __name__ == "__main__":
     try:
         main()
-    except RuntimeError as e:
-        sys.exit(str(e))
+    except (RuntimeError, SystemExit) as e:
+        print(f"::error title=No new brief::{e}")  # shows the reason on GitHub's summary page
+        sys.exit(1)
