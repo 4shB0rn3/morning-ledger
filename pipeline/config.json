@@ -1,6 +1,6 @@
 {
  "model": "z-ai/glm-5.3-flash",
- "reader": "Works in technology. Wants to learn business, economics and markets from the basics",
+ "reader": "Based in India. Works in technology. Wants to learn business, economics and markets from the basics, and may build a technology or cyber security company.",
  "feeds": [
   {"name": "Economic Times", "url": "https://economictimes.indiatimes.com/rssfeedstopstories.cms"},
   {"name": "Economic Times Markets", "url": "https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms"},
