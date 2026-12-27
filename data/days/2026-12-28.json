@@ -1,25 +1,25 @@
 {
  "version": 1,
  "date": "2026-12-28",
- "generated_at": "2026-12-27T18:52+00:00",
+ "generated_at": "2026-12-27T19:02+00:00",
  "writer": "z-ai/glm-5.3-flash",
- "headline": "Cyberattacks hit banks and telecoms while AI and visa rules reshape Indian tech.",
- "thread": "Technology is under pressure from several directions at once: attackers, AI rivals, visa costs and trade probes. Each story shows a different way the ground shifts under an established business.",
+ "headline": "Cyber incidents hit Indian and Asian finance while AI reshapes Indian IT's outlook",
+ "thread": "Digital systems are now core infrastructure, so a breach at a bank or exchange becomes an economy-level event. Meanwhile the same AI tools attacking systems are also rewriting the economics of the IT services industry that runs them.",
  "stories": [
   {
    "title": "Saraswat Bank pauses digital banking after cyber incident",
-   "what": "Saraswat Bank temporarily switched off its digital and internet banking after a cyber incident on Sunday, December 27. The bank said customer accounts were not affected and services would return once security work is finished.",
-   "why": "The news does not state what the attackers did or how they got in. The bank shut its digital doors as a precaution, which suggests it could not yet rule out further damage.",
-   "gains": "Rivals with stronger security can point to their own record when customers compare banks. Security firms gain demand for their services.",
-   "loses": "Customers lost access to digital banking for a time. The bank loses trust and pays for emergency security work.",
-   "for_you": "A bank that cannot offer digital banking for even a day shows how much modern finance depends on software that must not fail. If you build in fintech or security, incidents like this are the costly problem your product exists to prevent. Buyers pay for reliability, not just features.",
-   "perspective": "A quick shutdown can look like weakness or like responsible caution; both readings are possible. What is unknown is the size of the breach, whether data was taken, and how long services stay down.",
-   "question": "If you ran a bank, would you rather shut services fast and look cautious, or stay online and risk a bigger breach?",
+   "what": "Saraswat Bank suspended its internet banking and digital channels after a cyber incident on Sunday, December 27. The bank says customer accounts were not affected and services return after security work finishes.",
+   "why": "The news does not state the cause of the incident. The bank shut channels as a precaution, which means it judged the risk of staying online higher than the cost of going offline.",
+   "gains": "Security vendors and consultants may see demand as banks harden defences. Rivals can use the episode to advertise their own reliability.",
+   "loses": "Saraswat Bank loses digital revenue and customer trust for the suspension period. Customers who depend on digital payments must switch to branches temporarily.",
+   "for_you": "This is a live case of how a security failure becomes a business failure in minutes. If you build in cyber security, banks and regulated lenders are customers with forced spending, since regulators and customers do not tolerate downtime.",
+   "perspective": "A precautionary shutdown is a defensive choice, not proof of how much was breached; the actual scope is unknown. Watch whether the bank discloses specifics later.",
+   "question": "If your product went down for a precautionary week, would your business survive it, and what would you do before that risk arrives?",
    "region": "India",
    "model": {
-    "id": "longgames",
-    "why": "Banking runs on trust built over repeated dealings, and a single security failure can destroy years of it.",
-    "apply": "First, list what the bank has at stake: deposits, reputation, regulators' patience. Second, ask how a breach affects each of those over many future dealings, not just one day. Third, see that shutting services briefly is a small cost paid to protect a long-term relationship with customers."
+    "id": "inversion",
+    "why": "For security, success is hard to define, but failure modes are clear: breach, downtime, lost trust. Designing backwards from those is more practical.",
+    "apply": "List how a digital bank fails: credentials stolen, systems infected, payment rails broken. For each, note the control that prevents it. Then ask whether the bank could afford each failure, since surviving the worst case sets the minimum standard."
    },
    "lesson": "defence",
    "source": {
@@ -29,19 +29,19 @@
    }
   },
   {
-   "title": "Asia-Pacific ends 2026 on high cyber alert",
-   "what": "Asia ends the year on high alert after a suspected AI-assisted attack hit China's payment sector, and a series of data breaches put millions of people's personal information at risk across the region.",
-   "why": "The report links the alert level to the attack on China's payment sector and the string of breaches. Why attackers are succeeding more often is not stated, though the suspected use of AI in the payment attack is noted.",
-   "gains": "Cyber security vendors and insurers gain demand as companies rush to defend payment systems and customer data.",
-   "loses": "Companies holding breached data face cleanup costs and lost trust. Millions of people face risk to their personal information.",
-   "for_you": "This is the market context for a security startup: attacks are frequent, targets include payment infrastructure, and AI appears on the attacker side too. Defenders who can match AI-assisted attacks have a growing, urgent customer base. That is a costly problem, which is where new companies win.",
-   "perspective": "One suspected AI-assisted attack does not prove AI has changed attack economics across the region; that link is still unproven. What is unknown is whether these breaches share a cause or are separate events.",
-   "question": "If attackers can use AI to scale their work, what does that imply about how many defenders the market will need?",
+   "title": "Asia ends 2026 on high cyber alert",
+   "what": "A suspected AI-assisted attack hit China's payment sector, and a string of data breaches across the region put millions of people's personal information at risk.",
+   "why": "The report does not state why the attacks clustered now. AI tools appear to have lowered the effort needed to run attacks at scale, which expands the number of possible attackers.",
+   "gains": "Cyber security firms, auditors and insurers gain demand as companies respond. Governments gain a reason to push new security rules.",
+   "loses": "Payment firms and any breached company lose money, time and trust. Consumers bear the risk of leaked personal data for years.",
+   "for_you": "If attacks on payment infrastructure are becoming AI-assisted, defence products must also automate. That pushes the market towards tools that detect and respond without waiting for a human, which is the space a technical founder can attack.",
+   "perspective": "AI-assisted is a claim under investigation, not a proven cause. The scale of data exposure across the region is also not yet fully counted.",
+   "question": "Would you build defences against AI-powered attackers, or use AI yourself to make defence cheap enough that scale stops being an advantage for attackers?",
    "region": "World",
    "model": {
     "id": "lollapalooza",
-    "why": "The alert level comes from several forces pushing the same way: an attack on payments plus many breaches plus AI-assisted methods.",
-    "apply": "First, separate the forces: payment-sector attack, multiple breaches, AI involvement. Second, note that each alone would raise concern. Third, see that together they push companies and governments toward the same response, more security spending, which is why the whole region ends the year on alert."
+    "why": "Several forces are pushing one direction together: cheaper AI attack tools, concentrated payment systems, and rich data stores all compound each other.",
+    "apply": "Identify each force separately: attack costs falling, targets concentrating in payments, personal data accumulating. Then see that each force raises the payoff of the others, which explains why alerts rise together rather than one breach at a time."
    },
    "lesson": "problem",
    "source": {
@@ -51,21 +51,43 @@
    }
   },
   {
-   "title": "AI firms now partner with Indian IT they once rattled",
-   "what": "Anthropic's AI tools worried investors in Indian IT companies during 2026. Now Anthropic and OpenAI are working with the industry, which the report values at 315 billion dollars, as the firms help it handle AI's impact on its core business.",
-   "why": "AI can do work that Indian IT firms traditionally sold, such as software services, which is why investors were rattled. Partnering gives the AI firms distribution into a huge client base and gives the IT firms a way to adapt rather than resist.",
-   "gains": "Anthropic and OpenAI gain access to the IT industry's enterprise customers. Indian IT firms gain tools and partnerships to defend their revenue.",
-   "loses": "Parts of the traditional services business that AI can replace lose value. Investors in firms that adapt slowly lose.",
-   "for_you": "This is creative destruction happening in an industry you may join or build in. The incumbents are not dying; they are buying or partnering their way to the new technology. A founder should ask which layer of the AI stack the giants will leave open.",
-   "perspective": "Partnerships can be genuine adaptation or public relations; the revenue impact is not yet shown. What is unknown is how much of the old services work AI actually replaces, and on what timeline.",
-   "question": "Would you rather build a startup that partners with large incumbents, or one that replaces them?",
+   "title": "North Korean hackers use AI and social engineering",
+   "what": "North Korean hackers reportedly used AI and social engineering to compromise computers of at least five workers at the crypto exchange Binance. That followed a $6.3 billion hack this fall that made Binance pause withdrawals for several days.",
+   "why": "Social engineering targets people, not code, because tricking an employee is cheaper than breaking encryption. AI makes fake messages and identities cheaper to produce at volume.",
+   "gains": "Vendors selling employee security training, identity verification and insider-risk tools gain a concrete use case. Exchanges that can prove human-layer defences gain trust.",
+   "loses": "Crypto exchanges lose customer funds and must suspend withdrawals, which drives away users. Compromised employees face personal and legal consequences.",
+   "for_you": "This shows the weakest link in any security product is the human using it. A cyber security company that designs for insider compromise, not just external hacking, solves a problem big buyers have already paid billions to suffer through.",
+   "perspective": "The reports describe alleged methods; independent confirmation of all details is not yet public. The link between the worker compromise and the earlier $6.3 billion loss is not stated in the news.",
+   "question": "When you design a system, do you assume users will be tricked, and what happens to your product when they are?",
+   "region": "World",
+   "model": {
+    "id": "gametheory",
+    "why": "Attackers and defenders choose moves knowing the other adapts; attacking humans wins where machines are strong, so defence must shift to the human layer.",
+    "apply": "Start with the attacker's cheapest move: here, deceiving five workers instead of cracking systems. Predict the defender's countermove, which is better human screening and verification. Expect the attacker to switch again, meaning defence is a repeated game, not a one-time build."
+   },
+   "lesson": "problem",
+   "source": {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "title": "AI now hurts and helps India's $315 billion IT industry",
+   "what": "Anthropic's AI tools rattled investors in Indian IT companies during 2026. Now partnerships with OpenAI and Anthropic are helping the $315 billion industry adjust as AI cuts into its core work.",
+   "why": "AI does coding and support work that Indian IT firms billed for, so investors feared less demand. The firms' response is to partner with the AI makers and sell AI-related services instead of only human hours.",
+   "gains": "OpenAI and Anthropic gain distribution through India's biggest IT firms. Indian IT companies gain a path to new revenue from the same customers.",
+   "loses": "Staff whose billable skills AI replaces face pressure. Firms that fail to reposition lose pricing power and customers.",
+   "for_you": "The same shift that threatens a big industry creates openings for a small firm: AI-era services need people who understand both the tools and the client's operations. Your specific knowledge in security or AI deployment is worth more than generic coding capacity.",
+   "perspective": "Partnerships are announced, not proven; whether AI services revenue fully replaces lost traditional billing is still unknown. Watch quarterly revenue mix rather than headlines.",
+   "question": "If AI removes the billable-hour model, what would you sell that AI cannot deliver on its own?",
    "region": "India",
    "model": {
     "id": "disruption",
-    "why": "AI creates new value while making some old service work worthless, and this story shows both sides arriving together.",
-    "apply": "First, identify what AI makes cheaper: routine software and back-office work. Second, identify what it creates: demand for AI integration, new tools, new partnerships. Third, watch how the 315-billion-dollar industry responds, since incumbents that adopt the new method can survive the destruction of their old one."
+    "why": "Creative destruction explains how one technology cuts old revenue and creates new revenue at the same time, which is exactly this story.",
+    "apply": "Separate what is destroyed: paid hours of routine coding and support. Then what is created: AI integration, governance and security work. Judge each IT firm by whether its new revenue is growing faster than its old revenue is shrinking."
    },
-   "lesson": "money",
+   "lesson": "value",
    "source": {
     "name": "Mint Markets",
     "url": "https://www.livemint.com/market/anthropic-spooked-indian-its-investors-now-it-and-openai-are-part-of-the-fix-as-ai-eats-into-core-business-11798375099915.html",
@@ -73,46 +95,24 @@
    }
   },
   {
-   "title": "H-1B approvals rise even as new applications collapse",
-   "what": "Infosys and TCS saw new H-1B visa approvals jump in the 2026 financial year, while registrations for the next US visa cycle fell over 90 percent after a new fee was imposed on the visa. The report notes one person can be approved more than once in a year.",
-   "why": "The fee raised the cost of putting a new worker on an H-1B visa. That changed company behaviour: approvals for existing cases went through, but few new registrations were filed for the next cycle.",
-   "gains": "Workers already in the US, and firms that hire locally there, gain relative advantage. Companies with existing visa holders keep their approved staff.",
-   "loses": "Indian engineers hoping to work in the US face a costlier path. Indian IT firms lose a cheap way to staff US client work.",
-   "for_you": "A fee changed hiring behaviour overnight, which shows how policy, not just demand, shapes where tech work happens. If onsite delivery gets expensive, more work will be done from India or through local US hiring. That shifts what skills and locations are worth building a career or a company around.",
-   "perspective": "The approval surge may reflect cases filed before the fee, so it may not last. What is unknown is how the firms will replace the lost visa pipeline, and whether costs rise for clients.",
-   "question": "If sending people abroad becomes far more expensive, should Indian IT firms build delivery centres in the US or push more work offshore?",
-   "region": "India",
-   "model": {
-    "id": "incentives",
-    "why": "A new fee is a direct change in rewards and costs, and the collapse in registrations is exactly what changed incentives predict.",
-    "apply": "First, find the changed incentive: each new visa registration now costs more. Second, predict behaviour: companies file fewer new registrations but finish cases already in progress. Third, check the data: approvals rose while registrations fell over 90 percent, which matches the incentive change rather than a change in demand."
-   },
-   "lesson": "unit",
-   "source": {
-    "name": "The Hindu Business",
-    "url": "https://www.thehindu.com/business/infosys-tcs-new-h-1b-approvals-jump-in-fy26-but-registrations-plunge-over-90/article71860084.ece",
-    "date": "2026-12-26"
-   }
-  },
-  {
-   "title": "China finishes US trade probes but delays findings",
-   "what": "China has completed its investigations into United States trade barriers but is holding back the findings, according to Reuters.",
-   "why": "The report does not state why China is delaying. Holding the results gives China the option to use them as leverage in trade talks rather than publish them now.",
-   "gains": "Chinese negotiators gain flexibility and a card to play in future talks with Washington.",
-   "loses": "US exporters to China face continued uncertainty about whether probes will lead to action against them.",
-   "for_you": "Trade policy is a moving input for any tech business with cross-border customers or suppliers. Holding back findings is a negotiating position, not a final outcome, so plans built on today's calm can break quickly. Watch these probes the way you watch a counterparty's next move.",
-   "perspective": "Delay can signal restraint or preparation; the news does not say which. What is unknown is when findings will be released and whether they will bring new tariffs or restrictions.",
-   "question": "If you were a Chinese negotiator, what would you want in exchange for releasing findings that could hurt US exporters?",
+   "title": "A wild 2026 for Indian shares despite a flat year",
+   "what": "The Nifty is down 2.3% in 2026, yet investors went through war, an oil shock, inflation and a sharp market recovery during the year. A market expert outlines four signals to watch for 2027 and sectors with catch-up potential.",
+   "why": "The news does not state why the year was so volatile beyond listing the events. Each event, war, oil and inflation, changes what investors expect for company profits, so prices swung even though the year-end change was small.",
+   "gains": "Investors who stayed calm through the swings and bought during the lows gained from the sharp recovery. Sectors flagged as laggards may attract money looking for catch-up growth.",
+   "loses": "Investors who sold during the drops locked in losses and missed the recovery. Traders who reacted to each headline paid costs without a payoff.",
+   "for_you": "This is a lesson in separating a year's noise from its net result, which you will need when your own company's valuation swings with markets. It also shows funding conditions can change sharply within a single year.",
+   "perspective": "A flat year-end number hides large moves inside the year, so the summary and the experience differ. Whether the four signals for 2027 will work is unknown; they are one expert's view.",
+   "question": "If your startup's valuation fell 30% and recovered within a year, would you change your plans, or ignore the swings?",
    "region": "World",
    "model": {
-    "id": "gametheory",
-    "why": "Each side's best move depends on the other's expected response, and withholding findings is a move made with the other side's reaction in mind.",
-    "apply": "First, identify the players: China and the United States, in ongoing trade talks. Second, see the move: China finishes its probes but keeps the results hidden. Third, reason about the value: the findings are worth more as a threat held in reserve than as news published now, because publishing ends the option to trade them away later."
+    "id": "mrmarket",
+    "why": "Share prices carry the mood of buyers and sellers as well as facts, which is why a year of war, oil shocks and panic can still end nearly flat.",
+    "apply": "Start with the year-end number, Nifty down 2.3%, which looks calm. Then add the path: war, an oil shock, inflation and a sharp recovery, which shows mood swings along the way. Conclude that the ending price tells you little about the risks faced during the year, so judge businesses on cash they produce, not on the path prices took."
    },
-   "lesson": "flows",
+   "lesson": "price",
    "source": {
-    "name": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUpJOFBJNFV2UWtiM3dodmg4RFBiYmE1YTFMNGs1NEp2WjNUZEpILTU0QU94ZnloWjVWXzVybXVFclo1cTgzVzE3cno2Q0NjWFVLSU1aZlowYVpCRU9fcVVyQnBtal9vMUNIdmw3bDBXRzBnM3FjMTd4MlB0TTI2aDZOWWZvQm0tMlA1ekluUlRwWU1WOC1XRTdVbUFYRmY1RWs1N0NrSzlta1U?oc=5",
+    "name": "Economic Times Markets",
+    "url": "https://economictimes.indiatimes.com/markets/stocks/news/flat-market-wild-year-the-lesson-2026-offers-for-2027/articleshow/137074927.cms",
     "date": "2026-12-27"
    }
   }
@@ -467,55 +467,55 @@
  },
  "markets": {
   "india": {
-   "summary": "Indian shares fell on December 24, with the Nifty 50 down 0.96% to 25280.4 and the Nifty IT index down 2.38% to 31582.5, while bank shares were almost unchanged (Nifty Bank -0.02% to 62977.1). A weekly market column says the Nifty lost 448 points in the truncated week as resistance near record highs limited gains.",
-   "difference": "The gap between IT (down 2.38%) and banks (flat) shows the selling was concentrated in technology shares rather than the whole market.",
+   "summary": "On December 24 the Nifty 50 fell 0.96% to 25280.4, with IT stocks hit hardest (Nifty IT down 2.38%) while banks barely moved (Nifty Bank down 0.02%). The rupee was steady at 92.31 per dollar as of December 18. News reports say the Nifty ended a truncated week down 448 points as it struggled near record highs.",
+   "difference": "The gap between IT (down 2.38%) and banks (down 0.02%) shows the selling was concentrated in technology, not broad. Reports link this to investor worry that AI tools from firms like Anthropic are eating into Indian IT companies' core business.",
    "drivers": [
     {
-     "cause": "AI tools eating into Indian IT business",
-     "effect": "News says AI products from Anthropic rattled Indian IT investors, which would weigh most on IT-heavy indexes like Nifty IT.",
+     "cause": "AI disruption worry for Indian IT firms",
+     "effect": "Investors mark down IT stocks like Infosys, whose US-listed shares fell 0.33% on the day",
      "certainty": "likely"
     },
     {
-     "cause": "Crude oil price rise",
-     "effect": "Brent oil rose 11.66% over the week to December 22 amid tanker attacks and Saudi-Houthi hostilities, and oil is listed as a key trigger for Indian markets this week; higher oil raises costs for India, a big oil importer.",
-     "certainty": "possible"
+     "cause": "Nifty facing resistance near record highs after a volatile year",
+     "effect": "Buyers hesitate at high levels, so the index slips in thin holiday-week trading",
+     "certainty": "likely"
     },
     {
-     "cause": "US Fed rate-hike expectations",
-     "effect": "News says Wall Street bets on another Fed rate hike in January, and Fed minutes are a listed trigger for Indian markets; higher US rates can pull foreign money out of Indian shares.",
+     "cause": "Expectations of another US Fed rate hike in January 2027",
+     "effect": "Higher US rates can pull foreign money away from Indian shares and pressure markets",
      "certainty": "possible"
     }
    ],
    "watch": [
-    "US Fed minutes, due in the final trading week of 2026 per market previews",
-    "India's IIP industrial output data, listed as a key trigger for the final trading week of 2026",
+    "US Fed minutes due in the final week of 2026, named by market reports as a key trigger for Indian shares",
+    "India's IIP industrial output data and monthly auto sales, listed as upcoming triggers",
     "YES Bank board meeting on December 30 to consider a fundraising proposal"
    ]
   },
   "world": {
-   "summary": "US stocks rose on December 24, with the S&P 500 up 0.71% to 7430.93 and the Nasdaq up 0.63% to 25187.15, and news says Wall Street posted a second straight weekly gain. Brent oil was at 93.05 dollars on December 22, up 11.66% over the week, and the US 10-year interest rate stood at 5.02% on December 22.",
-   "difference": "Stocks climbed even as oil jumped sharply and interest rates edged higher, so the oil shock did not stop the equity rally this week.",
+   "summary": "US stocks rose on December 24, with the S&P 500 up 0.71% to 7430.93 and the Nasdaq up 0.63%, capping a second straight weekly gain. Brent oil was at $93.05 on December 22, up 11.66% over its week, and the US 10-year interest rate stood at 5.02%. Cybersecurity stocks Palo Alto Networks (+0.88%) and CrowdStrike (+1.00%) also rose.",
+   "difference": "Stocks climbed while the fear gauge (a measure of expected market swings) hit its lowest level since September, pointing to calm, risk-taking conditions into year end. Oil's sharp weekly jump stands apart, tied to tanker attacks and Saudi-Houthi hostilities that pushed most Gulf markets down.",
    "drivers": [
     {
-     "cause": "Middle East tanker attacks and Saudi-Houthi hostilities",
-     "effect": "News directly links Gulf market falls to tanker attacks and hostilities, and oil rose 11.66% over the week to December 22, pushing up energy costs.",
+     "cause": "Investor bets on a year-end rally and optimism before Fed minutes",
+     "effect": "Steady buying lifts US indexes for a second straight week",
      "certainty": "likely"
     },
     {
-     "cause": "Bets on a January Fed rate hike",
-     "effect": "News says investors bet on another rate hike and await Fed minutes; rate-hike expectations support higher bond yields (10-year at 5.02% on December 22) but can pressure stock valuations.",
+     "cause": "Expectations of another Fed rate hike in January 2027",
+     "effect": "Keeps the 10-year rate high at 5.02%, which can limit how far stocks run",
      "certainty": "possible"
     },
     {
-     "cause": "Year-end rally hopes after two green weeks",
-     "effect": "News says US stocks ended a second straight week higher and investors watch whether the rally extends, which supports continued buying.",
-     "certainty": "possible"
+     "cause": "Tanker attacks and Saudi-Houthi hostilities in the Gulf",
+     "effect": "Pushes oil up 11.66% in a week and weighs on Gulf stock markets",
+     "certainty": "likely"
     }
    ],
    "watch": [
-    "US Fed minutes, which investors eye to close out the year",
-    "Further tanker attacks or Saudi-Houthi hostilities affecting oil prices",
-    "Whether the S&P 500 extends its weekly gains into the final week of 2026"
+    "US Fed minutes, the named focus for Wall Street in the final week of 2026",
+    "Further tanker attacks or escalation around Saudi-Houthi hostilities affecting oil prices",
+    "Whether the S&P 500's weekly winning streak extends through year-end trading"
    ]
   }
  }
