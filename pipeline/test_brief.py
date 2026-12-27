@@ -10,7 +10,7 @@ TOPICS = ["RBI raises repo rate sharply", "Palo Alto purchases startup Terra", "
 
 
 def feed():
-    items = "".join(f"<item><title>{t} 12%</title><link>https://example.com/{i}</link><description>&lt;b&gt;Detail&lt;/b&gt; on {t}</description><pubDate>{NOW.strftime('%a, %d %b %Y %H:%M:%S +0000')}</pubDate></item>" for i, t in enumerate(TOPICS))
+    items = "".join(f"<item><title>{t} 12%</title><link>https://site{i // 2}.example/{i}</link><description>&lt;b&gt;Detail&lt;/b&gt; on {t}</description><pubDate>{NOW.strftime('%a, %d %b %Y %H:%M:%S +0000')}</pubDate></item>" for i, t in enumerate(TOPICS))
     return f"<rss><channel>{items}</channel></rss>".encode()
 
 
@@ -65,6 +65,19 @@ class T(unittest.TestCase):
         for v, want in ((103, "up"), (101, "flat"), (97, "down")):
             a = [dict(f)]; b.resolve(a, {"x": {"2026-01-09": 50, "2026-01-12": v}}, d(2026, 1, 13)); self.assertEqual(a[0]["result"]["outcome"], want)
         a = [dict(f)]; b.resolve(a, {}, d(2026, 1, 25)); self.assertEqual(a[0]["result"]["outcome"], "void")
+
+    def test_partly_filled_day_is_fetched_again(self):
+        day = dt.date(2026, 12, 24)
+        hist = {"nifty50": {str(day): 25280.4}}
+        with mock.patch.object(b, "get", fake_get), mock.patch.dict(os.environ, {}, clear=True):
+            b.fetch_prices(hist, day, {})
+        self.assertIn(str(day), hist["niftybank"])
+
+    def test_one_publisher_cannot_fill_the_brief(self):
+        news = [{"id": f"n{i}", "title": "t", "summary": "s", "url": f"https://same.example/{i}"} for i in range(5)]
+        st = [{**{k: "x" for k in b.STORY_KEYS}, "source_id": f"n{i}", "model_id": list(b.MODELS)[i], "model_why": "w", "model_apply": "a", "lesson_id": "value"} for i in range(5)]
+        bad = b.check_stories({"headline": "h", "thread": "t", "stories": st}, news, {})
+        self.assertEqual(len(bad), 1)
 
     def test_odds(self):
         for r in ({"up": 100, "flat": 0, "down": 0}, {"up": 33, "flat": 33, "down": 33}, {"up": 41, "flat": 29, "down": 30}):
