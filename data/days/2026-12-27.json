@@ -1,0 +1,203 @@
+{
+ "version": 1,
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T14:00+00:00",
+ "writer": "Claude",
+ "headline": "Costly money is back as the main worry, and India feels it more than the US this week.",
+ "thread": "Three of these stories, on the RBI, Indian shares and gold lenders, are about money costing more or the security behind loans being worth less. The Palo Alto story shows the other side, because companies with plenty of cash can keep buying while others wait.",
+ "stories": [
+  {
+   "region": "World",
+   "title": "Palo Alto Networks agrees to buy its tenth company this year",
+   "what": "Palo Alto Networks said on 23 December that it plans to buy Terra Security, an Israeli startup that uses AI to test systems for weaknesses. It is the company's fifth deal in December. The price was not disclosed, though media reports estimate about $500 million to $550 million.",
+   "why": "The company says attackers now use AI tools that act on their own, so customers need testing that is just as fast. Terra's product will go into its existing Cortex platform.",
+   "gains": "Terra's founders and investors get paid. Palo Alto gets a working product sooner than building one, and its sales team has one more thing to offer existing customers.",
+   "loses": "Small companies selling only AI-based security testing. They now compete with a giant that can include the same feature in a larger package.",
+   "for_you": "Security buyers often prefer fewer suppliers, so a single feature is hard to defend as a company. It can still be a good thing to build if you plan from the start to be bought, or to grow into something wider. Decide which of the two you are building, because each needs different choices.",
+   "perspective": "Read each purchase as a list of what big companies could not build fast enough. What is still unknown is whether ten purchases in one year can be joined into one product that works well.",
+   "question": "If you built a security product today, which big company would find it easier to buy you than to copy you, and why?",
+   "model": {
+    "id": "moat",
+    "why": "A buyer this large is adding products so that customers have fewer reasons to leave. That is an attempt to widen its protection from rivals.",
+    "apply": "First, ask what stops a customer leaving: many tools in one place, one contract, and staff trained on them. Next, ask if Terra strengthens that: yes, if testing results feed the other tools. Last, ask what could break it: customers finding that ten joined products work worse than two good separate ones."
+   },
+   "lesson": "bundling",
+   "source": {
+    "name": "SDxCentral",
+    "url": "https://www.sdxcentral.com/news/palo-alto-networks-2026-acquisition-frenzy-hits-double-digits/",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "region": "India",
+   "title": "RBI explains why it raised its main rate to 6%",
+   "what": "The Reserve Bank of India's December bulletin, released on 24 December, set out its reasons for raising the repo rate by half a percentage point to 6%. The repo rate is what the RBI charges banks for short loans, and it affects most other loans in the country.",
+   "why": "Retail inflation reached 6.09% in October, above the RBI's upper limit, and price rises had spread across many goods. A higher rate makes borrowing cost more, which slows spending and takes pressure off prices.",
+   "gains": "People with savings, once banks raise deposit rates. Companies with cash and little debt also gain, because rivals who depend on loans now pay more.",
+   "loses": "Home buyers and businesses with loans whose rate changes. Startups lose too, because investors can earn more from safer choices.",
+   "for_you": "Raising money gets harder when safe investments pay more. A company that earns early from paying customers is less exposed than one that needs new funding every year. For a cyber security founder, starting with paid services can buy time to build a product.",
+   "perspective": "The RBI also raised its growth forecast for the year to 7.5%, so this is not a weak economy. The open question is whether prices cool before higher loan costs slow that growth.",
+   "question": "Would you rather start a company when money is cheap and rivals are many, or when money is costly and rivals are few?",
+   "model": {
+    "id": "machine",
+    "why": "A rate change does not act once. It passes through the economy in steps, and each step affects a different group.",
+    "apply": "Follow the chain: the RBI charges banks more, so banks charge borrowers more. Borrowers then spend less, so shops sell less and raise prices more slowly. At each step, ask who is hit first and how long it takes. Loans change within months, while prices usually take longer."
+   },
+   "lesson": "centralbank",
+   "source": {
+    "name": "Indian Masterminds",
+    "url": "https://indianmasterminds.com/news/rbi-bulletin-december-2026-inflation-global-liquidity-indian-economy-261193/",
+    "date": "2026-12-24"
+   }
+  },
+  {
+   "region": "India",
+   "title": "Indian shares fall almost 1% on worries about US interest rates",
+   "what": "On 24 December the Nifty 50, which tracks 50 large Indian companies, fell 245.60 points, or 0.96%, to 25,280.40. The Sensex lost 786 points. Technology, consumer goods and car companies fell most, while banks held up better.",
+   "why": "US inflation came in higher than expected, so investors think the US central bank may keep rates high or raise them. When safe US investments pay more, some money leaves markets like India. Costly oil added to the worry, because India imports most of its oil.",
+   "gains": "Investors holding US bonds bought at the new, higher rates. Indian exporters may also gain if the rupee weakens, because they earn in dollars.",
+   "loses": "Indian IT companies, whose biggest customers are in the US and may cut spending. Companies that import fuel or parts also lose.",
+   "for_you": "Much of India's technology and security services work is paid for by US clients. When those clients expect costly money, they review budgets, and outside contracts are an early place to look. If you build a company, count how much income depends on one country.",
+   "perspective": "The cause named in reports came from outside India, so one day's fall says little about Indian companies. Trading was also thin before the holiday, and fewer trades can make price moves bigger.",
+   "question": "What changed on 24 December: the real worth of these companies, or only what people would pay that day?",
+   "model": {
+    "id": "mrmarket",
+    "why": "Prices moved almost 1% in a day, though little changed inside most of the companies. That is the gap between price and value this model describes.",
+    "apply": "Take one company that fell. Ask if its customers, costs or debts changed that day. If not, the price moved because of mood or because future money is now worth less. The second reason is real, so work out which one applies before calling the fall a mistake."
+   },
+   "lesson": "flows",
+   "source": {
+    "name": "BTIN",
+    "url": "https://www.btin.co.in/sensex-nifty-market-close-december-24-2026-christmas-125003",
+    "date": "2026-12-24"
+   }
+  },
+  {
+   "region": "World",
+   "title": "US shares rise as Washington and Beijing extend their trade truce",
+   "what": "The S&P 500, which tracks about 500 large US companies, rose 0.71% to 7,430.93 on 24 December, its highest close since 13 November. The US and China had extended their trade truce by six months. Chip company shares fell 0.90% as a group on the same day.",
+   "why": "The truce lowers the chance of new trade taxes in the next few months, so companies can plan with more confidence. Chip makers missed out because President Trump said he would sign a bill on chip exports.",
+   "gains": "Large technology companies that make or sell products in both countries. Businesses that import parts also gain time to plan.",
+   "loses": "Chip companies that sell to China, if the export bill limits those sales.",
+   "for_you": "Government rules now shape technology markets as much as customers do. Security products are especially affected, because governments care who supplies them. Before choosing a market, check whether politics could close it.",
+   "perspective": "A truce delays a conflict and does not settle it. India fell and the US rose on the same day, which shows there is no single 'market' reacting to one piece of news.",
+   "question": "If the truce ends in six months, which companies will wish they had used this time differently?",
+   "model": {
+    "id": "gametheory",
+    "why": "Two sides are each choosing a move while watching the other. Neither result depends on one country alone.",
+    "apply": "List what each side wants: the US wants to limit China's access to advanced chips, and China wants to keep its trade and its technology growing. Next, ask why both prefer a pause: a full conflict costs both of them now. Then ask what would end it: one side deciding that waiting helps the other more."
+   },
+   "lesson": "price",
+   "source": {
+    "name": "NGlobe News",
+    "url": "https://nglobenews.com/en/article/us-wall-street-christmas-eve-close-higher-trade-truce-2026-12-24",
+    "date": "2026-12-24"
+   }
+  },
+  {
+   "region": "India",
+   "title": "Gold lenders come under pressure as gold prices fall",
+   "what": "IIFL Finance, which lends money against gold jewellery, has paused auctions of jewellery that borrowers left as security. The RBI is reported to be considering temporary relief for lenders like it. This is based on reports, not on an RBI announcement.",
+   "why": "These companies lend a share of the gold's value and keep the gold until the loan is repaid. When gold falls, that security is worth less. Selling a lot of it at once can bring in less money and push prices lower.",
+   "gains": "Borrowers may get more time to repay. Lenders who gave out smaller loans against each piece of gold are safer than the rest.",
+   "loses": "Lenders who offered the largest loans for the same gold. Families could also lose jewellery worth more to them than the loan.",
+   "for_you": "Every company has one assumption that hurts most if it is wrong. For these lenders it was the price of gold. In a security company it could be one large client or one supplier's platform. Find yours early and limit how much rests on it.",
+   "perspective": "The RBI has said that falling gold prices are not a danger to the banking system as a whole. That leaves open how badly individual lenders are hurt, which their next results should show.",
+   "question": "Which single assumption, if wrong, would hurt your own plans the most?",
+   "model": {
+    "id": "margin",
+    "why": "Lending against gold depends on a gap between the loan and the gold's value. This story is about what happens when that gap gets thin.",
+    "apply": "Suppose gold is worth 100 and the lender gives 60. The price can fall a long way before the lender loses. If it gives 80, a much smaller fall causes trouble. The same fall in gold hurts one lender and not the other, and the difference was decided on the day of the loan."
+   },
+   "lesson": "cause",
+   "source": {
+    "name": "India IPO",
+    "url": "https://www.indiaipo.in/daily-reporter/india-ipo-daily-market-ipo-updates-26th-december-2026",
+    "date": "2026-12-26"
+   }
+  }
+ ],
+ "prices": {
+  "india": [
+   {
+    "id": "nifty50",
+    "name": "Nifty 50",
+    "value": 25280.4,
+    "unit": "",
+    "asof": "2026-12-24",
+    "day": -0.96,
+    "week": null,
+    "month": null,
+    "line": [
+     25526.0,
+     25280.4
+    ]
+   }
+  ],
+  "world": [
+   {
+    "id": "sp500",
+    "name": "S&P 500",
+    "value": 7430.93,
+    "unit": "",
+    "asof": "2026-12-24",
+    "day": 0.71,
+    "week": null,
+    "month": null,
+    "line": [
+     7378.44,
+     7430.93
+    ]
+   }
+  ]
+ },
+ "markets": {
+  "india": {
+   "summary": "The Nifty 50 fell 0.96% on Thursday 24 December, its last trading day before Christmas. Reports called it the worst week in two months.",
+   "difference": "The day before, the market had risen slightly. High US inflation changed what investors expect from US interest rates.",
+   "drivers": [
+    {
+     "cause": "US interest rate worries",
+     "effect": "Safe US investments look better, so some money leaves India.",
+     "certainty": "likely"
+    },
+    {
+     "cause": "Costly oil",
+     "effect": "India pays more for imports, which raises prices and weakens the rupee.",
+     "certainty": "likely"
+    },
+    {
+     "cause": "Few people trading before the holiday",
+     "effect": "With fewer buyers, the same amount of selling moves prices further.",
+     "certainty": "possible"
+    }
+   ],
+   "watch": [
+    "Whether foreign investors return when markets reopen on Monday 28 December",
+    "The price of oil",
+    "The next Indian inflation figure, due in January"
+   ]
+  },
+  "world": {
+   "summary": "The S&P 500 rose 0.71% to its highest close since mid November, and all eleven industry groups gained. Chip shares fell on the same day.",
+   "difference": "The US and China extended their trade truce by six months. That removed one near-term worry after a sharp fall earlier in December.",
+   "drivers": [
+    {
+     "cause": "Trade truce extended",
+     "effect": "Companies face less risk of sudden trade taxes, so future profits look safer.",
+     "certainty": "likely"
+    },
+    {
+     "cause": "Bill limiting chip exports",
+     "effect": "Some chip makers could lose sales to China, which held that group back.",
+     "certainty": "likely"
+    }
+   ],
+   "watch": [
+    "Whether the chip export bill is signed",
+    "How China responds",
+    "The next US inflation report, due in January"
+   ]
+  }
+ }
+}

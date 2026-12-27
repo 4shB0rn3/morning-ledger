@@ -1,0 +1,406 @@
+{
+ "models": [
+  {
+   "id": "moat",
+   "name": "Moat",
+   "who": "Buffett",
+   "idea": "Good profits attract rivals. A moat is whatever stops rivals from copying a business and competing those profits away, such as a trusted brand, lower costs, or customers who find it painful to leave.",
+   "use": "Ask: if a rival had plenty of money and five years, what would still stop them?",
+   "trap": "A popular product is not a moat. Popularity can be copied."
+  },
+  {
+   "id": "circle",
+   "name": "Circle of competence",
+   "who": "Buffett",
+   "idea": "You make better decisions in areas where you know what causes what. The size of that area matters less than knowing where it ends.",
+   "use": "Before judging a story, say whether you could explain how the business makes money. If not, mark it as a topic to learn, not to act on.",
+   "trap": "Reading about something often feels the same as understanding it."
+  },
+  {
+   "id": "margin",
+   "name": "Margin of safety",
+   "who": "Buffett, from Benjamin Graham",
+   "idea": "Every estimate can be wrong. So leave a gap between what you think something is worth and what you pay, or between what you can survive and what you expect.",
+   "use": "Ask: if my estimate is off by a third, am I still all right?",
+   "trap": "Using a big safety gap as an excuse for lazy thinking about the estimate itself."
+  },
+  {
+   "id": "pricing",
+   "name": "Pricing power",
+   "who": "Buffett",
+   "idea": "If a business can raise prices and customers stay, those customers value it more than they pay. If they leave at once, the business has little that is special.",
+   "use": "When costs rise in a story, ask who can pass the cost on and who has to absorb it.",
+   "trap": "A price rise can look fine for months before customers slowly leave."
+  },
+  {
+   "id": "mrmarket",
+   "name": "Mr Market",
+   "who": "Buffett, from Benjamin Graham",
+   "idea": "A share price is just the latest deal between a buyer and a seller. It carries their mood as well as facts, so price and value can drift apart.",
+   "use": "Separate two questions: did the business change today, or did only the price change?",
+   "trap": "Assuming the crowd is always wrong. Often the price moved for a good reason."
+  },
+  {
+   "id": "owner",
+   "name": "Think like an owner",
+   "who": "Buffett",
+   "idea": "A share is a small part of a real business. Its long-run worth comes from the cash the business can produce for its owners.",
+   "use": "Ask: would I want to own all of this business if I could not sell it for ten years?",
+   "trap": "Admiring a company without checking whether its owners earn anything."
+  },
+  {
+   "id": "inversion",
+   "name": "Inversion",
+   "who": "Munger",
+   "idea": "It is often easier to see what causes failure than what causes success. Work out how something would fail, then avoid those things.",
+   "use": "Take the plan in the story and write three ways it dies.",
+   "trap": "Listing dangers and then doing nothing. The point is to remove them."
+  },
+  {
+   "id": "incentives",
+   "name": "Incentives",
+   "who": "Munger",
+   "idea": "People tend to do more of what they are rewarded for. To predict behaviour, look at who gets paid, promoted or praised for what.",
+   "use": "For each side in the story, ask what they gain if people believe them.",
+   "trap": "Assuming everyone is driven only by money. Status, fear and pride also count."
+  },
+  {
+   "id": "opportunity",
+   "name": "Opportunity cost",
+   "who": "Munger",
+   "idea": "Money and time spent on one thing cannot be spent on another. The true cost of a choice is the best thing you gave up.",
+   "use": "Ask what else the company could have done with the same money.",
+   "trap": "Comparing a choice with doing nothing, not with the next best choice."
+  },
+  {
+   "id": "lollapalooza",
+   "name": "Several forces at once",
+   "who": "Munger",
+   "idea": "Big outcomes often come from several forces pushing the same way together. Each looks small alone, but they can strengthen each other.",
+   "use": "List every force in the story and note which ones push in the same direction.",
+   "trap": "Settling on one neat cause because it makes a better story."
+  },
+  {
+   "id": "socialproof",
+   "name": "Following the crowd",
+   "who": "Munger",
+   "idea": "When people are unsure, they copy others. That saves effort, but a crowd of people copying each other holds very little real information.",
+   "use": "Ask how many of the people involved checked for themselves.",
+   "trap": "Going against the crowd just to be different."
+  },
+  {
+   "id": "leverage",
+   "name": "Leverage",
+   "who": "Naval",
+   "idea": "Output can grow without more hours when something multiplies your effort: people, money, code or media. Code and media can be copied at almost no cost.",
+   "use": "Ask what in this business works while everyone sleeps.",
+   "trap": "Leverage multiplies bad judgement too."
+  },
+  {
+   "id": "specific",
+   "name": "Specific knowledge",
+   "who": "Naval",
+   "idea": "Some skill comes from your own curiosity and experience and is hard to teach in a class. It is hard to replace, so it is paid well.",
+   "use": "Ask what this story lets you see that someone outside your field would miss.",
+   "trap": "Waiting to feel unique. It usually grows from years of following real interest."
+  },
+  {
+   "id": "longgames",
+   "name": "Long-term games",
+   "who": "Naval",
+   "idea": "Trust grows with repeated dealings. When people expect to meet again, cheating costs them more than it gains.",
+   "use": "Ask whether each side expects to deal with the other again.",
+   "trap": "Staying in a bad partnership only because it has lasted long."
+  },
+  {
+   "id": "accountability",
+   "name": "Accountability",
+   "who": "Naval",
+   "idea": "People who put their own name on results get more of the credit, and more of the blame. Taking that risk is part of what earns trust and ownership.",
+   "use": "Ask who personally loses if this goes wrong. If nobody does, be careful.",
+   "trap": "Taking public risk before you can survive a public mistake."
+  },
+  {
+   "id": "debtcycle",
+   "name": "Debt cycle",
+   "who": "Dalio",
+   "idea": "Borrowing lets people spend more now and forces them to spend less later. When many borrow together, the economy speeds up, then slows when repayment bites.",
+   "use": "Ask whether the growth in the story comes from earning more or from borrowing more.",
+   "trap": "Thinking you can time the turn. Knowing the cycle exists does not give you its date."
+  },
+  {
+   "id": "machine",
+   "name": "Economy as a machine",
+   "who": "Dalio",
+   "idea": "An economy is many simple transactions added together. One person's spending is another person's income, so changes travel in chains.",
+   "use": "Draw the chain: this changed, so that changed, so who is affected next?",
+   "trap": "A neat chain can still be wrong. Check each link."
+  },
+  {
+   "id": "diversify",
+   "name": "Uncorrelated bets",
+   "who": "Dalio",
+   "idea": "If your bets all depend on the same thing, one event can hurt them all. Bets that move for different reasons protect each other.",
+   "use": "Ask what single event would hurt everything here at once.",
+   "trap": "Owning many things that are really the same bet."
+  },
+  {
+   "id": "reflection",
+   "name": "Pain plus reflection",
+   "who": "Dalio",
+   "idea": "A mistake shows you where your picture of the world is wrong. It only helps if you write down what you believed and why it failed.",
+   "use": "Compare what people expected before this event with what happened.",
+   "trap": "Blaming luck every time, or blaming yourself every time."
+  },
+  {
+   "id": "believability",
+   "name": "Weigh opinions by record",
+   "who": "Dalio",
+   "idea": "Opinions are not equally useful. Give more weight to people who have done the thing repeatedly and can explain why it worked.",
+   "use": "For each expert quoted, ask what they have got right before.",
+   "trap": "Mistaking confidence or fame for a record."
+  },
+  {
+   "id": "secondorder",
+   "name": "Second-order thinking",
+   "who": "Howard Marks",
+   "idea": "Every action has a result, and that result has results. Most people stop at the first one, so the first one is usually already known and priced in.",
+   "use": "Ask 'and then what?' three times.",
+   "trap": "Going so many steps ahead that you are only guessing."
+  },
+  {
+   "id": "supplydemand",
+   "name": "Supply and demand",
+   "who": "Economics",
+   "idea": "Price rises when buyers want more than sellers have, and falls when the opposite is true. A price change means at least one side moved.",
+   "use": "Ask which side moved: the buyers or the sellers?",
+   "trap": "Explaining every price with demand and forgetting supply."
+  },
+  {
+   "id": "network",
+   "name": "Network effects",
+   "who": "Economics",
+   "idea": "Some products become more useful as more people use them. That pulls in more users and makes it hard for a smaller rival to catch up.",
+   "use": "Ask whether the next user makes the product better for existing users.",
+   "trap": "Calling any fast growth a network effect."
+  },
+  {
+   "id": "switching",
+   "name": "Switching costs",
+   "who": "Economics",
+   "idea": "Customers stay when leaving costs time, money or risk, even if a rival is slightly better.",
+   "use": "Ask what a customer would have to redo to leave.",
+   "trap": "Customers who feel trapped leave together when a real way out appears."
+  },
+  {
+   "id": "disruption",
+   "name": "Creative destruction",
+   "who": "Joseph Schumpeter",
+   "idea": "New ways of doing things create value and make old ways worthless at the same time. Growth and loss arrive together.",
+   "use": "Ask what this new thing makes unnecessary.",
+   "trap": "Assuming new always wins quickly. Old systems can last for decades."
+  },
+  {
+   "id": "gametheory",
+   "name": "Game theory",
+   "who": "John von Neumann and Oskar Morgenstern",
+   "idea": "Your best move depends on what others will do, and they are thinking about you too.",
+   "use": "List the players, what each wants, and how each will answer the other's move.",
+   "trap": "Assuming the other side is fully rational or has the same information."
+  }
+ ],
+ "lessons": [
+  {
+   "id": "value",
+   "group": "Start here",
+   "title": "What a business really does",
+   "body": "A business takes in things that cost money, does something useful to them, and sells the result for more. If customers would not pay more than it costs to make, there is no business, however clever the product is.",
+   "practice": "Pick one company from today's stories and finish this sentence: people pay it because...",
+   "model": "owner"
+  },
+  {
+   "id": "profit",
+   "group": "Start here",
+   "title": "Revenue, profit and cash are different",
+   "body": "Revenue is everything customers were billed. Profit is what remains after costs. Cash is what is actually in the bank. A company can show a profit and still run out of cash, because customers may pay months later while salaries are due now.",
+   "practice": "Find whether a company in the news is praised for revenue, profit or cash. They are not the same praise.",
+   "model": "owner"
+  },
+  {
+   "id": "margins",
+   "group": "Start here",
+   "title": "Profit margins show the shape of a business",
+   "body": "Gross margin is what is left from each sale after the direct cost of making it. Software usually keeps most of it, because one more copy costs little. Services keep less, because each new customer needs more staff time.",
+   "practice": "Ask of any cyber company: does the next customer need more people, or just more computing?",
+   "model": "leverage"
+  },
+  {
+   "id": "unit",
+   "group": "Start here",
+   "title": "Does one customer make money?",
+   "body": "Before asking whether a company can grow, ask whether one customer is worth having. Compare what it costs to win a customer with the profit that customer brings before leaving. If one customer loses money, a million lose more.",
+   "practice": "Guess both numbers for a product you use. Notice which one is harder to guess.",
+   "model": "incentives"
+  },
+  {
+   "id": "annual",
+   "group": "Start here",
+   "title": "How to read an annual report",
+   "body": "Read it in this order: what the company sells, what it says could go wrong, how sales and cash changed over five years, and how much it owes. Leave the chairman's letter for last, so the story does not colour the numbers.",
+   "practice": "Open one listed company's report and read only the section on risks.",
+   "model": "inversion"
+  },
+  {
+   "id": "statements",
+   "group": "Start here",
+   "title": "The three statements",
+   "body": "The income statement covers a period and shows profit. The balance sheet is one moment in time and shows what is owned and owed. The cash flow statement shows money moving in and out. Read together, they make it harder to hide a problem in one of them.",
+   "practice": "Check whether profit and cash from operations move in the same direction.",
+   "model": "machine"
+  },
+  {
+   "id": "money",
+   "group": "How economies work",
+   "title": "Where growth comes from",
+   "body": "An economy grows when people produce more. That needs more workers, better tools or better methods. Over long periods better methods matter most, because worker numbers and tools run into limits.",
+   "practice": "For one story today, decide if it adds workers, tools or better methods.",
+   "model": "machine"
+  },
+  {
+   "id": "inflation",
+   "group": "How economies work",
+   "title": "What inflation is",
+   "body": "Inflation means prices in general are rising, so each rupee buys less. It happens when spending grows faster than the supply of things to buy, or when a key cost such as energy jumps. It hurts people holding cash and helps people with fixed debts.",
+   "practice": "Name one business that can raise prices with inflation and one that cannot.",
+   "model": "pricing"
+  },
+  {
+   "id": "rates",
+   "group": "How economies work",
+   "title": "Why interest rates matter so much",
+   "body": "An interest rate is the price of using money now and paying later. When it rises, loans cost more, people spend less, and future profits are worth less today. That is why shares of young, fast-growing companies often fall most.",
+   "practice": "Ask how today's biggest story would change if borrowing cost twice as much.",
+   "model": "debtcycle"
+  },
+  {
+   "id": "centralbank",
+   "group": "How economies work",
+   "title": "What the RBI and the Fed do",
+   "body": "A central bank sets the short-term price of money. It raises that price to slow inflation and cuts it to support growth. It usually cannot do both at once, so watch which problem it says is worse.",
+   "practice": "Read one central bank statement and find the single word that shows its main worry.",
+   "model": "incentives"
+  },
+  {
+   "id": "currency",
+   "group": "How economies work",
+   "title": "Why the rupee moves",
+   "body": "A currency's price depends on who needs it. Money coming in from exports and investors supports the rupee. Paying for imports, especially oil, pushes it down. A weaker rupee helps firms that earn in dollars and hurts firms that buy in dollars.",
+   "practice": "Sort three Indian companies by whether they earn or spend in dollars.",
+   "model": "supplydemand"
+  },
+  {
+   "id": "flows",
+   "group": "How economies work",
+   "title": "Why US news moves Indian shares",
+   "body": "Large investors choose between countries. If safe US bonds pay more, some money leaves riskier markets, including India, even if nothing changed in Indian companies.",
+   "practice": "On the next fall, check whether the cause was in India or outside it.",
+   "model": "mrmarket"
+  },
+  {
+   "id": "price",
+   "group": "How markets work",
+   "title": "What a share price tells you",
+   "body": "A price holds what buyers and sellers together expect. Good news can push a price down if people expected even better. What matters is the gap between what was expected and what happened.",
+   "practice": "When a company reports good results and falls, write what people must have expected.",
+   "model": "mrmarket"
+  },
+  {
+   "id": "valuation",
+   "group": "How markets work",
+   "title": "Cheap and expensive",
+   "body": "The price-to-earnings ratio is the share price divided by one year of profit per share. It shows how many years of today's profit you are paying for. A high number means people expect growth. It is only wrong if the growth does not come.",
+   "practice": "Compare two companies in the same industry and explain why one has the higher number.",
+   "model": "margin"
+  },
+  {
+   "id": "indices",
+   "group": "How markets work",
+   "title": "What an index hides",
+   "body": "The Nifty 50 and S&P 500 give more weight to bigger companies. A few giants can lift the whole index while most shares fall. So the index and the typical share can tell different stories.",
+   "practice": "Next time an index rises, check how many of its shares rose.",
+   "model": "diversify"
+  },
+  {
+   "id": "cause",
+   "group": "How markets work",
+   "title": "Be careful with 'markets fell because'",
+   "body": "News needs a reason every day, so one is always given. Often several things happened and nobody can prove which mattered. A stated cause is a guess until you see it repeat.",
+   "practice": "For today's market move, write a second possible cause.",
+   "model": "lollapalooza"
+  },
+  {
+   "id": "odds",
+   "group": "How markets work",
+   "title": "Think in odds",
+   "body": "Nobody knows the next 30 days. What you can do is give each outcome a chance, then check over many guesses whether your 70% calls come true about 70% of the time.",
+   "practice": "Make your guesses in Outlook before you see the AI's odds.",
+   "model": "reflection"
+  },
+  {
+   "id": "problem",
+   "group": "Building a company",
+   "title": "Start from a costly problem",
+   "body": "Customers pay to remove pain or to gain something. A strong start is a problem that is frequent, expensive, and badly solved now. If people have built messy workarounds, the pain is real.",
+   "practice": "List three workarounds you have seen people use at work.",
+   "model": "specific"
+  },
+  {
+   "id": "buyer",
+   "group": "Building a company",
+   "title": "The user and the buyer may differ",
+   "body": "In companies, the person using a product is often not the one paying. The user wants ease. The buyer wants less cost, less risk or something to show their boss. A product must satisfy both.",
+   "practice": "For a security product you know, name the user, the buyer and what each wants.",
+   "model": "incentives"
+  },
+  {
+   "id": "services",
+   "group": "Building a company",
+   "title": "Services first or product first",
+   "body": "Services bring cash early and teach you what customers need, but they grow only as fast as you hire. Products take money upfront and grow faster if they work. Many founders use the first to learn what to build for the second.",
+   "practice": "Ask which repeated service task near you could become software.",
+   "model": "leverage"
+  },
+  {
+   "id": "fundraise",
+   "group": "Building a company",
+   "title": "What investors are buying",
+   "body": "Venture investors expect most of their companies to fail, so they need a few to become huge. Taking their money means agreeing to aim for huge. A good, steady business may not need them.",
+   "practice": "Decide whether a startup in the news needs to be huge to satisfy its investors.",
+   "model": "incentives"
+  },
+  {
+   "id": "bundling",
+   "group": "Building a company",
+   "title": "Why big companies buy small ones",
+   "body": "Buying can be faster than building, removes a future rival, and gives sales teams one more thing to sell to existing customers. For small companies, this makes big ones a rival and a possible buyer at the same time.",
+   "practice": "When you read about a purchase, ask which of the three reasons matters most.",
+   "model": "moat"
+  },
+  {
+   "id": "defence",
+   "group": "Building a company",
+   "title": "What protects you in year five",
+   "body": "Early on, speed protects you. Later you need something that grows with time: customer data, trust, being built into daily work, or a network of users. Plan which one you are building from the start.",
+   "practice": "Name the protection of one cyber company, then test it with inversion.",
+   "model": "switching"
+  },
+  {
+   "id": "capital",
+   "group": "Building a company",
+   "title": "Where to put the next rupee",
+   "body": "A leader's main job over time is choosing where money goes: into the business, into buying others, paying debt, or back to owners. Small differences in these choices add up over years.",
+   "practice": "Find one company decision today and name what else that money could have done.",
+   "model": "opportunity"
+  }
+ ]
+}

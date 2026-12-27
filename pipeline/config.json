@@ -1,0 +1,26 @@
+{
+ "model": "z-ai/glm-5.3",
+ "reader": "Works in technology. Wants to learn business, economics and markets from the basics",
+ "feeds": [
+  {"name": "Economic Times", "url": "https://economictimes.indiatimes.com/rssfeedstopstories.cms"},
+  {"name": "Economic Times Markets", "url": "https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms"},
+  {"name": "Mint Markets", "url": "https://www.livemint.com/rss/markets"},
+  {"name": "Mint Companies", "url": "https://www.livemint.com/rss/companies"},
+  {"name": "The Hindu Business", "url": "https://www.thehindu.com/business/feeder/default.rss"},
+  {"name": "BBC Business", "url": "https://feeds.bbci.co.uk/news/business/rss.xml"},
+  {"name": "CNBC", "url": "https://www.cnbc.com/id/10001147/device/rss/rss.html"},
+  {"name": "TechCrunch", "url": "https://techcrunch.com/feed/"},
+  {"name": "The Hacker News", "url": "https://feeds.feedburner.com/TheHackersNews"}
+ ],
+ "nse": {"nifty50": ["Nifty 50", "Nifty 50"], "niftybank": ["Nifty Bank", "Nifty Bank"], "niftyit": ["Nifty IT", "Nifty IT"]},
+ "fred": {
+  "sp500": ["SP500", "S&P 500", ""],
+  "nasdaq": ["NASDAQCOM", "Nasdaq", ""],
+  "usdinr": ["DEXINUS", "Rupees per dollar", ""],
+  "brent": ["DCOILBRENTEU", "Brent oil, dollars", ""],
+  "us10y": ["DGS10", "US 10-year interest rate", "%"]
+ },
+ "finnhub": {"inda": ["INDA", "India shares fund (US-listed)"], "spy": ["SPY", "S&P 500 fund"], "gld": ["GLD", "Gold fund"], "infy": ["INFY", "Infosys (US-listed)"], "panw": ["PANW", "Palo Alto Networks"], "crwd": ["CRWD", "CrowdStrike"]},
+ "groups": {"india": ["nifty50", "niftybank", "niftyit", "inda", "usdinr", "infy"], "world": ["sp500", "nasdaq", "spy", "brent", "us10y", "gld", "panw", "crwd"]},
+ "forecast_metric": {"india": ["nifty50", "inda"], "world": ["sp500", "spy"]}
+}

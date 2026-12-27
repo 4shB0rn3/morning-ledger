@@ -1,0 +1,182 @@
+[
+ {
+  "id": "india-14-2026-12-27",
+  "market": "india",
+  "metric": "nifty50",
+  "metric_name": "Nifty 50",
+  "horizon": 14,
+  "made_on": "2026-12-27",
+  "due_on": "2027-01-10",
+  "guess_by": "2027-01-02",
+  "base": 25280.4,
+  "base_date": "2026-12-24",
+  "band_pct": 1.0,
+  "scenarios": {
+   "up": {
+    "odds": 31,
+    "story": "Thursday's fall came mostly from outside India, so calmer US news could bring buyers back.",
+    "wrong_if": "US interest rates keep rising after the holidays."
+   },
+   "flat": {
+    "odds": 36,
+    "story": "Good growth and costly borrowing pull in opposite directions, and holiday trading stays quiet.",
+    "wrong_if": "Two or more days in a row with moves above 1%."
+   },
+   "down": {
+    "odds": 33,
+    "story": "Foreign investors keep selling because US rates stay high.",
+    "wrong_if": "Foreign investors become net buyers for a full week."
+   }
+  }
+ },
+ {
+  "id": "india-30-2026-12-27",
+  "market": "india",
+  "metric": "nifty50",
+  "metric_name": "Nifty 50",
+  "horizon": 30,
+  "made_on": "2026-12-27",
+  "due_on": "2027-01-26",
+  "guess_by": "2027-01-02",
+  "base": 25280.4,
+  "base_date": "2026-12-24",
+  "band_pct": 2.0,
+  "scenarios": {
+   "up": {
+    "odds": 33,
+    "story": "Company results in January show profits growing despite higher loan costs.",
+    "wrong_if": "Large companies lower their forecasts for the year."
+   },
+   "flat": {
+    "odds": 33,
+    "story": "Results are good for some industries and poor for others, so gains and losses cancel out.",
+    "wrong_if": "Banks and IT companies both move strongly the same way."
+   },
+   "down": {
+    "odds": 34,
+    "story": "High inflation leads people to expect another RBI rate rise.",
+    "wrong_if": "January's inflation figure comes in clearly lower."
+   }
+  }
+ },
+ {
+  "id": "india-60-2026-12-27",
+  "market": "india",
+  "metric": "nifty50",
+  "metric_name": "Nifty 50",
+  "horizon": 60,
+  "made_on": "2026-12-27",
+  "due_on": "2027-02-25",
+  "guess_by": "2027-01-02",
+  "base": 25280.4,
+  "base_date": "2026-12-24",
+  "band_pct": 2.5,
+  "scenarios": {
+   "up": {
+    "odds": 35,
+    "story": "Inflation cools, so people stop expecting more rate rises.",
+    "wrong_if": "Inflation stays above 6% in the next two reports."
+   },
+   "flat": {
+    "odds": 31,
+    "story": "Growth stays strong while high rates limit how much investors will pay for it.",
+    "wrong_if": "The RBI surprises people in either direction."
+   },
+   "down": {
+    "odds": 34,
+    "story": "Costly oil and a weaker rupee raise costs for companies and reduce profits.",
+    "wrong_if": "Oil falls and stays lower for several weeks."
+   }
+  }
+ },
+ {
+  "id": "world-14-2026-12-27",
+  "market": "world",
+  "metric": "sp500",
+  "metric_name": "S&P 500",
+  "horizon": 14,
+  "made_on": "2026-12-27",
+  "due_on": "2027-01-10",
+  "guess_by": "2027-01-02",
+  "base": 7430.93,
+  "base_date": "2026-12-24",
+  "band_pct": 1.0,
+  "scenarios": {
+   "up": {
+    "odds": 34,
+    "story": "Relief over the truce continues, and few big announcements are due around the new year.",
+    "wrong_if": "China announces new limits on trade in response to the chip bill."
+   },
+   "flat": {
+    "odds": 36,
+    "story": "Most of the good news is already in prices, and many investors are away until January.",
+    "wrong_if": "A daily move above 1.5% in the first week of January."
+   },
+   "down": {
+    "odds": 30,
+    "story": "The chip export bill restarts the argument between the US and China.",
+    "wrong_if": "Both governments say publicly that the truce holds."
+   }
+  }
+ },
+ {
+  "id": "world-30-2026-12-27",
+  "market": "world",
+  "metric": "sp500",
+  "metric_name": "S&P 500",
+  "horizon": 30,
+  "made_on": "2026-12-27",
+  "due_on": "2027-01-26",
+  "guess_by": "2027-01-02",
+  "base": 7430.93,
+  "base_date": "2026-12-24",
+  "band_pct": 2.0,
+  "scenarios": {
+   "up": {
+    "odds": 34,
+    "story": "Large companies report strong results in January and expect a good year.",
+    "wrong_if": "Several big companies warn of slower sales."
+   },
+   "flat": {
+    "odds": 33,
+    "story": "Good results and high interest rates balance each other.",
+    "wrong_if": "The US central bank clearly changes its message."
+   },
+   "down": {
+    "odds": 33,
+    "story": "Another high inflation figure makes people expect a US rate rise.",
+    "wrong_if": "The January inflation report comes in lower than expected."
+   }
+  }
+ },
+ {
+  "id": "world-60-2026-12-27",
+  "market": "world",
+  "metric": "sp500",
+  "metric_name": "S&P 500",
+  "horizon": 60,
+  "made_on": "2026-12-27",
+  "due_on": "2027-02-25",
+  "guess_by": "2027-01-02",
+  "base": 7430.93,
+  "base_date": "2026-12-24",
+  "band_pct": 2.5,
+  "scenarios": {
+   "up": {
+    "odds": 36,
+    "story": "Inflation eases and spending on AI keeps lifting technology profits.",
+    "wrong_if": "Large technology companies cut their spending plans."
+   },
+   "flat": {
+    "odds": 31,
+    "story": "Prices stay near today's level while investors wait for clearer news on rates.",
+    "wrong_if": "A break above October's record high."
+   },
+   "down": {
+    "odds": 33,
+    "story": "Interest rates stay high for longer, and investors pay less for future profits.",
+    "wrong_if": "The US central bank says it is ready to cut rates."
+   }
+  }
+ }
+]

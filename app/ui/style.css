@@ -1,0 +1,53 @@
+:root{--paper:#edf3ec;--sheet:#f7faf5;--line:#c5d5c7;--ink:#17233f;--soft:#4c5a66;--margin:#b4232f;--pen:#27408f;--up:#17643f;--down:#a81f2b;--wash:#dfe9df;--gutter:46px}
+[data-theme=dark]{--paper:#14201d;--sheet:#1b2925;--line:#34463f;--ink:#e2ebe2;--soft:#a5b5ab;--margin:#d9606a;--pen:#a9bbff;--up:#7fd0a3;--down:#ff9a9f;--wash:#24352f}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.5 Anek,sans-serif;font-stretch:100%;-webkit-tap-highlight-color:transparent;overflow-wrap:break-word}
+button,input,textarea{font:inherit;color:inherit}
+button{background:none;border:0;text-align:left;cursor:pointer}
+:focus-visible{outline:3px solid var(--pen);outline-offset:2px}
+#page{position:relative;max-width:680px;margin:0 auto;min-height:100vh;padding:0 18px 104px var(--gutter)}
+/* the red double rule of an account book */
+#page::before{content:"";position:absolute;left:33px;top:0;bottom:0;width:4px;border-left:1px solid var(--margin);border-right:1px solid var(--margin);opacity:.75;pointer-events:none}
+header{display:flex;justify-content:space-between;align-items:baseline;padding:18px 0 4px;color:var(--soft)}
+header button{color:var(--pen);padding:8px 0 8px 14px;min-height:44px}
+h1{font-size:31px;line-height:1.08;font-weight:750;font-stretch:78%;letter-spacing:-.005em;margin:2px 0 12px;text-wrap:balance}
+h2{font-size:23px;line-height:1.15;font-weight:700;font-stretch:80%;margin:34px 0 8px}
+h3{font-size:17px;line-height:1.35;font-weight:700;margin:18px 0 2px}
+p+p{margin-top:8px}.soft{color:var(--soft)}.small{font-size:15px;line-height:1.42}
+.note{border-top:1px solid var(--line);margin-top:22px;padding-top:12px}
+.row{position:relative;border-top:1px solid var(--line)}
+.row:last-child{border-bottom:1px solid var(--line)}
+.row>button{display:block;width:100%;padding:14px 0}
+.num{position:absolute;left:calc(-1*var(--gutter));top:14px;width:30px;text-align:center;font-weight:650;color:var(--margin);font-size:17px}
+.done .num{color:var(--up)}
+.t{display:block;font-size:20px;line-height:1.2;font-weight:680;font-stretch:84%}
+.s{display:block;color:var(--soft);margin-top:4px;font-size:15.5px;line-height:1.42}
+.body{padding:0 0 20px}
+.sheet{background:var(--sheet);border-left:4px solid var(--pen);padding:12px 14px 14px;margin:18px 0 4px}
+.sheet h3{margin-top:0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+@media(max-width:360px){.two{grid-template-columns:1fr}}
+textarea{width:100%;min-height:92px;background:var(--sheet);border:1px solid var(--soft);padding:10px 12px;margin-top:8px;border-radius:0;resize:vertical;display:block}
+input[type=text]{width:100%;background:var(--sheet);border:1px solid var(--soft);padding:11px 12px;border-radius:0;margin:6px 0}
+.btn{background:var(--pen);color:var(--paper);font-weight:650;padding:11px 18px;min-height:46px;margin-top:10px}
+.btn[disabled]{opacity:.45}
+.link{color:var(--pen);text-decoration:underline;text-underline-offset:3px;padding:10px 0;min-height:44px;display:inline-block}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td,th{border-top:1px solid var(--line);padding:9px 0;text-align:right;font-weight:400;vertical-align:top}
+th{color:var(--soft);font-size:14px;border:0;padding:2px 0}
+td:first-child,th:first-child{text-align:left;padding-right:8px}
+.up{color:var(--up)}.down{color:var(--down)}
+.choices{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--soft);margin-top:8px}
+.choices button{padding:10px 6px;text-align:center;min-height:52px;line-height:1.2}
+.choices button+button{border-left:1px solid var(--soft)}
+.choices [aria-pressed=true]{background:var(--ink);color:var(--paper);font-weight:650}
+.bar{display:grid;grid-template-columns:62px 1fr 84px;gap:10px;align-items:center;margin-top:12px}
+.bar i{display:block;height:14px;background:var(--wash);position:relative}
+.bar i b{position:absolute;inset:0 auto 0 0;background:var(--pen)}
+.bar span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+nav{position:fixed;left:0;right:0;bottom:0;background:var(--sheet);border-top:1px solid var(--soft);padding-bottom:env(safe-area-inset-bottom);z-index:2}
+nav div{display:grid;grid-template-columns:repeat(4,1fr);max-width:680px;margin:0 auto}
+nav button{text-align:center;padding:15px 2px 13px;min-height:54px;color:var(--soft);border-top:3px solid transparent;margin-top:-1px}
+nav [aria-current=page]{color:var(--ink);font-weight:700;border-top-color:var(--margin)}
+.msg{background:var(--wash);padding:10px 12px;margin:6px 0 14px}
