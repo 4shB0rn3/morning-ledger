@@ -1,0 +1,29 @@
+name: Daily brief
+on:
+  schedule:
+    - cron: "37 0 * * *"   # 6:07 am in India
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: daily-brief
+jobs:
+  brief:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test the code
+        run: python3 -m unittest pipeline/test_brief.py
+      - name: Write the brief
+        run: python3 pipeline/brief.py
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+      - name: Save it
+        if: always()
+        run: |
+          git config user.name "daily-brief"
+          git config user.email "daily-brief@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || (git commit -m "Brief for $(TZ=Asia/Kolkata date +%F)" && git push)
