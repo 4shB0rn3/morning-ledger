@@ -1,5 +1,5 @@
 {
- "model": "z-ai/glm-5.3",
+ "model": "z-ai/glm-5.3-flash",
  "reader": "Works in technology. Wants to learn business, economics and markets from the basics",
  "feeds": [
   {"name": "Economic Times", "url": "https://economictimes.indiatimes.com/rssfeedstopstories.cms"},
