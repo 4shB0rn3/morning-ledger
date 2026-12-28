@@ -1,119 +1,119 @@
 {
  "version": 1,
  "date": "2026-12-28",
- "generated_at": "2026-12-27T19:02+00:00",
+ "generated_at": "2026-12-28T07:19+00:00",
  "writer": "z-ai/glm-5.3-flash",
- "headline": "Cyber incidents hit Indian and Asian finance while AI reshapes Indian IT's outlook",
- "thread": "Digital systems are now core infrastructure, so a breach at a bank or exchange becomes an economy-level event. Meanwhile the same AI tools attacking systems are also rewriting the economics of the IT services industry that runs them.",
+ "headline": "Indian banks hit by cyber attacks while chip export rules and Fed rate bets moved markets",
+ "thread": "Trust and technology sit at the centre today. Indian lenders disclosed cyber incidents that test customer trust, while governments and chipmakers fought over who controls AI hardware, and rate expectations pushed the dollar up and other currencies down.",
  "stories": [
   {
-   "title": "Saraswat Bank pauses digital banking after cyber incident",
-   "what": "Saraswat Bank suspended its internet banking and digital channels after a cyber incident on Sunday, December 27. The bank says customer accounts were not affected and services return after security work finishes.",
-   "why": "The news does not state the cause of the incident. The bank shut channels as a precaution, which means it judged the risk of staying online higher than the cost of going offline.",
-   "gains": "Security vendors and consultants may see demand as banks harden defences. Rivals can use the episode to advertise their own reliability.",
-   "loses": "Saraswat Bank loses digital revenue and customer trust for the suspension period. Customers who depend on digital payments must switch to branches temporarily.",
-   "for_you": "This is a live case of how a security failure becomes a business failure in minutes. If you build in cyber security, banks and regulated lenders are customers with forced spending, since regulators and customers do not tolerate downtime.",
-   "perspective": "A precautionary shutdown is a defensive choice, not proof of how much was breached; the actual scope is unknown. Watch whether the bank discloses specifics later.",
-   "question": "If your product went down for a precautionary week, would your business survive it, and what would you do before that risk arrives?",
+   "title": "Axis Bank reports a cyber incident, more lenders affected",
+   "what": "Axis Bank disclosed a cybersecurity incident and said its operations and customer services remain unaffected. It has not yet shared details. It joins a growing list of Indian lenders reporting such events in recent weeks.",
+   "why": "The news does not state the cause of the Axis Bank incident. Separately, Bank of India disclosed three cyber incidents this month and suspended fund transfers and beneficiary additions on its digital platforms, and Saraswat Co-operative Bank suspended digital services after detecting an incident.",
+   "gains": "Cyber security firms and consultants gain, since banks under attack tend to spend more on defence. The Hindu Business reported rising demand for cyber resilience as part of a coming reset in professional services.",
+   "loses": "Affected banks lose customer trust and, in Bank of India's case, shares. Bank of India shares fell nearly 10% in 10 days after its third cyber incident disclosure this month.",
+   "for_you": "This is direct evidence that cyber security is a costly problem for Indian banks right now, and costly problems are where new companies get paid. A founder who can help lenders detect, respond to and disclose incidents has paying customers with urgent budgets. It also shows disclosure itself matters, since repeated bad news moved a bank's shares down almost 10% in 10 days.",
+   "perspective": "A useful way to see this is that a bank sells trust, and every incident withdraws from that trust account. What is still unknown is how the Axis Bank incident happened, how much data or money was at risk, and whether these events share a common cause.",
+   "question": "If you were building for banks, would you sell them prevention, faster detection, or help with disclosure and recovery, and why?",
    "region": "India",
    "model": {
-    "id": "inversion",
-    "why": "For security, success is hard to define, but failure modes are clear: breach, downtime, lost trust. Designing backwards from those is more practical.",
-    "apply": "List how a digital bank fails: credentials stolen, systems infected, payment rails broken. For each, note the control that prevents it. Then ask whether the bank could afford each failure, since surviving the worst case sets the minimum standard."
+    "id": "longgames",
+    "why": "Banks survive on repeated dealings with depositors, so trust built over years decides whether customers stay after bad news.",
+    "apply": "First, note that a bank and its customers expect to interact for decades, so each incident is judged against that long history. Second, see that quick, honest disclosure protects the long game while silence risks it. Third, expect customers to forgive one incident more easily than a pattern, which is why three disclosures in a month hurt Bank of India's shares so much."
    },
    "lesson": "defence",
    "source": {
     "name": "Mint Companies",
-    "url": "https://www.livemint.com/companies/news/saraswat-bank-s-digital-channels-internet-banking-on-hold-amid-cyber-incident-how-customers-can-keep-accounts-safe-11798393067353.html",
-    "date": "2026-12-27"
+    "url": "https://www.livemint.com/companies/news/axis-bank-reports-cybersecurity-breach-says-operations-customer-services-unaffected-joins-list-of-affected-lenders-11798420120292.html",
+    "date": "2026-12-28"
    }
   },
   {
-   "title": "Asia ends 2026 on high cyber alert",
-   "what": "A suspected AI-assisted attack hit China's payment sector, and a string of data breaches across the region put millions of people's personal information at risk.",
-   "why": "The report does not state why the attacks clustered now. AI tools appear to have lowered the effort needed to run attacks at scale, which expands the number of possible attackers.",
-   "gains": "Cyber security firms, auditors and insurers gain demand as companies respond. Governments gain a reason to push new security rules.",
-   "loses": "Payment firms and any breached company lose money, time and trust. Consumers bear the risk of leaked personal data for years.",
-   "for_you": "If attacks on payment infrastructure are becoming AI-assisted, defence products must also automate. That pushes the market towards tools that detect and respond without waiting for a human, which is the space a technical founder can attack.",
-   "perspective": "AI-assisted is a claim under investigation, not a proven cause. The scale of data exposure across the region is also not yet fully counted.",
-   "question": "Would you build defences against AI-powered attackers, or use AI yourself to make defence cheap enough that scale stops being an advantage for attackers?",
-   "region": "World",
-   "model": {
-    "id": "lollapalooza",
-    "why": "Several forces are pushing one direction together: cheaper AI attack tools, concentrated payment systems, and rich data stores all compound each other.",
-    "apply": "Identify each force separately: attack costs falling, targets concentrating in payments, personal data accumulating. Then see that each force raises the payoff of the others, which explains why alerts rise together rather than one breach at a time."
-   },
-   "lesson": "problem",
-   "source": {
-    "name": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-    "date": "2026-12-27"
-   }
-  },
-  {
-   "title": "North Korean hackers use AI and social engineering",
-   "what": "North Korean hackers reportedly used AI and social engineering to compromise computers of at least five workers at the crypto exchange Binance. That followed a $6.3 billion hack this fall that made Binance pause withdrawals for several days.",
-   "why": "Social engineering targets people, not code, because tricking an employee is cheaper than breaking encryption. AI makes fake messages and identities cheaper to produce at volume.",
-   "gains": "Vendors selling employee security training, identity verification and insider-risk tools gain a concrete use case. Exchanges that can prove human-layer defences gain trust.",
-   "loses": "Crypto exchanges lose customer funds and must suspend withdrawals, which drives away users. Compromised employees face personal and legal consequences.",
-   "for_you": "This shows the weakest link in any security product is the human using it. A cyber security company that designs for insider compromise, not just external hacking, solves a problem big buyers have already paid billions to suffer through.",
-   "perspective": "The reports describe alleged methods; independent confirmation of all details is not yet public. The link between the worker compromise and the earlier $6.3 billion loss is not stated in the news.",
-   "question": "When you design a system, do you assume users will be tricked, and what happens to your product when they are?",
+   "title": "Trump lets China AI chip curbs become law unsigned",
+   "what": "Donald Trump said he will not sign a bill that puts tight limits on AI chip exports to China, but he will let it become law without his signature. He said the bill would damage the US relationship with China.",
+   "why": "The news states Trump's stated reason was concern about US-China relations. TechCrunch reported he warned Republicans that chip export controls could make an attack on Taiwan inevitable. The deeper cause of the bill itself is the US aim to limit China's access to AI chips.",
+   "gains": "US chipmakers with domestic demand gain clarity, and non-Chinese buyers of chips may gain supply. Singapore's Megaspeed case, where the country first charged a firm in an Nvidia chip scandal over alleged smuggling, shows enforcement pressure is rising.",
+   "loses": "Chinese AI developers lose access to top chips, and global chip firms lose Chinese sales. South Korean shares fell on the news, with the KOSPI down 1.02% and Samsung Electronics and SK Hynix declining amid export uncertainty.",
+   "for_you": "Export rules shape where AI compute, and therefore AI products, can be built and sold. If you build in India, this matters twice: Indian AI firms may find sellers looking for markets outside China and the US, and Indian policy may face similar pressure to pick sides. Chip supply chains are now a policy question, not just a business one.",
+   "perspective": "A useful way to see it is that both countries are choosing moves while predicting the other's response, and neither move is final. What is unknown is how strictly the law will be enforced and whether China retaliates, since Reuters reported China has completed US trade barrier probes but is holding back its findings.",
+   "question": "Do tighter chip controls protect the country that imposes them, or push rivals to build their own supply and lose the seller money?",
    "region": "World",
    "model": {
     "id": "gametheory",
-    "why": "Attackers and defenders choose moves knowing the other adapts; attacking humans wins where machines are strong, so defence must shift to the human layer.",
-    "apply": "Start with the attacker's cheapest move: here, deceiving five workers instead of cracking systems. Predict the defender's countermove, which is better human screening and verification. Expect the attacker to switch again, meaning defence is a repeated game, not a one-time build."
+    "why": "Each side's best move depends on the other's likely response, which is exactly the situation between the US and China on chips.",
+    "apply": "First, identify the players: the US government, China, and chipmakers caught in between. Second, list each side's options, such as enforcing curbs, smuggling, or retaliation through trade probes. Third, note that Trump's choice to let the bill pass without signing lets him keep distance from it while it still takes effect, a move shaped by how he expects China and voters to react."
    },
-   "lesson": "problem",
+   "lesson": "flows",
    "source": {
-    "name": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-    "date": "2026-12-27"
+    "name": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+    "date": "2026-12-28"
    }
   },
   {
-   "title": "AI now hurts and helps India's $315 billion IT industry",
-   "what": "Anthropic's AI tools rattled investors in Indian IT companies during 2026. Now partnerships with OpenAI and Anthropic are helping the $315 billion industry adjust as AI cuts into its core work.",
-   "why": "AI does coding and support work that Indian IT firms billed for, so investors feared less demand. The firms' response is to partner with the AI makers and sell AI-related services instead of only human hours.",
-   "gains": "OpenAI and Anthropic gain distribution through India's biggest IT firms. Indian IT companies gain a path to new revenue from the same customers.",
-   "loses": "Staff whose billable skills AI replaces face pressure. Firms that fail to reposition lose pricing power and customers.",
-   "for_you": "The same shift that threatens a big industry creates openings for a small firm: AI-era services need people who understand both the tools and the client's operations. Your specific knowledge in security or AI deployment is worth more than generic coding capacity.",
-   "perspective": "Partnerships are announced, not proven; whether AI services revenue fully replaces lost traditional billing is still unknown. Watch quarterly revenue mix rather than headlines.",
-   "question": "If AI removes the billable-hour model, what would you sell that AI cannot deliver on its own?",
-   "region": "India",
-   "model": {
-    "id": "disruption",
-    "why": "Creative destruction explains how one technology cuts old revenue and creates new revenue at the same time, which is exactly this story.",
-    "apply": "Separate what is destroyed: paid hours of routine coding and support. Then what is created: AI integration, governance and security work. Judge each IT firm by whether its new revenue is growing faster than its old revenue is shrinking."
-   },
-   "lesson": "value",
-   "source": {
-    "name": "Mint Markets",
-    "url": "https://www.livemint.com/market/anthropic-spooked-indian-its-investors-now-it-and-openai-are-part-of-the-fix-as-ai-eats-into-core-business-11798375099915.html",
-    "date": "2026-12-27"
-   }
-  },
-  {
-   "title": "A wild 2026 for Indian shares despite a flat year",
-   "what": "The Nifty is down 2.3% in 2026, yet investors went through war, an oil shock, inflation and a sharp market recovery during the year. A market expert outlines four signals to watch for 2027 and sectors with catch-up potential.",
-   "why": "The news does not state why the year was so volatile beyond listing the events. Each event, war, oil and inflation, changes what investors expect for company profits, so prices swung even though the year-end change was small.",
-   "gains": "Investors who stayed calm through the swings and bought during the lows gained from the sharp recovery. Sectors flagged as laggards may attract money looking for catch-up growth.",
-   "loses": "Investors who sold during the drops locked in losses and missed the recovery. Traders who reacted to each headline paid costs without a payoff.",
-   "for_you": "This is a lesson in separating a year's noise from its net result, which you will need when your own company's valuation swings with markets. It also shows funding conditions can change sharply within a single year.",
-   "perspective": "A flat year-end number hides large moves inside the year, so the summary and the experience differ. Whether the four signals for 2027 will work is unknown; they are one expert's view.",
-   "question": "If your startup's valuation fell 30% and recovered within a year, would you change your plans, or ignore the swings?",
+   "title": "SK Hynix starts making HBM4E AI memory chips",
+   "what": "SK Hynix has begun mass production of its eight-layer HBM4E chips, which are high-bandwidth memory chips used in AI systems. It is pushing against growing competition from Samsung and Micron.",
+   "why": "The cause is fast-growing demand for AI memory and narrowing competition. Samsung is closing the competitive gap and Micron is preparing to expand production, so SK Hynix is moving early to hold its lead.",
+   "gains": "SK Hynix gains if being first to mass produce HBM4E locks in AI chip customers before Samsung and Micron catch up.",
+   "loses": "Samsung and Micron lose time advantage, and customers who wait may face less choice if SK Hynix secures capacity first.",
+   "for_you": "This shows how a hardware leader defends its position: ship the next generation before rivals do. If you build AI products, memory supply and price will shape what your product can do and what it costs. It also shows a pattern worth studying for any tech company, where being one step ahead is the defence, not patents alone.",
+   "perspective": "A useful way to see it is that high profits in AI memory attract Samsung and Micron, so SK Hynix must keep running faster to stay ahead. What is unknown is whether HBM4E production translates into orders, since the news does not say which customers have committed.",
+   "question": "If rivals can copy the same memory technology within a couple of years, what lasting advantage can any chipmaker actually keep?",
    "region": "World",
    "model": {
-    "id": "mrmarket",
-    "why": "Share prices carry the mood of buyers and sellers as well as facts, which is why a year of war, oil shocks and panic can still end nearly flat.",
-    "apply": "Start with the year-end number, Nifty down 2.3%, which looks calm. Then add the path: war, an oil shock, inflation and a sharp recovery, which shows mood swings along the way. Conclude that the ending price tells you little about the risks faced during the year, so judge businesses on cash they produce, not on the path prices took."
+    "id": "moat",
+    "why": "Strong AI memory profits attract Samsung and Micron, so the story is about whether SK Hynix has anything rivals cannot quickly copy.",
+    "apply": "First, ask what stops Samsung or Micron from matching SK Hynix: here it is a head start in mass production, not a permanent barrier. Second, ask how fast that head start erodes, which depends on how quickly rivals qualify their own chips with customers. Third, conclude that a lead based on being early must be renewed every product cycle, which is why SK Hynix keeps pushing new versions."
    },
-   "lesson": "price",
+   "lesson": "money",
+   "source": {
+    "name": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw?oc=5",
+    "date": "2026-12-28"
+   }
+  },
+  {
+   "title": "Japan's SMBC plans majority control of Yes Bank",
+   "what": "Sumitomo Mitsui Banking Corporation plans to raise its stake in Yes Bank from 24.99% to 51% through a deal valued at more than 1.3 trillion yen, including an open offer for minority shareholders. This would make Yes Bank a subsidiary, with an official announcement expected December 30.",
+   "why": "The news reports that Japan's biggest banks are eyeing Indian lenders, and Yes Bank's own board will meet on December 30 to consider raising funds through equity shares or equity-linked securities. The stated driver is Japanese banks' interest in Indian lenders; the deeper cause is not explained in the news.",
+   "gains": "Yes Bank gains a large, committed foreign parent with capital, and its minority shareholders can sell into the open offer. Yes Bank shares rose 14% over two sessions after the fundraise meeting was announced.",
+   "loses": "Minority shareholders who do not sell may hold a smaller voice once SMBC crosses 51%. Indian rivals face a better-funded competitor.",
+   "for_you": "This is a live example of how foreign capital buys its way into Indian finance, and of how ownership above 50% changes control, not just shareholding. If you ever raise money, study this deal: an open offer for minority shareholders is a protection mechanism you will see again. It also signals that global banks see Indian lending as a growth market worth over 1.3 trillion yen.",
+   "perspective": "A useful way to see it is that control, not just cash, is what changes at 51%, since the parent can set strategy without negotiating. What is unknown is the exact price, the regulator's view, and what SMBC plans to change at Yes Bank after the announcement expected December 30.",
+   "question": "Would you rather own part of a fast-growing bank controlled by a foreign parent, or part of a slower one controlled locally, and what decides it for you?",
+   "region": "India",
+   "model": {
+    "id": "secondorder",
+    "why": "The first-order fact is a stake purchase, but the results that follow, such as control, an open offer and strategy changes, matter more.",
+    "apply": "First, note the first-order event: SMBC raises its stake from 24.99% to 51%. Second, trace the second-order effects: Yes Bank becomes a subsidiary, minority shareholders get an open offer, and the share price already moved 14% in two sessions on the related fundraise news. Third, trace third-order effects: a better-capitalised Yes Bank competes harder, which pressures other Indian lenders."
+   },
+   "lesson": "fundraise",
+   "source": {
+    "name": "Mint Companies",
+    "url": "https://www.livemint.com/companies/news/smbc-to-raise-yes-bank-stake-above-51-why-japan-s-biggest-banks-are-eyeing-indian-lenders-11798427881498.html",
+    "date": "2026-12-28"
+   }
+  },
+  {
+   "title": "Euro heads for worst year since 2015 on Fed hike bets",
+   "what": "The euro is heading for its worst annual fall against the dollar since 2015, even after edging higher on Monday. Traders expect Fed rate hikes while European Central Bank officials are seen holding rates steady in February. The dollar index stood at 106.13, markets gave an 85% chance to a quarter-point Fed increase in January, and the yen stayed near 162 per dollar.",
+   "why": "The cause is a gap in interest rate expectations: US inflation fuelled expectations of Fed hikes, with an 85% probability of a January increase, while the European Central Bank is expected to hold steady. Higher expected US rates make dollar assets pay more, which supports the dollar against other currencies.",
+   "gains": "Holders of dollar assets gain, since a strong dollar raises the value of dollar income when converted to other currencies. US exporters may find it harder, but the news does not state this directly.",
+   "loses": "Countries and companies with dollar debts or dollar import bills lose, since they must pay more in their own currency. The yen sits near 162 per dollar, on intervention watch.",
+   "for_you": "This is a clear lesson in how one number, the expected interest rate, moves currencies across the world. If you build a company that buys cloud services or chips priced in dollars, a strong dollar raises your costs in rupees. Watch the Fed, not just Indian news, because US rates reach your costs through the exchange rate.",
+   "perspective": "A useful way to see it is that money moves toward wherever it earns more, so a rate gap between the Fed and the ECB pulls the dollar up and the euro down. What is unknown is whether the January hike actually happens, since the 85% figure is a market expectation, not a certainty.",
+   "question": "If the Fed hikes in January as markets expect, who in India feels it first: importers, borrowers, or exporters?",
+   "region": "World",
+   "model": {
+    "id": "machine",
+    "why": "One change, expected Fed rate hikes, travels through a chain: higher dollar returns, a stronger dollar, weaker euro and yen.",
+    "apply": "First, find the starting point: inflation in the US fuelled expectations of a quarter-point Fed hike in January with 85% probability. Second, follow the chain: higher expected US rates attract money to dollars, lifting the dollar index to 106.13. Third, see the endpoints: the euro faces its worst year since 2015 and the yen sits near 162 per dollar, with each currency's move explained by the same starting change."
+   },
+   "lesson": "currency",
    "source": {
     "name": "Economic Times Markets",
-    "url": "https://economictimes.indiatimes.com/markets/stocks/news/flat-market-wild-year-the-lesson-2026-offers-for-2027/articleshow/137074927.cms",
-    "date": "2026-12-27"
+    "url": "https://economictimes.indiatimes.com/markets/forex/euro-set-for-worst-year-since-2015-yen-on-intervention-watch/articleshow/137094842.cms",
+    "date": "2026-12-28"
    }
   }
  ],
@@ -467,56 +467,67 @@
  },
  "markets": {
   "india": {
-   "summary": "On December 24 the Nifty 50 fell 0.96% to 25280.4, with IT stocks hit hardest (Nifty IT down 2.38%) while banks barely moved (Nifty Bank down 0.02%). The rupee was steady at 92.31 per dollar as of December 18. News reports say the Nifty ended a truncated week down 448 points as it struggled near record highs.",
-   "difference": "The gap between IT (down 2.38%) and banks (down 0.02%) shows the selling was concentrated in technology, not broad. Reports link this to investor worry that AI tools from firms like Anthropic are eating into Indian IT companies' core business.",
+   "summary": "On 2026-12-24 the Nifty 50 fell 0.96% to 25280.4 and the Nifty IT index fell 2.38% to 31582.5, while the Nifty Bank was almost unchanged at 62977.1 (down 0.02%). The rupee data is from an earlier date: at 92.31 per dollar on 2026-12-18 it had fallen 1.24% over the month, and later reports put it at 93.10 in early trade.",
+   "difference": "The main difference from earlier sessions is that software and export-facing stocks fell much more than the wider market, while banks held steady despite fresh cyber attack disclosures at several lenders.",
    "drivers": [
     {
-     "cause": "AI disruption worry for Indian IT firms",
-     "effect": "Investors mark down IT stocks like Infosys, whose US-listed shares fell 0.33% on the day",
+     "cause": "Foreign investors pulling money out of Indian shares",
+     "effect": "Selling by foreign funds pushes share prices down directly, and the news links this to the early-trade fall.",
      "certainty": "likely"
     },
     {
-     "cause": "Nifty facing resistance near record highs after a volatile year",
-     "effect": "Buyers hesitate at high levels, so the index slips in thin holiday-week trading",
+     "cause": "Concerns about software exporters, a strong dollar and weak semiconductor recovery",
+     "effect": "These worries reduce expected earnings for IT firms, so IT-heavy indexes fall more than the rest of the market.",
      "certainty": "likely"
     },
     {
-     "cause": "Expectations of another US Fed rate hike in January 2027",
-     "effect": "Higher US rates can pull foreign money away from Indian shares and pressure markets",
+     "cause": "A series of cyber attack disclosures at Indian banks (Bank of India, Axis Bank, Saraswat Bank)",
+     "effect": "Cyber incidents can hurt bank shares, but the bank index was flat, so any effect was small.",
+     "certainty": "possible"
+    },
+    {
+     "cause": "A weaker rupee against a firm dollar and oil above $90",
+     "effect": "A weaker currency and costly oil raise imported costs and can discourage foreign investors, pressuring shares and keeping bond yields near 7.26%.",
      "certainty": "possible"
     }
    ],
    "watch": [
-    "US Fed minutes due in the final week of 2026, named by market reports as a key trigger for Indian shares",
-    "India's IIP industrial output data and monthly auto sales, listed as upcoming triggers",
-    "YES Bank board meeting on December 30 to consider a fundraising proposal"
+    "The rupee rate: reports put it at 93.10 per dollar in early trade after 92.31 on 2026-12-18; further falls would add pressure.",
+    "Further cyber incident disclosures from Indian lenders after Bank of India, Axis Bank and Saraswat Bank reports.",
+    "December foreign fund flows, which the news says have been waning."
    ]
   },
   "world": {
-   "summary": "US stocks rose on December 24, with the S&P 500 up 0.71% to 7430.93 and the Nasdaq up 0.63%, capping a second straight weekly gain. Brent oil was at $93.05 on December 22, up 11.66% over its week, and the US 10-year interest rate stood at 5.02%. Cybersecurity stocks Palo Alto Networks (+0.88%) and CrowdStrike (+1.00%) also rose.",
-   "difference": "Stocks climbed while the fear gauge (a measure of expected market swings) hit its lowest level since September, pointing to calm, risk-taking conditions into year end. Oil's sharp weekly jump stands apart, tied to tanker attacks and Saudi-Houthi hostilities that pushed most Gulf markets down.",
+   "summary": "On 2026-12-24 the S&P 500 rose 0.71% to 7430.93 and the Nasdaq rose 0.63% to 25187.15, extending weekly gains of about 3.1%. Brent oil was 93.05 dollars on 2026-12-22, up 11.66% over the week, and the US 10-year interest rate was 5.02% on 2026-12-22, up 0.18 points over the week.",
+   "difference": "US shares rose even though interest rates are high and gold slipped, because rate-hike expectations mainly hit gold and bonds while chip-related worries hit Asian markets harder than US indexes on the day.",
    "drivers": [
     {
-     "cause": "Investor bets on a year-end rally and optimism before Fed minutes",
-     "effect": "Steady buying lifts US indexes for a second straight week",
+     "cause": "Expectations that the US Federal Reserve will raise interest rates again, with an 85% chance priced for January",
+     "effect": "Higher expected rates lift bond yields (10-year at 5.02%) and reduce the appeal of gold, which fell for three weeks.",
      "certainty": "likely"
     },
     {
-     "cause": "Expectations of another Fed rate hike in January 2027",
-     "effect": "Keeps the 10-year rate high at 5.02%, which can limit how far stocks run",
+     "cause": "A US bill limiting AI chip exports to China, which Trump said he would not sign but would let become law",
+     "effect": "Chip export uncertainty dampened sentiment, and South Korea's KOSPI fell 1.02% with Samsung and SK Hynix down.",
+     "certainty": "likely"
+    },
+    {
+     "cause": "Tanker attacks offset by hopes of US-Iran direct talks",
+     "effect": "These forces pushed Brent to 93.05 dollars, up 11.66% over the week to 2026-12-22, with futures edging lower as talk hopes grew.",
+     "certainty": "likely"
+    },
+    {
+     "cause": "Israel's strikes in eastern Lebanon after killing a Hezbollah commander",
+     "effect": "Middle East tension supports oil prices, adding to inflation concerns.",
      "certainty": "possible"
-    },
-    {
-     "cause": "Tanker attacks and Saudi-Houthi hostilities in the Gulf",
-     "effect": "Pushes oil up 11.66% in a week and weighs on Gulf stock markets",
-     "certainty": "likely"
     }
    ],
    "watch": [
-    "US Fed minutes, the named focus for Wall Street in the final week of 2026",
-    "Further tanker attacks or escalation around Saudi-Houthi hostilities affecting oil prices",
-    "Whether the S&P 500's weekly winning streak extends through year-end trading"
+    "The Federal Reserve's December meeting minutes, named as the main event for the week ahead.",
+    "The fate of the US chip export bill, which Trump will let become law without his signature.",
+    "Whether US-Iran direct talks happen, which the news says is pulling oil futures lower."
    ]
-  }
+  },
+  "outlook": {}
  }
 }
