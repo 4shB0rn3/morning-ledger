@@ -1,119 +1,119 @@
 {
  "version": 1,
- "date": "2026-12-28",
- "generated_at": "2026-12-28T07:19+00:00",
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T07:37+00:00",
  "writer": "z-ai/glm-5.3-flash",
- "headline": "Indian banks hit by cyber attacks while chip export rules and Fed rate bets moved markets",
- "thread": "Trust and technology sit at the centre today. Indian lenders disclosed cyber incidents that test customer trust, while governments and chipmakers fought over who controls AI hardware, and rate expectations pushed the dollar up and other currencies down.",
+ "headline": "Bank cyber incidents, oil-driven market jitters and AI spending doubts shaped the day",
+ "thread": "The connecting thread is risk becoming visible: banks face cyber attacks, oil supply fears lift prices, and investors question whether heavy AI spending will pay off. Each story shows a cost or threat that was easy to ignore until it arrived.",
  "stories": [
   {
-   "title": "Axis Bank reports a cyber incident, more lenders affected",
-   "what": "Axis Bank disclosed a cybersecurity incident and said its operations and customer services remain unaffected. It has not yet shared details. It joins a growing list of Indian lenders reporting such events in recent weeks.",
-   "why": "The news does not state the cause of the Axis Bank incident. Separately, Bank of India disclosed three cyber incidents this month and suspended fund transfers and beneficiary additions on its digital platforms, and Saraswat Co-operative Bank suspended digital services after detecting an incident.",
-   "gains": "Cyber security firms and consultants gain, since banks under attack tend to spend more on defence. The Hindu Business reported rising demand for cyber resilience as part of a coming reset in professional services.",
-   "loses": "Affected banks lose customer trust and, in Bank of India's case, shares. Bank of India shares fell nearly 10% in 10 days after its third cyber incident disclosure this month.",
-   "for_you": "This is direct evidence that cyber security is a costly problem for Indian banks right now, and costly problems are where new companies get paid. A founder who can help lenders detect, respond to and disclose incidents has paying customers with urgent budgets. It also shows disclosure itself matters, since repeated bad news moved a bank's shares down almost 10% in 10 days.",
-   "perspective": "A useful way to see this is that a bank sells trust, and every incident withdraws from that trust account. What is still unknown is how the Axis Bank incident happened, how much data or money was at risk, and whether these events share a common cause.",
-   "question": "If you were building for banks, would you sell them prevention, faster detection, or help with disclosure and recovery, and why?",
+   "title": "SBI restores digital banking after hours-long outage",
+   "what": "State Bank of India restored its digital services, including YONO and UPI, early Tuesday after an outage lasting several hours. The bank said a technical error caused it. The outage came amid a series of cyber security incidents affecting several Indian banks, and the Finance Ministry has asked public sector banks to step up cyber vigilance and review response plans.",
+   "why": "The stated cause of the SBI outage was a technical error. The wider wave of bank cyber incidents, including one reported by Bandhan Bank on December 28, prompted the ministry's directive. The exact link between the outage and the cyber incidents is not stated.",
+   "gains": "Cyber security firms and service providers gain, because banks now face direct pressure from the government to spend on defences and response plans.",
+   "loses": "Banks lose customer trust and face regulatory scrutiny. Customers who could not pay or transfer money during the outage lost time and confidence in digital banking.",
+   "for_you": "This is a live example of a costly problem in your likely market. Indian banks must now buy better detection, response and resilience, and a founder selling to them should study what the RBI and Finance Ministry advisories actually require. Trust is the product in banking software, and one outage can undo years of it.",
+   "perspective": "The government response shows that cyber risk has moved from an IT issue to a board and ministry issue. What is still unknown is whether the SBI outage was purely technical or connected to the attacks, and how much banks will actually raise security spending.",
+   "question": "If you were building for banks, would you sell prevention, detection, or recovery, and why?",
    "region": "India",
    "model": {
-    "id": "longgames",
-    "why": "Banks survive on repeated dealings with depositors, so trust built over years decides whether customers stay after bad news.",
-    "apply": "First, note that a bank and its customers expect to interact for decades, so each incident is judged against that long history. Second, see that quick, honest disclosure protects the long game while silence risks it. Third, expect customers to forgive one incident more easily than a pattern, which is why three disclosures in a month hurt Bank of India's shares so much."
+    "id": "lollapalooza",
+    "why": "Several forces are pushing the same way at once: multiple bank incidents, a ministry directive and RBI advisories together create pressure no single event would.",
+    "apply": "First, list the forces: Bandhan Bank's incident, SBI's outage, Standard Chartered's second outage in December, and the ministry's vigilance order. Second, note that each alone might have faded as news. Third, see that together they make security spending close to mandatory for Indian banks, which is the condition a new security company needs."
    },
-   "lesson": "defence",
+   "lesson": "problem",
    "source": {
     "name": "Mint Companies",
-    "url": "https://www.livemint.com/companies/news/axis-bank-reports-cybersecurity-breach-says-operations-customer-services-unaffected-joins-list-of-affected-lenders-11798420120292.html",
-    "date": "2026-12-28"
+    "url": "https://www.livemint.com/companies/news/sbi-restores-digital-banking-services-including-yono-upi-after-hours-long-outage-amid-cybersecurity-incidents-details-11798514806291.html",
+    "date": "2026-12-29"
    }
   },
   {
-   "title": "Trump lets China AI chip curbs become law unsigned",
-   "what": "Donald Trump said he will not sign a bill that puts tight limits on AI chip exports to China, but he will let it become law without his signature. He said the bill would damage the US relationship with China.",
-   "why": "The news states Trump's stated reason was concern about US-China relations. TechCrunch reported he warned Republicans that chip export controls could make an attack on Taiwan inevitable. The deeper cause of the bill itself is the US aim to limit China's access to AI chips.",
-   "gains": "US chipmakers with domestic demand gain clarity, and non-Chinese buyers of chips may gain supply. Singapore's Megaspeed case, where the country first charged a firm in an Nvidia chip scandal over alleged smuggling, shows enforcement pressure is rising.",
-   "loses": "Chinese AI developers lose access to top chips, and global chip firms lose Chinese sales. South Korean shares fell on the news, with the KOSPI down 1.02% and Samsung Electronics and SK Hynix declining amid export uncertainty.",
-   "for_you": "Export rules shape where AI compute, and therefore AI products, can be built and sold. If you build in India, this matters twice: Indian AI firms may find sellers looking for markets outside China and the US, and Indian policy may face similar pressure to pick sides. Chip supply chains are now a policy question, not just a business one.",
-   "perspective": "A useful way to see it is that both countries are choosing moves while predicting the other's response, and neither move is final. What is unknown is how strictly the law will be enforced and whether China retaliates, since Reuters reported China has completed US trade barrier probes but is holding back its findings.",
-   "question": "Do tighter chip controls protect the country that imposes them, or push rivals to build their own supply and lose the seller money?",
+   "title": "Singapore charges firm over AI chip smuggling to China",
+   "what": "Singapore prosecutors charged Megaspeed over the illegal transfer of 576 servers worth $161.84 million to China, including servers with Nvidia H800 chips. The case is part of broader investigations into suspected fraud and export-control violations involving restricted AI hardware.",
+   "why": "US and allied rules restrict which AI chips can reach Chinese firms. When a good is restricted but demand stays high, the price gap creates a reason to smuggle. The news states the charges but not the full motive of those involved.",
+   "gains": "Enforcement agencies gain a test case, and compliant chip sellers gain because smuggling, if curbed, protects their pricing in legal channels.",
+   "loses": "The charged firm faces prosecution. Chinese firms that relied on grey-market servers face supply risk, and buyers of such hardware face legal exposure.",
+   "for_you": "Export controls are a structural fact of the AI hardware business, not a one-off. If you build on AI compute, your supply chain can carry legal risk you did not create. Compliance checks on where hardware comes from will become a normal part of buying and selling in this field.",
+   "perspective": "This shows that restrictions create black markets, and enforcement decides how big they get. What is unknown is how many similar cases exist and whether tighter enforcement raises legal chip prices.",
+   "question": "Do export controls protect national security, or mainly create a smuggling business?",
    "region": "World",
    "model": {
-    "id": "gametheory",
-    "why": "Each side's best move depends on the other's likely response, which is exactly the situation between the US and China on chips.",
-    "apply": "First, identify the players: the US government, China, and chipmakers caught in between. Second, list each side's options, such as enforcing curbs, smuggling, or retaliation through trade probes. Third, note that Trump's choice to let the bill pass without signing lets him keep distance from it while it still takes effect, a move shaped by how he expects China and voters to react."
+    "id": "incentives",
+    "why": "The story is best explained by rewards: restricted chips sell for more in China, so someone gets paid for moving them despite the rules.",
+    "apply": "First, identify who is rewarded: smugglers earn the gap between restricted and open-market prices. Second, identify who is punished: firms caught, like Megaspeed, face charges. Third, predict that enforcement raises the risk cost of smuggling, which either shrinks the trade or raises grey-market prices until the reward justifies the risk again."
    },
-   "lesson": "flows",
-   "source": {
-    "name": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
-    "date": "2026-12-28"
-   }
-  },
-  {
-   "title": "SK Hynix starts making HBM4E AI memory chips",
-   "what": "SK Hynix has begun mass production of its eight-layer HBM4E chips, which are high-bandwidth memory chips used in AI systems. It is pushing against growing competition from Samsung and Micron.",
-   "why": "The cause is fast-growing demand for AI memory and narrowing competition. Samsung is closing the competitive gap and Micron is preparing to expand production, so SK Hynix is moving early to hold its lead.",
-   "gains": "SK Hynix gains if being first to mass produce HBM4E locks in AI chip customers before Samsung and Micron catch up.",
-   "loses": "Samsung and Micron lose time advantage, and customers who wait may face less choice if SK Hynix secures capacity first.",
-   "for_you": "This shows how a hardware leader defends its position: ship the next generation before rivals do. If you build AI products, memory supply and price will shape what your product can do and what it costs. It also shows a pattern worth studying for any tech company, where being one step ahead is the defence, not patents alone.",
-   "perspective": "A useful way to see it is that high profits in AI memory attract Samsung and Micron, so SK Hynix must keep running faster to stay ahead. What is unknown is whether HBM4E production translates into orders, since the news does not say which customers have committed.",
-   "question": "If rivals can copy the same memory technology within a couple of years, what lasting advantage can any chipmaker actually keep?",
-   "region": "World",
-   "model": {
-    "id": "moat",
-    "why": "Strong AI memory profits attract Samsung and Micron, so the story is about whether SK Hynix has anything rivals cannot quickly copy.",
-    "apply": "First, ask what stops Samsung or Micron from matching SK Hynix: here it is a head start in mass production, not a permanent barrier. Second, ask how fast that head start erodes, which depends on how quickly rivals qualify their own chips with customers. Third, conclude that a lead based on being early must be renewed every product cycle, which is why SK Hynix keeps pushing new versions."
-   },
-   "lesson": "money",
-   "source": {
-    "name": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw?oc=5",
-    "date": "2026-12-28"
-   }
-  },
-  {
-   "title": "Japan's SMBC plans majority control of Yes Bank",
-   "what": "Sumitomo Mitsui Banking Corporation plans to raise its stake in Yes Bank from 24.99% to 51% through a deal valued at more than 1.3 trillion yen, including an open offer for minority shareholders. This would make Yes Bank a subsidiary, with an official announcement expected December 30.",
-   "why": "The news reports that Japan's biggest banks are eyeing Indian lenders, and Yes Bank's own board will meet on December 30 to consider raising funds through equity shares or equity-linked securities. The stated driver is Japanese banks' interest in Indian lenders; the deeper cause is not explained in the news.",
-   "gains": "Yes Bank gains a large, committed foreign parent with capital, and its minority shareholders can sell into the open offer. Yes Bank shares rose 14% over two sessions after the fundraise meeting was announced.",
-   "loses": "Minority shareholders who do not sell may hold a smaller voice once SMBC crosses 51%. Indian rivals face a better-funded competitor.",
-   "for_you": "This is a live example of how foreign capital buys its way into Indian finance, and of how ownership above 50% changes control, not just shareholding. If you ever raise money, study this deal: an open offer for minority shareholders is a protection mechanism you will see again. It also signals that global banks see Indian lending as a growth market worth over 1.3 trillion yen.",
-   "perspective": "A useful way to see it is that control, not just cash, is what changes at 51%, since the parent can set strategy without negotiating. What is unknown is the exact price, the regulator's view, and what SMBC plans to change at Yes Bank after the announcement expected December 30.",
-   "question": "Would you rather own part of a fast-growing bank controlled by a foreign parent, or part of a slower one controlled locally, and what decides it for you?",
-   "region": "India",
-   "model": {
-    "id": "secondorder",
-    "why": "The first-order fact is a stake purchase, but the results that follow, such as control, an open offer and strategy changes, matter more.",
-    "apply": "First, note the first-order event: SMBC raises its stake from 24.99% to 51%. Second, trace the second-order effects: Yes Bank becomes a subsidiary, minority shareholders get an open offer, and the share price already moved 14% in two sessions on the related fundraise news. Third, trace third-order effects: a better-capitalised Yes Bank competes harder, which pressures other Indian lenders."
-   },
-   "lesson": "fundraise",
+   "lesson": "capital",
    "source": {
     "name": "Mint Companies",
-    "url": "https://www.livemint.com/companies/news/smbc-to-raise-yes-bank-stake-above-51-why-japan-s-biggest-banks-are-eyeing-indian-lenders-11798427881498.html",
-    "date": "2026-12-28"
+    "url": "https://www.livemint.com/companies/news/chip-smuggling-scandal-singapore-charges-megaspeed-over-illegal-transfer-of-ai-servers-worth-160-million-to-china-11798507008605.html",
+    "date": "2026-12-29"
    }
   },
   {
-   "title": "Euro heads for worst year since 2015 on Fed hike bets",
-   "what": "The euro is heading for its worst annual fall against the dollar since 2015, even after edging higher on Monday. Traders expect Fed rate hikes while European Central Bank officials are seen holding rates steady in February. The dollar index stood at 106.13, markets gave an 85% chance to a quarter-point Fed increase in January, and the yen stayed near 162 per dollar.",
-   "why": "The cause is a gap in interest rate expectations: US inflation fuelled expectations of Fed hikes, with an 85% probability of a January increase, while the European Central Bank is expected to hold steady. Higher expected US rates make dollar assets pay more, which supports the dollar against other currencies.",
-   "gains": "Holders of dollar assets gain, since a strong dollar raises the value of dollar income when converted to other currencies. US exporters may find it harder, but the news does not state this directly.",
-   "loses": "Countries and companies with dollar debts or dollar import bills lose, since they must pay more in their own currency. The yen sits near 162 per dollar, on intervention watch.",
-   "for_you": "This is a clear lesson in how one number, the expected interest rate, moves currencies across the world. If you build a company that buys cloud services or chips priced in dollars, a strong dollar raises your costs in rupees. Watch the Fed, not just Indian news, because US rates reach your costs through the exchange rate.",
-   "perspective": "A useful way to see it is that money moves toward wherever it earns more, so a rate gap between the Fed and the ECB pulls the dollar up and the euro down. What is unknown is whether the January hike actually happens, since the 85% figure is a market expectation, not a certainty.",
-   "question": "If the Fed hikes in January as markets expect, who in India feels it first: importers, borrowers, or exporters?",
+   "title": "Investors question returns on Alphabet's AI spending",
+   "what": "Alphabet shares fell as investors questioned the returns on its heavy AI spending, with capital expenditure of roughly $200 billion weighing on free cash flow. Tighter US curbs on AI chip exports due from January 1 and year-end profit booking added pressure on tech stocks.",
+   "why": "Spending about $200 billion reduces the cash left for shareholders, so investors want evidence that this spending will produce future profits. The export curbs raise the cost and risk of the hardware Alphabet depends on.",
+   "gains": "Investors who avoided crowded AI trades gain by holding cash or cheaper assets. Competitors with lighter spending may look relatively attractive.",
+   "loses": "Alphabet shareholders bear the risk that the spending earns less than it costs. Chip makers exposed to export curbs face a smaller legal market.",
+   "for_you": "As a future founder, this is the core question you will face: every rupee spent on building should eventually return more than it cost. Large AI spending is only justified if it creates something customers pay for. Watch how Alphabet explains the payback period, because that logic is the same one you will use at small scale.",
+   "perspective": "A share price falling on spending doubts shows investors weighing future cash against present cost. What is unknown is the actual return on that $200 billion, which even Alphabet may not know yet.",
+   "question": "Is heavy AI spending an investment in future profits, or a cost with no clear payback?",
    "region": "World",
    "model": {
-    "id": "machine",
-    "why": "One change, expected Fed rate hikes, travels through a chain: higher dollar returns, a stronger dollar, weaker euro and yen.",
-    "apply": "First, find the starting point: inflation in the US fuelled expectations of a quarter-point Fed hike in January with 85% probability. Second, follow the chain: higher expected US rates attract money to dollars, lifting the dollar index to 106.13. Third, see the endpoints: the euro faces its worst year since 2015 and the yen sits near 162 per dollar, with each currency's move explained by the same starting change."
+    "id": "owner",
+    "why": "Thinking like an owner reframes the story: a share is part of a business, and the question is whether the cash spent will produce more cash for owners.",
+    "apply": "First, note the business spent about $200 billion on capital expenditure. Second, ask what cash that spending will generate and when. Third, since free cash flow is already reduced, the owner's verdict depends entirely on future returns, which is exactly why the share price fell when investors lost confidence in that answer."
+   },
+   "lesson": "profit",
+   "source": {
+    "name": "Economic Times Markets",
+    "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/alphabet-stock-why-google-parent-shares-are-under-pressure/slideshow/137130345.cms",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "title": "Tanker attacks near Hormuz lift oil prices",
+   "what": "Oil prices rose after tanker attacks in the Strait of Hormuz revived concerns about supply. Indian shares saw a muted start as the attacks lifted oil prices, and Indian government bonds also weakened as crude climbed.",
+   "why": "The Strait of Hormuz is a route for a large share of the world's oil. Attacks on tankers raise fears that less oil will reach buyers, and buyers bid prices up in advance of any actual shortage. India imports much of its oil, so higher crude raises its import bill.",
+   "gains": "Oil producers gain from higher prices. Traders holding oil gain as the price rises.",
+   "loses": "Importing countries like India pay more. Indian companies with fuel-heavy costs see margins squeezed, and bond investors lost as yields rose.",
+   "for_you": "Energy prices flow into the cost of running data centres, transport and manufacturing, which touches any technology business you build. Also notice how a single geographic event moves Indian shares and bonds the same day, which is a lesson in how connected markets are.",
+   "perspective": "The price move reflects fear of lost supply, not yet confirmed lost supply, so it can reverse if tensions ease. What is unknown is whether attacks continue and how much actual shipping is disrupted.",
+   "question": "Would you change a business plan because of an oil price spike, or treat it as temporary?",
+   "region": "World",
+   "model": {
+    "id": "supplydemand",
+    "why": "The story is a direct supply and demand event: feared reduced supply with unchanged demand pushes the price up.",
+    "apply": "First, identify the supply side: tanker attacks threaten oil shipments through Hormuz. Second, demand did not change, so buyers compete for a possibly smaller future supply, raising the price. Third, trace the chain: higher crude raises India's import cost, pressures the rupee and bonds, and dampens shares, all from one supply fear."
    },
    "lesson": "currency",
    "source": {
-    "name": "Economic Times Markets",
-    "url": "https://economictimes.indiatimes.com/markets/forex/euro-set-for-worst-year-since-2015-yen-on-intervention-watch/articleshow/137094842.cms",
-    "date": "2026-12-28"
+    "name": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "title": "Indian shares rebound on foreign inflows and bank buying",
+   "what": "The Sensex and the Nifty recovered on Tuesday after falling in early trade. The rebound came on fresh foreign fund inflows, buying in bank stocks and a positive trend in Asian equities.",
+   "why": "The news states three causes: foreign money coming in, domestic buying of bank shares, and strength across Asian markets. It does not explain what drove the early fall or the foreign inflows themselves.",
+   "gains": "Investors holding Indian shares gain as prices recover. Banks gain from direct buying support.",
+   "loses": "Traders who sold during the early fall locked in lower prices before the rebound. Anyone who bought at the morning low captured the gain, but those who waited missed it.",
+   "for_you": "This shows how short-term price moves are driven by flows of money, not by changes in what businesses are worth. As a founder, you will care about the long-term value of what you build, not the daily mood of markets. Learning to separate the two early will keep you from making decisions based on noise.",
+   "perspective": "A same-day fall and rebound shows how quickly sentiment can swing within hours. What is unknown is whether the foreign inflows will continue, since the news gives no reason for them.",
+   "question": "If prices can swing this much in one day on flows alone, how much should daily moves guide any decision you make?",
+   "region": "India",
+   "model": {
+    "id": "mrmarket",
+    "why": "The story is a clear case of Mr Market: the price moved sharply both ways in one day, reflecting mood and money flows rather than any change in the businesses themselves.",
+    "apply": "First, note that nothing about Indian companies' earnings changed during the day. Second, the fall and recovery came from foreign fund flows, bank buying and Asian market trends, which are mood and money, not business facts. Third, conclude that the day's price range tells you about other people's behaviour, not about the value of the underlying companies."
+   },
+   "lesson": "price",
+   "source": {
+    "name": "The Hindu Business",
+    "url": "https://www.thehindu.com/business/stock-markets-rebound-after-falling-in-early-trade/article71867514.ece",
+    "date": "2026-12-29"
    }
   }
  ],
@@ -122,79 +122,79 @@
    {
     "id": "nifty50",
     "name": "Nifty 50",
-    "value": 25280.4,
+    "value": 25390.65,
     "unit": "",
-    "asof": "2026-12-24",
-    "day": -0.96,
+    "asof": "2026-12-28",
+    "day": 0.44,
     "week": null,
     "month": null,
     "line": [
      25562.55,
      25465.2,
      25526.0,
-     25280.4
+     25280.4,
+     25390.65
     ]
    },
    {
     "id": "niftybank",
     "name": "Nifty Bank",
-    "value": 62977.1,
+    "value": 63391.75,
     "unit": "",
-    "asof": "2026-12-24",
-    "day": -0.02,
+    "asof": "2026-12-28",
+    "day": 0.66,
     "week": null,
     "month": null,
     "line": [
      62906.95,
      62739.0,
      62990.5,
-     62977.1
+     62977.1,
+     63391.75
     ]
    },
    {
     "id": "niftyit",
     "name": "Nifty IT",
-    "value": 31582.5,
+    "value": 31871.55,
     "unit": "",
-    "asof": "2026-12-24",
-    "day": -2.38,
+    "asof": "2026-12-28",
+    "day": 0.92,
     "week": null,
     "month": null,
     "line": [
      32741.8,
      32772.1,
      32353.1,
-     31582.5
+     31582.5,
+     31871.55
     ]
    },
    {
     "id": "inda",
     "name": "India shares fund (US-listed)",
-    "value": 51.94,
+    "value": 51.74,
     "unit": "",
-    "asof": "2026-12-24",
-    "day": -0.61,
+    "asof": "2026-12-28",
+    "day": -0.39,
     "week": null,
     "month": null,
     "line": [
      52.26,
-     51.94
+     51.94,
+     51.74
     ]
    },
    {
     "id": "usdinr",
     "name": "Rupees per dollar",
-    "value": 92.31,
+    "value": 92.84,
     "unit": "",
-    "asof": "2026-12-18",
-    "day": 0.02,
-    "week": -0.02,
-    "month": -1.24,
+    "asof": "2026-12-24",
+    "day": -0.01,
+    "week": 0.6,
+    "month": -0.08,
     "line": [
-     94.48,
-     93.91,
-     93.93,
-     93.93,
      94.04,
      94.24,
      93.92,
@@ -220,21 +220,26 @@
      91.99,
      92.09,
      92.29,
-     92.31
+     92.31,
+     92.37,
+     92.76,
+     92.85,
+     92.84
     ]
    },
    {
     "id": "infy",
     "name": "Infosys (US-listed)",
-    "value": 11.93,
+    "value": 11.82,
     "unit": "",
-    "asof": "2026-12-24",
-    "day": -0.33,
+    "asof": "2026-12-28",
+    "day": -0.92,
     "week": null,
     "month": null,
     "line": [
      11.97,
-     11.93
+     11.93,
+     11.82
     ]
    }
   ],
@@ -284,14 +289,13 @@
    {
     "id": "nasdaq",
     "name": "Nasdaq",
-    "value": 25187.15,
+    "value": 25090.63,
     "unit": "",
-    "asof": "2026-12-24",
-    "day": 0.63,
-    "week": 3.14,
-    "month": 6.12,
+    "asof": "2026-12-28",
+    "day": -0.38,
+    "week": 0.81,
+    "month": 6.38,
     "line": [
-     25366.09,
      25136.27,
      24509.76,
      24328.38,
@@ -320,21 +324,23 @@
      25017.28,
      24745.98,
      25028.96,
-     25187.15
+     25187.15,
+     25090.63
     ]
    },
    {
     "id": "spy",
     "name": "S&P 500 fund",
-    "value": 740.23,
+    "value": 738.58,
     "unit": "",
-    "asof": "2026-12-24",
-    "day": 0.79,
+    "asof": "2026-12-28",
+    "day": -0.22,
     "week": null,
     "month": null,
     "line": [
      734.44,
-     740.23
+     740.23,
+     738.58
     ]
    },
    {
@@ -382,15 +388,13 @@
    {
     "id": "us10y",
     "name": "US 10-year interest rate",
-    "value": 5.02,
+    "value": 5.04,
     "unit": "%",
-    "asof": "2026-12-22",
-    "day": 0.0,
-    "week": 0.18,
-    "month": 0.1,
+    "asof": "2026-12-24",
+    "day": 0.01,
+    "week": 0.05,
+    "month": 0.13,
     "line": [
-     4.88,
-     4.98,
      5.1,
      5.15,
      5.12,
@@ -418,119 +422,140 @@
      4.99,
      4.98,
      5.02,
-     5.02
+     5.02,
+     5.03,
+     5.04
     ]
    },
    {
     "id": "gld",
     "name": "Gold fund",
-    "value": 332.44,
+    "value": 329.02,
     "unit": "",
-    "asof": "2026-12-24",
-    "day": 0.34,
+    "asof": "2026-12-28",
+    "day": -1.03,
     "week": null,
     "month": null,
     "line": [
      331.31,
-     332.44
+     332.44,
+     329.02
     ]
    },
    {
     "id": "panw",
     "name": "Palo Alto Networks",
-    "value": 500.95,
+    "value": 500.11,
     "unit": "",
-    "asof": "2026-12-24",
-    "day": 0.88,
+    "asof": "2026-12-28",
+    "day": -0.17,
     "week": null,
     "month": null,
     "line": [
      496.6,
-     500.95
+     500.95,
+     500.11
     ]
    },
    {
     "id": "crwd",
     "name": "CrowdStrike",
-    "value": 259.64,
+    "value": 259.28,
     "unit": "",
-    "asof": "2026-12-24",
-    "day": 1.0,
+    "asof": "2026-12-28",
+    "day": -0.14,
     "week": null,
     "month": null,
     "line": [
      257.07,
-     259.64
+     259.64,
+     259.28
     ]
    }
   ]
  },
  "markets": {
   "india": {
-   "summary": "On 2026-12-24 the Nifty 50 fell 0.96% to 25280.4 and the Nifty IT index fell 2.38% to 31582.5, while the Nifty Bank was almost unchanged at 62977.1 (down 0.02%). The rupee data is from an earlier date: at 92.31 per dollar on 2026-12-18 it had fallen 1.24% over the month, and later reports put it at 93.10 in early trade.",
-   "difference": "The main difference from earlier sessions is that software and export-facing stocks fell much more than the wider market, while banks held steady despite fresh cyber attack disclosures at several lenders.",
+   "summary": "Indian shares rose on December 28: the Nifty 50 gained 0.44 percent, Nifty Bank gained 0.66 percent, and Nifty IT gained 0.92 percent, while the US-listed India fund slipped 0.39 percent. A news report says the rebound came after an early fall, helped by fresh foreign fund inflows, buying in bank stocks, and a positive trend in Asian equities. Higher US interest rates and rising crude oil weighed on Indian government bonds in the same period.",
+   "difference": "Unlike the weaker sessions before, buying from foreign funds and in bank shares pushed the main indexes back up, while bonds stayed weak because of higher US yields and costlier oil.",
    "drivers": [
     {
-     "cause": "Foreign investors pulling money out of Indian shares",
-     "effect": "Selling by foreign funds pushes share prices down directly, and the news links this to the early-trade fall.",
+     "cause": "Foreign fund inflows and bank stock buying after an early fall",
+     "effect": "Fresh money into shares lifts the Nifty and especially bank-heavy indexes like Nifty Bank.",
      "certainty": "likely"
     },
     {
-     "cause": "Concerns about software exporters, a strong dollar and weak semiconductor recovery",
-     "effect": "These worries reduce expected earnings for IT firms, so IT-heavy indexes fall more than the rest of the market.",
+     "cause": "Rising crude oil after attacks on tankers near Hormuz",
+     "effect": "Costlier oil raises India's import bill and pressures bonds and some shares.",
      "certainty": "likely"
     },
     {
-     "cause": "A series of cyber attack disclosures at Indian banks (Bank of India, Axis Bank, Saraswat Bank)",
-     "effect": "Cyber incidents can hurt bank shares, but the bank index was flat, so any effect was small.",
-     "certainty": "possible"
+     "cause": "Positive trend in Asian equities",
+     "effect": "Stronger regional markets support a rebound in Indian share prices.",
+     "certainty": "likely"
     },
     {
-     "cause": "A weaker rupee against a firm dollar and oil above $90",
-     "effect": "A weaker currency and costly oil raise imported costs and can discourage foreign investors, pressuring shares and keeping bond yields near 7.26%.",
+     "cause": "Rising US Treasury yields",
+     "effect": "Higher US rates pull money away from Indian bonds and can weigh on share valuations.",
      "certainty": "possible"
     }
    ],
    "watch": [
-    "The rupee rate: reports put it at 93.10 per dollar in early trade after 92.31 on 2026-12-18; further falls would add pressure.",
-    "Further cyber incident disclosures from Indian lenders after Bank of India, Axis Bank and Saraswat Bank reports.",
-    "December foreign fund flows, which the news says have been waning."
+    {
+     "date": "2026-12-30",
+     "item": "Indian Oil record date for its 3 rupee per share interim dividend"
+    },
+    {
+     "date": "2027-01-04",
+     "item": "Tata Trusts meeting under the Charity Commissioner deadline to resolve disputes by January 15"
+    },
+    {
+     "date": "2027-01",
+     "item": "Lock-in expiries at about 50 Indian stocks including NSE and Jio Platforms, which can add share supply"
+    }
    ]
   },
   "world": {
-   "summary": "On 2026-12-24 the S&P 500 rose 0.71% to 7430.93 and the Nasdaq rose 0.63% to 25187.15, extending weekly gains of about 3.1%. Brent oil was 93.05 dollars on 2026-12-22, up 11.66% over the week, and the US 10-year interest rate was 5.02% on 2026-12-22, up 0.18 points over the week.",
-   "difference": "US shares rose even though interest rates are high and gold slipped, because rate-hike expectations mainly hit gold and bonds while chip-related worries hit Asian markets harder than US indexes on the day.",
+   "summary": "Over recent days the S&P 500 rose 3.26 percent over a week and 3.19 percent over a month, while the Nasdaq slipped 0.38 percent on December 28 after a 6.38 percent monthly gain. Brent oil jumped 11.66 percent over the week to 93.05 dollars, which Reuters links to attacks on tankers near Hormuz. The US 10-year interest rate rose to 5.04 percent, and the dollar held firm after US strikes on Cuba.",
+   "difference": "Compared with a strong month for US tech shares, the most recent day was softer for the Nasdaq, while oil surged sharply on supply fears and US rates edged higher.",
    "drivers": [
     {
-     "cause": "Expectations that the US Federal Reserve will raise interest rates again, with an 85% chance priced for January",
-     "effect": "Higher expected rates lift bond yields (10-year at 5.02%) and reduce the appeal of gold, which fell for three weeks.",
+     "cause": "Tanker attacks near Hormuz",
+     "effect": "Fear of disrupted oil supply pushes Brent prices up sharply.",
      "certainty": "likely"
     },
     {
-     "cause": "A US bill limiting AI chip exports to China, which Trump said he would not sign but would let become law",
-     "effect": "Chip export uncertainty dampened sentiment, and South Korea's KOSPI fell 1.02% with Samsung and SK Hynix down.",
+     "cause": "US strikes on Cuba",
+     "effect": "The strikes support the dollar and add geopolitical uncertainty to markets.",
      "certainty": "likely"
     },
     {
-     "cause": "Tanker attacks offset by hopes of US-Iran direct talks",
-     "effect": "These forces pushed Brent to 93.05 dollars, up 11.66% over the week to 2026-12-22, with futures edging lower as talk hopes grew.",
-     "certainty": "likely"
+     "cause": "Questions over returns on heavy AI spending, with Alphabet's roughly 200 billion dollars of capital spending weighing on free cash flow",
+     "effect": "Doubts about AI profits can pressure big tech shares like the Nasdaq.",
+     "certainty": "possible"
     },
     {
-     "cause": "Israel's strikes in eastern Lebanon after killing a Hezbollah commander",
-     "effect": "Middle East tension supports oil prices, adding to inflation concerns.",
+     "cause": "Rising US Treasury yields",
+     "effect": "Higher rates make bonds more attractive relative to shares and can cap equity gains.",
      "certainty": "possible"
     }
    ],
    "watch": [
-    "The Federal Reserve's December meeting minutes, named as the main event for the week ahead.",
-    "The fate of the US chip export bill, which Trump will let become law without his signature.",
-    "Whether US-Iran direct talks happen, which the news says is pulling oil futures lower."
+    {
+     "date": "2027-01-02",
+     "item": "Whether American Airlines resumes Cuba flights after the FAA ban, a sign of how long the Cuba disruption lasts"
+    },
+    {
+     "item": "Whether Iran negotiates with the US, after Iran said no talks unless sanctions are lifted and a naval blockade ends"
+    },
+    {
+     "item": "Whether the US imposes tighter curbs on AI chip exports, which news says are due and affect tech earnings"
+    }
    ]
-  },
-  "outlook": {}
+  }
  },
  "days": [
+  "2026-12-29",
   "2026-12-28",
   "2026-12-27"
  ],
@@ -717,7 +742,7 @@
   }
  ],
  "health": {
-  "NSE closing file": "some days missing: HTTP 404",
+  "NSE closing file": "ok, 1 new days",
   "FRED SP500": "ok",
   "FRED NASDAQCOM": "ok",
   "FRED DEXINUS": "ok",

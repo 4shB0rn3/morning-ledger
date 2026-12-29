@@ -1,0 +1,557 @@
+{
+ "version": 1,
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T07:37+00:00",
+ "writer": "z-ai/glm-5.3-flash",
+ "headline": "Bank cyber incidents, oil-driven market jitters and AI spending doubts shaped the day",
+ "thread": "The connecting thread is risk becoming visible: banks face cyber attacks, oil supply fears lift prices, and investors question whether heavy AI spending will pay off. Each story shows a cost or threat that was easy to ignore until it arrived.",
+ "stories": [
+  {
+   "title": "SBI restores digital banking after hours-long outage",
+   "what": "State Bank of India restored its digital services, including YONO and UPI, early Tuesday after an outage lasting several hours. The bank said a technical error caused it. The outage came amid a series of cyber security incidents affecting several Indian banks, and the Finance Ministry has asked public sector banks to step up cyber vigilance and review response plans.",
+   "why": "The stated cause of the SBI outage was a technical error. The wider wave of bank cyber incidents, including one reported by Bandhan Bank on December 28, prompted the ministry's directive. The exact link between the outage and the cyber incidents is not stated.",
+   "gains": "Cyber security firms and service providers gain, because banks now face direct pressure from the government to spend on defences and response plans.",
+   "loses": "Banks lose customer trust and face regulatory scrutiny. Customers who could not pay or transfer money during the outage lost time and confidence in digital banking.",
+   "for_you": "This is a live example of a costly problem in your likely market. Indian banks must now buy better detection, response and resilience, and a founder selling to them should study what the RBI and Finance Ministry advisories actually require. Trust is the product in banking software, and one outage can undo years of it.",
+   "perspective": "The government response shows that cyber risk has moved from an IT issue to a board and ministry issue. What is still unknown is whether the SBI outage was purely technical or connected to the attacks, and how much banks will actually raise security spending.",
+   "question": "If you were building for banks, would you sell prevention, detection, or recovery, and why?",
+   "region": "India",
+   "model": {
+    "id": "lollapalooza",
+    "why": "Several forces are pushing the same way at once: multiple bank incidents, a ministry directive and RBI advisories together create pressure no single event would.",
+    "apply": "First, list the forces: Bandhan Bank's incident, SBI's outage, Standard Chartered's second outage in December, and the ministry's vigilance order. Second, note that each alone might have faded as news. Third, see that together they make security spending close to mandatory for Indian banks, which is the condition a new security company needs."
+   },
+   "lesson": "problem",
+   "source": {
+    "name": "Mint Companies",
+    "url": "https://www.livemint.com/companies/news/sbi-restores-digital-banking-services-including-yono-upi-after-hours-long-outage-amid-cybersecurity-incidents-details-11798514806291.html",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "title": "Singapore charges firm over AI chip smuggling to China",
+   "what": "Singapore prosecutors charged Megaspeed over the illegal transfer of 576 servers worth $161.84 million to China, including servers with Nvidia H800 chips. The case is part of broader investigations into suspected fraud and export-control violations involving restricted AI hardware.",
+   "why": "US and allied rules restrict which AI chips can reach Chinese firms. When a good is restricted but demand stays high, the price gap creates a reason to smuggle. The news states the charges but not the full motive of those involved.",
+   "gains": "Enforcement agencies gain a test case, and compliant chip sellers gain because smuggling, if curbed, protects their pricing in legal channels.",
+   "loses": "The charged firm faces prosecution. Chinese firms that relied on grey-market servers face supply risk, and buyers of such hardware face legal exposure.",
+   "for_you": "Export controls are a structural fact of the AI hardware business, not a one-off. If you build on AI compute, your supply chain can carry legal risk you did not create. Compliance checks on where hardware comes from will become a normal part of buying and selling in this field.",
+   "perspective": "This shows that restrictions create black markets, and enforcement decides how big they get. What is unknown is how many similar cases exist and whether tighter enforcement raises legal chip prices.",
+   "question": "Do export controls protect national security, or mainly create a smuggling business?",
+   "region": "World",
+   "model": {
+    "id": "incentives",
+    "why": "The story is best explained by rewards: restricted chips sell for more in China, so someone gets paid for moving them despite the rules.",
+    "apply": "First, identify who is rewarded: smugglers earn the gap between restricted and open-market prices. Second, identify who is punished: firms caught, like Megaspeed, face charges. Third, predict that enforcement raises the risk cost of smuggling, which either shrinks the trade or raises grey-market prices until the reward justifies the risk again."
+   },
+   "lesson": "capital",
+   "source": {
+    "name": "Mint Companies",
+    "url": "https://www.livemint.com/companies/news/chip-smuggling-scandal-singapore-charges-megaspeed-over-illegal-transfer-of-ai-servers-worth-160-million-to-china-11798507008605.html",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "title": "Investors question returns on Alphabet's AI spending",
+   "what": "Alphabet shares fell as investors questioned the returns on its heavy AI spending, with capital expenditure of roughly $200 billion weighing on free cash flow. Tighter US curbs on AI chip exports due from January 1 and year-end profit booking added pressure on tech stocks.",
+   "why": "Spending about $200 billion reduces the cash left for shareholders, so investors want evidence that this spending will produce future profits. The export curbs raise the cost and risk of the hardware Alphabet depends on.",
+   "gains": "Investors who avoided crowded AI trades gain by holding cash or cheaper assets. Competitors with lighter spending may look relatively attractive.",
+   "loses": "Alphabet shareholders bear the risk that the spending earns less than it costs. Chip makers exposed to export curbs face a smaller legal market.",
+   "for_you": "As a future founder, this is the core question you will face: every rupee spent on building should eventually return more than it cost. Large AI spending is only justified if it creates something customers pay for. Watch how Alphabet explains the payback period, because that logic is the same one you will use at small scale.",
+   "perspective": "A share price falling on spending doubts shows investors weighing future cash against present cost. What is unknown is the actual return on that $200 billion, which even Alphabet may not know yet.",
+   "question": "Is heavy AI spending an investment in future profits, or a cost with no clear payback?",
+   "region": "World",
+   "model": {
+    "id": "owner",
+    "why": "Thinking like an owner reframes the story: a share is part of a business, and the question is whether the cash spent will produce more cash for owners.",
+    "apply": "First, note the business spent about $200 billion on capital expenditure. Second, ask what cash that spending will generate and when. Third, since free cash flow is already reduced, the owner's verdict depends entirely on future returns, which is exactly why the share price fell when investors lost confidence in that answer."
+   },
+   "lesson": "profit",
+   "source": {
+    "name": "Economic Times Markets",
+    "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/alphabet-stock-why-google-parent-shares-are-under-pressure/slideshow/137130345.cms",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "title": "Tanker attacks near Hormuz lift oil prices",
+   "what": "Oil prices rose after tanker attacks in the Strait of Hormuz revived concerns about supply. Indian shares saw a muted start as the attacks lifted oil prices, and Indian government bonds also weakened as crude climbed.",
+   "why": "The Strait of Hormuz is a route for a large share of the world's oil. Attacks on tankers raise fears that less oil will reach buyers, and buyers bid prices up in advance of any actual shortage. India imports much of its oil, so higher crude raises its import bill.",
+   "gains": "Oil producers gain from higher prices. Traders holding oil gain as the price rises.",
+   "loses": "Importing countries like India pay more. Indian companies with fuel-heavy costs see margins squeezed, and bond investors lost as yields rose.",
+   "for_you": "Energy prices flow into the cost of running data centres, transport and manufacturing, which touches any technology business you build. Also notice how a single geographic event moves Indian shares and bonds the same day, which is a lesson in how connected markets are.",
+   "perspective": "The price move reflects fear of lost supply, not yet confirmed lost supply, so it can reverse if tensions ease. What is unknown is whether attacks continue and how much actual shipping is disrupted.",
+   "question": "Would you change a business plan because of an oil price spike, or treat it as temporary?",
+   "region": "World",
+   "model": {
+    "id": "supplydemand",
+    "why": "The story is a direct supply and demand event: feared reduced supply with unchanged demand pushes the price up.",
+    "apply": "First, identify the supply side: tanker attacks threaten oil shipments through Hormuz. Second, demand did not change, so buyers compete for a possibly smaller future supply, raising the price. Third, trace the chain: higher crude raises India's import cost, pressures the rupee and bonds, and dampens shares, all from one supply fear."
+   },
+   "lesson": "currency",
+   "source": {
+    "name": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "title": "Indian shares rebound on foreign inflows and bank buying",
+   "what": "The Sensex and the Nifty recovered on Tuesday after falling in early trade. The rebound came on fresh foreign fund inflows, buying in bank stocks and a positive trend in Asian equities.",
+   "why": "The news states three causes: foreign money coming in, domestic buying of bank shares, and strength across Asian markets. It does not explain what drove the early fall or the foreign inflows themselves.",
+   "gains": "Investors holding Indian shares gain as prices recover. Banks gain from direct buying support.",
+   "loses": "Traders who sold during the early fall locked in lower prices before the rebound. Anyone who bought at the morning low captured the gain, but those who waited missed it.",
+   "for_you": "This shows how short-term price moves are driven by flows of money, not by changes in what businesses are worth. As a founder, you will care about the long-term value of what you build, not the daily mood of markets. Learning to separate the two early will keep you from making decisions based on noise.",
+   "perspective": "A same-day fall and rebound shows how quickly sentiment can swing within hours. What is unknown is whether the foreign inflows will continue, since the news gives no reason for them.",
+   "question": "If prices can swing this much in one day on flows alone, how much should daily moves guide any decision you make?",
+   "region": "India",
+   "model": {
+    "id": "mrmarket",
+    "why": "The story is a clear case of Mr Market: the price moved sharply both ways in one day, reflecting mood and money flows rather than any change in the businesses themselves.",
+    "apply": "First, note that nothing about Indian companies' earnings changed during the day. Second, the fall and recovery came from foreign fund flows, bank buying and Asian market trends, which are mood and money, not business facts. Third, conclude that the day's price range tells you about other people's behaviour, not about the value of the underlying companies."
+   },
+   "lesson": "price",
+   "source": {
+    "name": "The Hindu Business",
+    "url": "https://www.thehindu.com/business/stock-markets-rebound-after-falling-in-early-trade/article71867514.ece",
+    "date": "2026-12-29"
+   }
+  }
+ ],
+ "prices": {
+  "india": [
+   {
+    "id": "nifty50",
+    "name": "Nifty 50",
+    "value": 25390.65,
+    "unit": "",
+    "asof": "2026-12-28",
+    "day": 0.44,
+    "week": null,
+    "month": null,
+    "line": [
+     25562.55,
+     25465.2,
+     25526.0,
+     25280.4,
+     25390.65
+    ]
+   },
+   {
+    "id": "niftybank",
+    "name": "Nifty Bank",
+    "value": 63391.75,
+    "unit": "",
+    "asof": "2026-12-28",
+    "day": 0.66,
+    "week": null,
+    "month": null,
+    "line": [
+     62906.95,
+     62739.0,
+     62990.5,
+     62977.1,
+     63391.75
+    ]
+   },
+   {
+    "id": "niftyit",
+    "name": "Nifty IT",
+    "value": 31871.55,
+    "unit": "",
+    "asof": "2026-12-28",
+    "day": 0.92,
+    "week": null,
+    "month": null,
+    "line": [
+     32741.8,
+     32772.1,
+     32353.1,
+     31582.5,
+     31871.55
+    ]
+   },
+   {
+    "id": "inda",
+    "name": "India shares fund (US-listed)",
+    "value": 51.74,
+    "unit": "",
+    "asof": "2026-12-28",
+    "day": -0.39,
+    "week": null,
+    "month": null,
+    "line": [
+     52.26,
+     51.94,
+     51.74
+    ]
+   },
+   {
+    "id": "usdinr",
+    "name": "Rupees per dollar",
+    "value": 92.84,
+    "unit": "",
+    "asof": "2026-12-24",
+    "day": -0.01,
+    "week": 0.6,
+    "month": -0.08,
+    "line": [
+     94.04,
+     94.24,
+     93.92,
+     93.47,
+     93.47,
+     93.29,
+     92.67,
+     92.91,
+     92.91,
+     92.23,
+     92.99,
+     92.3,
+     92.5,
+     92.98,
+     92.87,
+     92.97,
+     92.73,
+     92.54,
+     92.44,
+     92.67,
+     92.33,
+     92.18,
+     91.99,
+     92.09,
+     92.29,
+     92.31,
+     92.37,
+     92.76,
+     92.85,
+     92.84
+    ]
+   },
+   {
+    "id": "infy",
+    "name": "Infosys (US-listed)",
+    "value": 11.82,
+    "unit": "",
+    "asof": "2026-12-28",
+    "day": -0.92,
+    "week": null,
+    "month": null,
+    "line": [
+     11.97,
+     11.93,
+     11.82
+    ]
+   }
+  ],
+  "world": [
+   {
+    "id": "sp500",
+    "name": "S&P 500",
+    "value": 7430.93,
+    "unit": "",
+    "asof": "2026-12-24",
+    "day": 0.71,
+    "week": 3.26,
+    "month": 3.19,
+    "line": [
+     7592.4,
+     7561.67,
+     7416.59,
+     7340.53,
+     7323.63,
+     7175.83,
+     6910.39,
+     7237.17,
+     7201.09,
+     7182.78,
+     7297.49,
+     7344.73,
+     7404.2,
+     7401.26,
+     7405.98,
+     7297.07,
+     7222.54,
+     7257.08,
+     7258.07,
+     7046.57,
+     7066.17,
+     6984.58,
+     6893.46,
+     6974.08,
+     7196.6,
+     7301.33,
+     7349.16,
+     7318.07,
+     7378.44,
+     7430.93
+    ]
+   },
+   {
+    "id": "nasdaq",
+    "name": "Nasdaq",
+    "value": 25090.63,
+    "unit": "",
+    "asof": "2026-12-28",
+    "day": -0.38,
+    "week": 0.81,
+    "month": 6.38,
+    "line": [
+     25136.27,
+     24509.76,
+     24328.38,
+     24429.88,
+     23879.2,
+     22617.73,
+     24089.56,
+     23733.54,
+     23585.8,
+     24129.5,
+     24479.21,
+     24800.05,
+     24689.01,
+     24773.02,
+     24186.78,
+     23826.04,
+     24026.1,
+     24063.38,
+     23334.34,
+     23587.96,
+     23308.75,
+     23106.43,
+     23448.5,
+     24420.18,
+     24888.18,
+     25017.28,
+     24745.98,
+     25028.96,
+     25187.15,
+     25090.63
+    ]
+   },
+   {
+    "id": "spy",
+    "name": "S&P 500 fund",
+    "value": 738.58,
+    "unit": "",
+    "asof": "2026-12-28",
+    "day": -0.22,
+    "week": null,
+    "month": null,
+    "line": [
+     734.44,
+     740.23,
+     738.58
+    ]
+   },
+   {
+    "id": "brent",
+    "name": "Brent oil, dollars",
+    "value": 93.05,
+    "unit": "",
+    "asof": "2026-12-22",
+    "day": 1.13,
+    "week": 11.66,
+    "month": 2.03,
+    "line": [
+     92.14,
+     95.42,
+     95.17,
+     92.9,
+     92.94,
+     92.88,
+     95.17,
+     92.76,
+     91.2,
+     91.8,
+     96.11,
+     98.14,
+     99.91,
+     99.13,
+     98.28,
+     101.81,
+     99.52,
+     96.89,
+     95.19,
+     101.36,
+     95.7,
+     90.83,
+     84.37,
+     84.28,
+     83.33,
+     85.39,
+     92.59,
+     90.39,
+     92.01,
+     93.05
+    ]
+   },
+   {
+    "id": "us10y",
+    "name": "US 10-year interest rate",
+    "value": 5.04,
+    "unit": "%",
+    "asof": "2026-12-24",
+    "day": 0.01,
+    "week": 0.05,
+    "month": 0.13,
+    "line": [
+     5.1,
+     5.15,
+     5.12,
+     5.1,
+     5.07,
+     5.04,
+     4.92,
+     4.92,
+     4.91,
+     4.85,
+     4.94,
+     4.93,
+     5.06,
+     5.07,
+     5.08,
+     5.01,
+     5.01,
+     5.01,
+     4.92,
+     4.93,
+     4.88,
+     4.86,
+     4.84,
+     4.9,
+     4.99,
+     4.98,
+     5.02,
+     5.02,
+     5.03,
+     5.04
+    ]
+   },
+   {
+    "id": "gld",
+    "name": "Gold fund",
+    "value": 329.02,
+    "unit": "",
+    "asof": "2026-12-28",
+    "day": -1.03,
+    "week": null,
+    "month": null,
+    "line": [
+     331.31,
+     332.44,
+     329.02
+    ]
+   },
+   {
+    "id": "panw",
+    "name": "Palo Alto Networks",
+    "value": 500.11,
+    "unit": "",
+    "asof": "2026-12-28",
+    "day": -0.17,
+    "week": null,
+    "month": null,
+    "line": [
+     496.6,
+     500.95,
+     500.11
+    ]
+   },
+   {
+    "id": "crwd",
+    "name": "CrowdStrike",
+    "value": 259.28,
+    "unit": "",
+    "asof": "2026-12-28",
+    "day": -0.14,
+    "week": null,
+    "month": null,
+    "line": [
+     257.07,
+     259.64,
+     259.28
+    ]
+   }
+  ]
+ },
+ "markets": {
+  "india": {
+   "summary": "Indian shares rose on December 28: the Nifty 50 gained 0.44 percent, Nifty Bank gained 0.66 percent, and Nifty IT gained 0.92 percent, while the US-listed India fund slipped 0.39 percent. A news report says the rebound came after an early fall, helped by fresh foreign fund inflows, buying in bank stocks, and a positive trend in Asian equities. Higher US interest rates and rising crude oil weighed on Indian government bonds in the same period.",
+   "difference": "Unlike the weaker sessions before, buying from foreign funds and in bank shares pushed the main indexes back up, while bonds stayed weak because of higher US yields and costlier oil.",
+   "drivers": [
+    {
+     "cause": "Foreign fund inflows and bank stock buying after an early fall",
+     "effect": "Fresh money into shares lifts the Nifty and especially bank-heavy indexes like Nifty Bank.",
+     "certainty": "likely"
+    },
+    {
+     "cause": "Rising crude oil after attacks on tankers near Hormuz",
+     "effect": "Costlier oil raises India's import bill and pressures bonds and some shares.",
+     "certainty": "likely"
+    },
+    {
+     "cause": "Positive trend in Asian equities",
+     "effect": "Stronger regional markets support a rebound in Indian share prices.",
+     "certainty": "likely"
+    },
+    {
+     "cause": "Rising US Treasury yields",
+     "effect": "Higher US rates pull money away from Indian bonds and can weigh on share valuations.",
+     "certainty": "possible"
+    }
+   ],
+   "watch": [
+    {
+     "date": "2026-12-30",
+     "item": "Indian Oil record date for its 3 rupee per share interim dividend"
+    },
+    {
+     "date": "2027-01-04",
+     "item": "Tata Trusts meeting under the Charity Commissioner deadline to resolve disputes by January 15"
+    },
+    {
+     "date": "2027-01",
+     "item": "Lock-in expiries at about 50 Indian stocks including NSE and Jio Platforms, which can add share supply"
+    }
+   ]
+  },
+  "world": {
+   "summary": "Over recent days the S&P 500 rose 3.26 percent over a week and 3.19 percent over a month, while the Nasdaq slipped 0.38 percent on December 28 after a 6.38 percent monthly gain. Brent oil jumped 11.66 percent over the week to 93.05 dollars, which Reuters links to attacks on tankers near Hormuz. The US 10-year interest rate rose to 5.04 percent, and the dollar held firm after US strikes on Cuba.",
+   "difference": "Compared with a strong month for US tech shares, the most recent day was softer for the Nasdaq, while oil surged sharply on supply fears and US rates edged higher.",
+   "drivers": [
+    {
+     "cause": "Tanker attacks near Hormuz",
+     "effect": "Fear of disrupted oil supply pushes Brent prices up sharply.",
+     "certainty": "likely"
+    },
+    {
+     "cause": "US strikes on Cuba",
+     "effect": "The strikes support the dollar and add geopolitical uncertainty to markets.",
+     "certainty": "likely"
+    },
+    {
+     "cause": "Questions over returns on heavy AI spending, with Alphabet's roughly 200 billion dollars of capital spending weighing on free cash flow",
+     "effect": "Doubts about AI profits can pressure big tech shares like the Nasdaq.",
+     "certainty": "possible"
+    },
+    {
+     "cause": "Rising US Treasury yields",
+     "effect": "Higher rates make bonds more attractive relative to shares and can cap equity gains.",
+     "certainty": "possible"
+    }
+   ],
+   "watch": [
+    {
+     "date": "2027-01-02",
+     "item": "Whether American Airlines resumes Cuba flights after the FAA ban, a sign of how long the Cuba disruption lasts"
+    },
+    {
+     "item": "Whether Iran negotiates with the US, after Iran said no talks unless sanctions are lifted and a naval blockade ends"
+    },
+    {
+     "item": "Whether the US imposes tighter curbs on AI chip exports, which news says are due and affect tech earnings"
+    }
+   ]
+  }
+ }
+}
