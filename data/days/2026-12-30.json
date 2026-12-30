@@ -1,0 +1,540 @@
+{
+ "version": 1,
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T07:10+00:00",
+ "writer": "z-ai/glm-5.3-flash",
+ "headline": "Google's AI code theft, rising Indian payment fraud, a strong dollar, a startup shutdown, and AI regulation hearings shaped the day.",
+ "thread": "The connective tissue is trust and security: code theft, payment fraud, and coming AI rules all raise the price of being trusted, while a strong dollar and a failed self-driving startup show how funding conditions and execution decide who survives.",
+ "stories": [
+  {
+   "title": "Hacker steals code from Google's Gemini AI models",
+   "what": "A hacker broke into a cloud testing environment and stole code from Google's Gemini 4 Hydrogen and Gemini 4 Carbon AI models. The FBI will investigate. Google confirmed the breach of code from recently released AI models.",
+   "why": "The news does not state how the testing environment was breached. AI model code has become valuable, which gives attackers a reason to target it.",
+   "gains": "Cyber security firms and security engineers gain, because companies that fear similar theft will spend more on protection.",
+   "loses": "Google loses face and possibly competitive advantage if the stolen code helps rivals. Other AI firms lose confidence that their own environments are safe.",
+   "for_you": "If you build a technology company, this shows that even the best-resourced firms get breached, usually at overlooked edges like testing environments. It also signals that security spending around AI is growing, which is where a cyber security founder can look for problems worth solving.",
+   "perspective": "The real damage depends on what the code reveals and whether it is copied, which is unknown. Treat it as a reminder that valuable intellectual property attracts attackers regardless of company size.",
+   "question": "If a giant like Google cannot fully protect its crown jewels, what would you protect differently in a small company with almost no budget?",
+   "region": "World",
+   "model": {
+    "id": "incentives",
+    "why": "Attackers go where the reward is highest relative to the difficulty. AI model code has become a high-reward target, which explains why someone spent effort breaching a testing environment.",
+    "apply": "First, identify what attackers are rewarded for: here, frontier AI code. Second, note that rewards rose as AI became commercially central. Third, expect defenders to be attacked hardest where protection is weakest, like test systems rather than production. That predicts more breaches at less-guarded edges."
+   },
+   "lesson": "defence",
+   "source": {
+    "name": "Mint Companies",
+    "url": "https://www.livemint.com/companies/news/fbi-to-investigate-as-google-says-hacker-stole-software-code-from-recently-released-ai-models-11798598159619.html",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "title": "RBI data shows payment frauds up sharply in 2026",
+   "what": "The Reserve Bank of India's data shows fraudulent transactions reported in India's payment systems rose 40.6%, from 25.03 lakh cases in 2025 to 35.2 lakh in 2026. The value involved jumped nearly 30% to ₹5,022 crore. This follows cyber fraud incidents at banks making news.",
+   "why": "The report links the rise to more cyber fraud incidents targeting banks. The stated cause is not fully clear, but payment volumes keep growing and attackers follow the money.",
+   "gains": "Fraud-detection vendors, cyber security firms and compliance toolmakers gain, since banks must spend to meet RBI scrutiny.",
+   "loses": "Banks and payment firms lose money directly and face regulatory pressure. Customers bear losses and friction from more checks.",
+   "for_you": "India's payment rails are huge and increasingly attacked, which is a costly, growing problem. A founder in cyber security could build fraud detection or secure payment tooling for banks and smaller lenders who cannot afford large security teams.",
+   "perspective": "Volume of cases and value lost are different measures; cases rose 40.6% while value rose nearly 30%, so the average case may be shrinking. What is unknown is how much of the rise reflects more fraud versus better reporting.",
+   "question": "Would you rather sell fraud prevention to a few large banks or to thousands of small firms that are easier to breach?",
+   "region": "India",
+   "model": {
+    "id": "supplydemand",
+    "why": "Fraud is a market too: attackers supply attacks where targets and payouts are plentiful. India's exploding digital payment volume is the demand side that pulls attackers in.",
+    "apply": "Step one: payment transactions in India keep rising, so the pool of targets grows. Step two: attackers move toward that pool, so fraud cases rise 40.6%. Step three: that creates demand for protection, and suppliers of security tools respond. The imbalance between attack supply and defence supply is the business opening."
+   },
+   "lesson": "problem",
+   "source": {
+    "name": "The Hindu Business",
+    "url": "https://www.thehindu.com/data/rbi-report-shows-that-payment-frauds-jumped-nearly-30-to-5022-crore-in-2026/article71870456.ece",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "title": "Dollar near 22-month high as Fed hike bets build",
+   "what": "The dollar is near a 22-month high, with the dollar index on track for a 9% annual gain. Traders expect a January US rate increase, and Treasury yields rose. The euro fell 9.5% and the yen neared a five-month low.",
+   "why": "Investors expect the US Federal Reserve, the US central bank, to raise interest rates, and higher rates make dollar assets pay more, so buyers push the dollar up.",
+   "gains": "Holders of dollar assets gain purchasing power abroad. Exporters to the US may gain from weaker home currencies.",
+   "loses": "Countries and companies that borrowed in dollars face higher repayment costs. Emerging market currencies, including the rupee at 93.65 per dollar on December 30, come under pressure.",
+   "for_you": "A strong dollar raises the cost of dollar-denominated cloud services, chips and software licences for an Indian startup. It also affects when Indian investors move money into or out of Indian shares, which shapes funding conditions for founders.",
+   "perspective": "Rate expectations can change fast once Fed minutes are released, so the dollar's peak may not hold. What is unknown is whether inflation forces the Fed to keep tightening or pause.",
+   "question": "If the dollar stays strong for two more years, how would that change what you build and who you sell to?",
+   "region": "World",
+   "model": {
+    "id": "machine",
+    "why": "The economy works as chained transactions: one person's spending is another's income. Rate expectations change borrowing and spending, and those changes travel through currencies and trade.",
+    "apply": "Start with the Fed expected to hike rates. That makes dollar assets pay more, so global money flows toward dollars and the dollar index gains 9% for the year. Weaker currencies then make imports and dollar debt costlier for countries like India, which feeds back into company costs and consumer spending."
+   },
+   "lesson": "rates",
+   "source": {
+    "name": "Economic Times Markets",
+    "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-perched-near-22-month-high-ahead-of-fed-minutes/articleshow/137155878.cms",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "title": "Bengaluru self-driving startup Minus Zero shuts down",
+   "what": "Minus Zero, a Bengaluru startup that spent five years building self-driving technology for Indian roads, is winding down operations. Co-founder Gagandeep Reehal said the company underestimated the gap between technological feasibility, commercial viability and ecosystem readiness.",
+   "why": "The founder's stated cause is that the technology worked in principle, but the surrounding conditions, meaning customers ready to pay and an ecosystem ready to support it, were not there.",
+   "gains": "Rivals and later entrants gain free lessons about what fails in Indian autonomous driving without paying the same tuition.",
+   "loses": "The founders, employees and investors lose five years of work and capital. India's self-driving talent pool disperses.",
+   "for_you": "This is a direct lesson for a future founder: a working technology is not a business. Before committing years, test whether a customer will pay, at what price, and whether the ecosystem, meaning roads, rules and partners, is ready.",
+   "perspective": "Five years is a long runway, so this was not a cash crunch after months but a slow discovery that the market was not ready. What is unknown is whether a better-timed version of the idea could still work in India.",
+   "question": "What evidence would convince you, before writing code, that customers will actually pay for your product?",
+   "region": "India",
+   "model": {
+    "id": "inversion",
+    "why": "The founder himself explained the failure: feasibility without commercial viability. Inversion asks how a startup dies, and this story is a clean answer.",
+    "apply": "List how deep-tech startups fail: technology that works but nobody buys, an ecosystem that is not ready, and costs that outrun revenue. Then check Minus Zero against each: the co-founder confirmed the gap between feasibility, viability and readiness. Avoiding those three failure modes becomes your checklist before you build."
+   },
+   "lesson": "problem",
+   "source": {
+    "name": "Mint Companies",
+    "url": "https://www.livemint.com/companies/news/bengalurubased-deeptech-startup-minus-zero-to-wind-down-operations-after-five-years-announces-co-founder-here-s-why-11798601067784.html",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "title": "AI bosses including Musk and Altman face US Congress",
+   "what": "Musk, Altman and other AI bosses will testify before US Congress as Democrats seek regulation of artificial intelligence. The hearings are being prepared by incoming lawmakers who want greater accountability from technology companies.",
+   "why": "Lawmakers want accountability as AI systems spread through the economy. The news does not state a specific triggering incident for the hearings.",
+   "gains": "Compliance and governance software firms gain, since new rules create mandatory spending. Large incumbents may also gain if rules raise costs for smaller rivals.",
+   "loses": "AI startups face higher compliance costs and slower product launches. Consumers may see fewer features if rules restrict deployment.",
+   "for_you": "Regulation shapes what an AI or security startup can build and sell, especially if you serve US customers from India. Following these hearings helps you spot compliance needs early, which can become product features rather than obstacles.",
+   "perspective": "Hearings often produce noise before any actual law, so treat the testimony as a signal of direction, not a rule. What is unknown is whether a divided Congress can pass anything binding.",
+   "question": "If strict AI rules arrive, would that help or hurt a small startup competing with big labs?",
+   "region": "World",
+   "model": {
+    "id": "gametheory",
+    "why": "Regulation is a strategic game: companies lobby and position for rules that shape rivals' costs, and each player's best move depends on what lawmakers and competitors do.",
+    "apply": "First, identify the players: AI labs, lawmakers and smaller startups. Second, note each incentive: lawmakers want accountability to show voters, big labs want a seat at the table to influence rules. Third, predict outcomes: large incumbents can afford compliance teams while small firms cannot, so rules may quietly favour incumbents even when aimed at them."
+   },
+   "lesson": "buyer",
+   "source": {
+    "name": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTEd1ZGJyaTBFdUxJMlFyZVBPWE9SNDAxWTAtbHlmdXF0X1FXVE5ZT0VDRllQS2FzXzRGMnFzYmpIdENnazlUSzFJdTg4NW1PQW0wRmNxWm5BaDZNa0tlYTNLQ3dUVVpWZ1JPbmpOMFpGQ0laNkVsc3RLbTRmN0FIbjhzY1lUZlZrOW9Dd3BKRWk0a3RUYnVTaDRjYjdNUDMtUzZYVXBkR3Y?oc=5",
+    "date": "2026-12-30"
+   }
+  }
+ ],
+ "prices": {
+  "india": [
+   {
+    "id": "nifty50",
+    "name": "Nifty 50",
+    "value": 25274.85,
+    "unit": "",
+    "asof": "2026-12-29",
+    "day": -0.46,
+    "week": -1.13,
+    "month": null,
+    "line": [
+     25562.55,
+     25465.2,
+     25526.0,
+     25280.4,
+     25390.65,
+     25274.85
+    ]
+   },
+   {
+    "id": "niftybank",
+    "name": "Nifty Bank",
+    "value": 62849.75,
+    "unit": "",
+    "asof": "2026-12-29",
+    "day": -0.86,
+    "week": -0.09,
+    "month": null,
+    "line": [
+     62906.95,
+     62739.0,
+     62990.5,
+     62977.1,
+     63391.75,
+     62849.75
+    ]
+   },
+   {
+    "id": "niftyit",
+    "name": "Nifty IT",
+    "value": 31752.1,
+    "unit": "",
+    "asof": "2026-12-29",
+    "day": -0.37,
+    "week": -3.02,
+    "month": null,
+    "line": [
+     32741.8,
+     32772.1,
+     32353.1,
+     31582.5,
+     31871.55,
+     31752.1
+    ]
+   },
+   {
+    "id": "inda",
+    "name": "India shares fund (US-listed)",
+    "value": 51.54,
+    "unit": "",
+    "asof": "2026-12-29",
+    "day": -0.39,
+    "week": null,
+    "month": null,
+    "line": [
+     52.26,
+     51.94,
+     51.74,
+     51.54
+    ]
+   },
+   {
+    "id": "usdinr",
+    "name": "Rupees per dollar",
+    "value": 92.84,
+    "unit": "",
+    "asof": "2026-12-24",
+    "day": -0.01,
+    "week": 0.6,
+    "month": -0.08,
+    "line": [
+     94.04,
+     94.24,
+     93.92,
+     93.47,
+     93.47,
+     93.29,
+     92.67,
+     92.91,
+     92.91,
+     92.23,
+     92.99,
+     92.3,
+     92.5,
+     92.98,
+     92.87,
+     92.97,
+     92.73,
+     92.54,
+     92.44,
+     92.67,
+     92.33,
+     92.18,
+     91.99,
+     92.09,
+     92.29,
+     92.31,
+     92.37,
+     92.76,
+     92.85,
+     92.84
+    ]
+   },
+   {
+    "id": "infy",
+    "name": "Infosys (US-listed)",
+    "value": 11.85,
+    "unit": "",
+    "asof": "2026-12-29",
+    "day": 0.25,
+    "week": null,
+    "month": null,
+    "line": [
+     11.97,
+     11.93,
+     11.82,
+     11.85
+    ]
+   }
+  ],
+  "world": [
+   {
+    "id": "sp500",
+    "name": "S&P 500",
+    "value": 7393.4,
+    "unit": "",
+    "asof": "2026-12-29",
+    "day": -0.34,
+    "week": 0.6,
+    "month": 1.31,
+    "line": [
+     7416.59,
+     7340.53,
+     7323.63,
+     7175.83,
+     6910.39,
+     7237.17,
+     7201.09,
+     7182.78,
+     7297.49,
+     7344.73,
+     7404.2,
+     7401.26,
+     7405.98,
+     7297.07,
+     7222.54,
+     7257.08,
+     7258.07,
+     7046.57,
+     7066.17,
+     6984.58,
+     6893.46,
+     6974.08,
+     7196.6,
+     7301.33,
+     7349.16,
+     7318.07,
+     7378.44,
+     7430.93,
+     7418.97,
+     7393.4
+    ]
+   },
+   {
+    "id": "nasdaq",
+    "name": "Nasdaq",
+    "value": 24936.33,
+    "unit": "",
+    "asof": "2026-12-29",
+    "day": -0.61,
+    "week": -0.32,
+    "month": 3.34,
+    "line": [
+     24509.76,
+     24328.38,
+     24429.88,
+     23879.2,
+     22617.73,
+     24089.56,
+     23733.54,
+     23585.8,
+     24129.5,
+     24479.21,
+     24800.05,
+     24689.01,
+     24773.02,
+     24186.78,
+     23826.04,
+     24026.1,
+     24063.38,
+     23334.34,
+     23587.96,
+     23308.75,
+     23106.43,
+     23448.5,
+     24420.18,
+     24888.18,
+     25017.28,
+     24745.98,
+     25028.96,
+     25187.15,
+     25090.63,
+     24936.33
+    ]
+   },
+   {
+    "id": "spy",
+    "name": "S&P 500 fund",
+    "value": 736.27,
+    "unit": "",
+    "asof": "2026-12-29",
+    "day": -0.31,
+    "week": null,
+    "month": null,
+    "line": [
+     734.44,
+     740.23,
+     738.58,
+     736.27
+    ]
+   },
+   {
+    "id": "brent",
+    "name": "Brent oil, dollars",
+    "value": 93.05,
+    "unit": "",
+    "asof": "2026-12-22",
+    "day": 1.13,
+    "week": 11.66,
+    "month": 2.03,
+    "line": [
+     92.14,
+     95.42,
+     95.17,
+     92.9,
+     92.94,
+     92.88,
+     95.17,
+     92.76,
+     91.2,
+     91.8,
+     96.11,
+     98.14,
+     99.91,
+     99.13,
+     98.28,
+     101.81,
+     99.52,
+     96.89,
+     95.19,
+     101.36,
+     95.7,
+     90.83,
+     84.37,
+     84.28,
+     83.33,
+     85.39,
+     92.59,
+     90.39,
+     92.01,
+     93.05
+    ]
+   },
+   {
+    "id": "us10y",
+    "name": "US 10-year interest rate",
+    "value": 5.04,
+    "unit": "%",
+    "asof": "2026-12-28",
+    "day": 0.0,
+    "week": 0.06,
+    "month": 0.19,
+    "line": [
+     5.15,
+     5.12,
+     5.1,
+     5.07,
+     5.04,
+     4.92,
+     4.92,
+     4.91,
+     4.85,
+     4.94,
+     4.93,
+     5.06,
+     5.07,
+     5.08,
+     5.01,
+     5.01,
+     5.01,
+     4.92,
+     4.93,
+     4.88,
+     4.86,
+     4.84,
+     4.9,
+     4.99,
+     4.98,
+     5.02,
+     5.02,
+     5.03,
+     5.04,
+     5.04
+    ]
+   },
+   {
+    "id": "gld",
+    "name": "Gold fund",
+    "value": 324.24,
+    "unit": "",
+    "asof": "2026-12-29",
+    "day": -1.45,
+    "week": null,
+    "month": null,
+    "line": [
+     331.31,
+     332.44,
+     329.02,
+     324.24
+    ]
+   },
+   {
+    "id": "panw",
+    "name": "Palo Alto Networks",
+    "value": 507.71,
+    "unit": "",
+    "asof": "2026-12-29",
+    "day": 1.52,
+    "week": null,
+    "month": null,
+    "line": [
+     496.6,
+     500.95,
+     500.11,
+     507.71
+    ]
+   },
+   {
+    "id": "crwd",
+    "name": "CrowdStrike",
+    "value": 263.13,
+    "unit": "",
+    "asof": "2026-12-29",
+    "day": 1.48,
+    "week": null,
+    "month": null,
+    "line": [
+     257.07,
+     259.64,
+     259.28,
+     263.13
+    ]
+   }
+  ]
+ },
+ "markets": {
+  "india": {
+   "summary": "Indian shares slipped on December 29, with the Nifty 50 down 0.46% on the day and 1.13% over the week, and the Nifty Bank down 0.86% on the day. The Nifty IT index fell 0.37% on the day but 3.02% over the week, the sharpest weekly drop in the set. The rupee at 92.84 per dollar (as of December 24) weakened 0.6% over its week.",
+   "difference": "Compared with the prior week, the drop deepened in IT stocks and banks joined the fall, while the rupee's slight daily move (as of December 24) turned into a weekly weakening. News points to investors rotating away from large blue chips as the Nifty risks ending a decade-long run of yearly gains.",
+   "drivers": [
+    {
+     "cause": "Rotation out of blue chips into new leaders",
+     "effect": "Selling of large, widely held stocks pulls the main indexes down even as some smaller stocks rebound.",
+     "certainty": "likely"
+    },
+    {
+     "cause": "Rising interest rates and a strong dollar",
+     "effect": "Higher rates make fixed returns more attractive than shares and pressure the rupee and gold.",
+     "certainty": "possible"
+    },
+    {
+     "cause": "Foreign fund inflows lifting early trade on cheaper oil",
+     "effect": "Money from abroad and lower oil costs can support a rebound in indexes like the Sensex and Nifty.",
+     "certainty": "possible"
+    }
+   ],
+   "watch": [
+    "Whether the Nifty 50 ends 2026 with a yearly gain or snaps its decade-long streak of annual gains",
+    "The Federal Reserve meeting minutes and any signal on a possible US rate hike, which news links to gold and the dollar",
+    "The rupee's level against the dollar, where one report showed 93.65 in early trade versus 92.84 in the price data from December 24"
+   ]
+  },
+  "world": {
+   "summary": "US stocks eased on December 29, with the S&P 500 down 0.34% on the day but still up 1.31% for the month, and the Nasdaq down 0.61% on the day. Brent oil at 93.05 dollars (as of December 22) had jumped 11.66% over its week, and the US 10-year interest rate at 5.04% (as of December 28) kept rising. Gold fell 1.45% on the day, and security software makers Palo Alto Networks and CrowdStrike both gained about 1.5% on the day.",
+   "difference": "The main change from before is the sharp weekly jump in Brent oil and the continued climb in US interest rates, while the Nasdaq's monthly gain of 3.34% shows tech had been the stronger area before the daily dip.",
+   "drivers": [
+    {
+     "cause": "Houthi attacks on Saudi energy facilities",
+     "effect": "Attacks on oil infrastructure raise the price of oil because supply could be disrupted.",
+     "certainty": "likely"
+    },
+    {
+     "cause": "Expected US rate hikes and Fed minutes",
+     "effect": "Higher expected rates lift bond yields and the dollar, and weigh on gold and share prices.",
+     "certainty": "likely"
+    },
+    {
+     "cause": "Falling memory chip prices and Chinese competition",
+     "effect": "Lower expected profits for chip makers like Micron pull technology indexes down.",
+     "certainty": "likely"
+    }
+   ],
+   "watch": [
+    "The Federal Reserve meeting minutes for clues on whether rates will rise further",
+    "US Energy Information Administration oil inventory data, after an 8.5-million-barrel build in crude stocks was reported",
+    "The US Congress hearing on February 9, 2027 where AI company chiefs will testify about possible regulation"
+   ]
+  }
+ }
+}
