@@ -1,0 +1,549 @@
+{
+ "version": 1,
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T07:13+00:00",
+ "writer": "z-ai/glm-5.3-flash",
+ "headline": "Cyber incidents hit Indian banks and Zoho as Fed rate-hike bets pressure markets",
+ "thread": "Rate-hike expectations in the US lifted yields, weakening the rupee and Indian bonds, while a wave of cyberattacks on banks and software firms showed security demand rising. Both threads matter to a future technology or security founder.",
+ "stories": [
+  {
+   "title": "Jio Payments Bank reports cyber incident amid bank attack wave",
+   "what": "Jio Payments Bank flagged a cyber incident it says was shut down within 32 minutes, with no material impact, and the RBI issued an advisory. It comes amid a wave of cyberattacks that hit nearly a dozen Indian banks and financial firms in December 2026.",
+   "why": "The cause of the wave is not stated in the news. The RBI's Financial Stability Report separately flags emerging cyber and AI-related risks to the financial system.",
+   "gains": "Cyber security firms and specialists gain because banks under attack need more defence spending.",
+   "loses": "Banks lose customer trust and must spend on incident response; customers face disruption risk.",
+   "for_you": "This is a direct signal for a cyber security founder in India. Banks are being hit repeatedly in one month, which suggests buyers with urgent budgets. Learning how payment banks detect and contain attacks is a market you can study now.",
+   "perspective": "Jio Payments Bank says the impact was contained, but the scale of the wider December wave is unclear. Whether these attacks share one cause is not stated.",
+   "question": "If a dozen banks were attacked in one month, what does that tell you about where security budgets will go in 2027?",
+   "region": "India",
+   "model": {
+    "id": "inversion",
+    "why": "When attacks are frequent, it is easier to study how defences fail than how they succeed.",
+    "apply": "List how a bank cyber defence fails: unmonitored entry points, slow detection, no rehearsed response. Jio Payments Bank claims containment in 32 minutes, which implies detection and response were fast. A founder should build for the failure modes, fast detection and fast containment, rather than promising perfect prevention."
+   },
+   "lesson": "problem",
+   "source": {
+    "name": "Mint Companies",
+    "url": "https://www.livemint.com/companies/news/shut-down-within-32-minutes-jio-payments-bank-flags-cyber-incident-says-no-material-impact-rbi-issues-advisory-11798695053503.html",
+    "date": "2026-12-31"
+   }
+  },
+  {
+   "title": "Zoho confirms hackers stole customer data via employee accounts",
+   "what": "Zoho confirmed a data breach after attackers took over two employees' work accounts through social engineering and copied customer records. Customer names, emails, phone numbers and subscription details may be exposed, but the company says passwords, payment data and application data were not.",
+   "why": "The entry method was social engineering, meaning attackers tricked employees rather than breaking the software itself. The news does not state who the attackers were.",
+   "gains": "Security training and identity-protection vendors gain, since human accounts were the weak point.",
+   "loses": "Zoho loses trust and faces questions from business software customers who store sensitive contracts with it.",
+   "for_you": "A major Indian software firm was breached through people, not code. This shows where the durable problem is: identity and human behaviour. A security startup focused on preventing account takeover has a costly, proven problem to sell against.",
+   "perspective": "Zoho says the most sensitive data was untouched, but the full scope of what was copied is still unclear. How customers react over the coming weeks is unknown.",
+   "question": "If your product's security depends on employees not being fooled, how would you design around that?",
+   "region": "India",
+   "model": {
+    "id": "incentives",
+    "why": "Attackers and defenders both respond to rewards; attackers target the cheapest way in, which was people, not systems.",
+    "apply": "Ask who gains from what: attackers gain data by tricking two employees, the cheapest path. Defenders are often rewarded for visible features, not for hardening human processes. To predict future breaches, look for where the cheapest entry point sits, and build a product that raises the attacker's cost there."
+   },
+   "lesson": "problem",
+   "source": {
+    "name": "Mint Companies",
+    "url": "https://www.livemint.com/companies/zoho-data-breach-customer-names-emails-phone-numbers-and-subscription-details-may-be-exposed-11798685752851.html",
+    "date": "2026-12-31"
+   }
+  },
+  {
+   "title": "Indian bonds end worst year in four as Fed hike bets build",
+   "what": "Indian government bonds fell after hawkish Federal Reserve minutes strengthened expectations of US rate hikes. The benchmark 6.94% 2036 bond yield rose 2.5 basis points to 7.2964%, and yields have gained 70 basis points in 2026 amid inflation, high oil prices and tighter policy.",
+   "why": "Traders cited a stronger dollar, rising US Treasury yields, inflation and high oil prices. When US rates look likely to rise, foreign investors can earn more safely in the US, so they demand better returns from Indian bonds.",
+   "gains": "New bond buyers gain because higher yields mean better future payouts.",
+   "loses": "Existing bondholders lose as prices fall, and borrowers face higher funding costs.",
+   "for_you": "If you build a company, this shapes your funding environment. Higher yields mean debt is costlier and investors demand bigger returns from shares, which can cool startup funding. Plan for a world where capital is expensive.",
+   "perspective": "Traders are split on whether the Fed actually raises rates in 2027, so the direction is uncertain. Oil prices and geopolitics could change the picture quickly.",
+   "question": "If borrowing stays expensive for two more years, how would that change how you fund a startup?",
+   "region": "India",
+   "model": {
+    "id": "machine",
+    "why": "One change, US rate expectations, travels through a chain: yields, the rupee, foreign flows and borrowing costs.",
+    "apply": "Trace the chain step by step. Fed minutes raise hike expectations. US yields rise, so foreign money leaves Indian bonds. The rupee weakens, reported at 93.85 per dollar in early trade. Imported oil costs more, feeding inflation, and Indian borrowing costs stay high. Each link passes pressure to the next."
+   },
+   "lesson": "rates",
+   "source": {
+    "name": "Economic Times Markets",
+    "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-buckle-on-last-day-of-worst-year-in-four/articleshow/137189462.cms",
+    "date": "2026-12-31"
+   }
+  },
+  {
+   "title": "Rupee falls to 93.85 per dollar on Fed and oil pressure",
+   "what": "The rupee weakened 14 paise to 93.85 against the dollar in Thursday morning trade. Traders cited a stronger dollar, rising Treasury yields, higher crude prices, geopolitical uncertainty and expectations of Federal Reserve rate hikes. Brent crude climbed 3.23% to 87.04 dollars a barrel.",
+   "why": "When US rates are expected to rise, the dollar pays more, so money moves toward dollar assets. Higher oil prices also matter because India imports oil and must buy dollars to pay for it.",
+   "gains": "Exporters of software services gain, since their dollar earnings convert into more rupees.",
+   "loses": "Importers of oil and electronics lose, and consumers face higher imported-goods prices.",
+   "for_you": "A weaker rupee raises the cost of imported hardware, chips and cloud credits priced in dollars, which hits your startup's costs. On the other hand, if you sell software abroad, your revenue in rupees grows. Price contracts with this in mind.",
+   "perspective": "The price shown here is from Thursday morning trade, while the earlier listed 92.84 figure is dated December 24, so they are not the same day's move. How long the pressure lasts depends on Fed decisions not yet made.",
+   "question": "If you bill customers in dollars, would a weaker rupee change your pricing or hiring plans?",
+   "region": "India",
+   "model": {
+    "id": "supplydemand",
+    "why": "The rupee's price is set by demand for dollars versus rupees, and both sides moved.",
+    "apply": "Demand for dollars rose because traders wanted higher US yields and India needed more dollars for costlier oil. Supply of dollars fell as foreign investors sold Indian shares, with sellers reported at 369.08 crore rupees. With more dollar buyers than sellers, the rupee price fell. Watch both sides, not just the exchange rate."
+   },
+   "lesson": "currency",
+   "source": {
+    "name": "Economic Times Markets",
+    "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-14-paise-to-93-85-against-us-dollar-in-early-trade/articleshow/137187895.cms",
+    "date": "2026-12-31"
+   }
+  },
+  {
+   "title": "US agencies move to retire two widely used encryption systems",
+   "what": "The US National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow them for new digital signatures and key establishment after December 31, 2027. The cutoff comes eight years earlier than the plan set on October 27, following AI-related discoveries urged by the NSA and CISA.",
+   "why": "The news says the change follows AI discoveries about these cryptographic systems, though the technical detail of what was found is not stated. Standards bodies act when they judge the risk of waiting higher than the cost of switching.",
+   "gains": "Firms that sell post-quantum or upgraded cryptography gain a forced, dated migration market.",
+   "loses": "Every software maker using P-256 or Ed25519 must rebuild parts of their security, at real cost, on a deadline.",
+   "for_you": "This is a rare case of regulation creating a dated, mandatory market for security work. Every product using these algorithms must migrate before the end of 2027. A founder with migration tooling or expertise has a customer base with a legal deadline.",
+   "perspective": "The exact AI discovery behind the early cutoff is not described in the news. How quickly companies actually migrate, and whether the deadline holds, is unknown.",
+   "question": "Would you build a product on a deprecated algorithm to move fast, or pay the migration cost now?",
+   "region": "World",
+   "model": {
+    "id": "disruption",
+    "why": "A new standard creates value for new cryptography while making existing systems worthless at the same time.",
+    "apply": "The old way, P-256 and Ed25519, loses official approval after 2027, so products built on it lose compliance value. The new way, replacement algorithms, gains a captive market because buyers must switch. Growth and loss arrive together, and the founder's job is to stand on the gaining side of the switch."
+   },
+   "lesson": "defence",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+    "date": "2026-12-31"
+   }
+  }
+ ],
+ "prices": {
+  "india": [
+   {
+    "id": "nifty50",
+    "name": "Nifty 50",
+    "value": 25078.65,
+    "unit": "",
+    "asof": "2026-12-30",
+    "day": -0.78,
+    "week": -1.52,
+    "month": null,
+    "line": [
+     25562.55,
+     25465.2,
+     25526.0,
+     25280.4,
+     25390.65,
+     25274.85,
+     25078.65
+    ]
+   },
+   {
+    "id": "niftybank",
+    "name": "Nifty Bank",
+    "value": 62653.45,
+    "unit": "",
+    "asof": "2026-12-30",
+    "day": -0.31,
+    "week": -0.14,
+    "month": null,
+    "line": [
+     62906.95,
+     62739.0,
+     62990.5,
+     62977.1,
+     63391.75,
+     62849.75,
+     62653.45
+    ]
+   },
+   {
+    "id": "niftyit",
+    "name": "Nifty IT",
+    "value": 31749.55,
+    "unit": "",
+    "asof": "2026-12-30",
+    "day": -0.01,
+    "week": -3.12,
+    "month": null,
+    "line": [
+     32741.8,
+     32772.1,
+     32353.1,
+     31582.5,
+     31871.55,
+     31752.1,
+     31749.55
+    ]
+   },
+   {
+    "id": "inda",
+    "name": "India shares fund (US-listed)",
+    "value": 51.13,
+    "unit": "",
+    "asof": "2026-12-30",
+    "day": -0.8,
+    "week": null,
+    "month": null,
+    "line": [
+     52.26,
+     51.94,
+     51.74,
+     51.54,
+     51.13
+    ]
+   },
+   {
+    "id": "usdinr",
+    "name": "Rupees per dollar",
+    "value": 92.84,
+    "unit": "",
+    "asof": "2026-12-24",
+    "day": -0.01,
+    "week": 0.6,
+    "month": -0.08,
+    "line": [
+     94.04,
+     94.24,
+     93.92,
+     93.47,
+     93.47,
+     93.29,
+     92.67,
+     92.91,
+     92.91,
+     92.23,
+     92.99,
+     92.3,
+     92.5,
+     92.98,
+     92.87,
+     92.97,
+     92.73,
+     92.54,
+     92.44,
+     92.67,
+     92.33,
+     92.18,
+     91.99,
+     92.09,
+     92.29,
+     92.31,
+     92.37,
+     92.76,
+     92.85,
+     92.84
+    ]
+   },
+   {
+    "id": "infy",
+    "name": "Infosys (US-listed)",
+    "value": 11.84,
+    "unit": "",
+    "asof": "2026-12-30",
+    "day": -0.08,
+    "week": null,
+    "month": null,
+    "line": [
+     11.97,
+     11.93,
+     11.82,
+     11.85,
+     11.84
+    ]
+   }
+  ],
+  "world": [
+   {
+    "id": "sp500",
+    "name": "S&P 500",
+    "value": 7331.44,
+    "unit": "",
+    "asof": "2026-12-30",
+    "day": -0.84,
+    "week": 0.18,
+    "month": -0.18,
+    "line": [
+     7340.53,
+     7323.63,
+     7175.83,
+     6910.39,
+     7237.17,
+     7201.09,
+     7182.78,
+     7297.49,
+     7344.73,
+     7404.2,
+     7401.26,
+     7405.98,
+     7297.07,
+     7222.54,
+     7257.08,
+     7258.07,
+     7046.57,
+     7066.17,
+     6984.58,
+     6893.46,
+     6974.08,
+     7196.6,
+     7301.33,
+     7349.16,
+     7318.07,
+     7378.44,
+     7430.93,
+     7418.97,
+     7393.4,
+     7331.44
+    ]
+   },
+   {
+    "id": "nasdaq",
+    "name": "Nasdaq",
+    "value": 24729.82,
+    "unit": "",
+    "asof": "2026-12-30",
+    "day": -0.83,
+    "week": -0.07,
+    "month": 1.02,
+    "line": [
+     24328.38,
+     24429.88,
+     23879.2,
+     22617.73,
+     24089.56,
+     23733.54,
+     23585.8,
+     24129.5,
+     24479.21,
+     24800.05,
+     24689.01,
+     24773.02,
+     24186.78,
+     23826.04,
+     24026.1,
+     24063.38,
+     23334.34,
+     23587.96,
+     23308.75,
+     23106.43,
+     23448.5,
+     24420.18,
+     24888.18,
+     25017.28,
+     24745.98,
+     25028.96,
+     25187.15,
+     25090.63,
+     24936.33,
+     24729.82
+    ]
+   },
+   {
+    "id": "spy",
+    "name": "S&P 500 fund",
+    "value": 729.61,
+    "unit": "",
+    "asof": "2026-12-30",
+    "day": -0.9,
+    "week": null,
+    "month": null,
+    "line": [
+     734.44,
+     740.23,
+     738.58,
+     736.27,
+     729.61
+    ]
+   },
+   {
+    "id": "brent",
+    "name": "Brent oil, dollars",
+    "value": 88.09,
+    "unit": "",
+    "asof": "2026-12-29",
+    "day": -2.24,
+    "week": -2.54,
+    "month": -10.24,
+    "line": [
+     92.9,
+     92.94,
+     92.88,
+     95.17,
+     92.76,
+     91.2,
+     91.8,
+     96.11,
+     98.14,
+     99.91,
+     99.13,
+     98.28,
+     101.81,
+     99.52,
+     96.89,
+     95.19,
+     101.36,
+     95.7,
+     90.83,
+     84.37,
+     84.28,
+     83.33,
+     85.39,
+     92.59,
+     90.39,
+     92.01,
+     93.05,
+     90.23,
+     90.11,
+     88.09
+    ]
+   },
+   {
+    "id": "us10y",
+    "name": "US 10-year interest rate",
+    "value": 5.07,
+    "unit": "%",
+    "asof": "2026-12-29",
+    "day": 0.03,
+    "week": 0.05,
+    "month": 0.13,
+    "line": [
+     5.12,
+     5.1,
+     5.07,
+     5.04,
+     4.92,
+     4.92,
+     4.91,
+     4.85,
+     4.94,
+     4.93,
+     5.06,
+     5.07,
+     5.08,
+     5.01,
+     5.01,
+     5.01,
+     4.92,
+     4.93,
+     4.88,
+     4.86,
+     4.84,
+     4.9,
+     4.99,
+     4.98,
+     5.02,
+     5.02,
+     5.03,
+     5.04,
+     5.04,
+     5.07
+    ]
+   },
+   {
+    "id": "gld",
+    "name": "Gold fund",
+    "value": 322.23,
+    "unit": "",
+    "asof": "2026-12-30",
+    "day": -0.62,
+    "week": null,
+    "month": null,
+    "line": [
+     331.31,
+     332.44,
+     329.02,
+     324.24,
+     322.23
+    ]
+   },
+   {
+    "id": "panw",
+    "name": "Palo Alto Networks",
+    "value": 522.92,
+    "unit": "",
+    "asof": "2026-12-30",
+    "day": 3.0,
+    "week": null,
+    "month": null,
+    "line": [
+     496.6,
+     500.95,
+     500.11,
+     507.71,
+     522.92
+    ]
+   },
+   {
+    "id": "crwd",
+    "name": "CrowdStrike",
+    "value": 272.1,
+    "unit": "",
+    "asof": "2026-12-30",
+    "day": 3.41,
+    "week": null,
+    "month": null,
+    "line": [
+     257.07,
+     259.64,
+     259.28,
+     263.13,
+     272.1
+    ]
+   }
+  ]
+ },
+ "markets": {
+  "india": {
+   "summary": "Indian stocks fell on December 30, with the Nifty 50 down 0.78% on the day and 1.52% over the week, while Nifty Bank fell less at 0.31% on the day. Nifty IT was flat on the day but down 3.12% over the week. The rupee price is from December 24, an earlier date, so it cannot be compared with the December 30 stock moves.",
+   "difference": "Compared with earlier in the week, the main new pressure is hawkish US central bank minutes that raised expectations of a US rate hike, which hit Indian bonds and shares together. Some individual stocks still rose on company-specific news, such as Hindustan Copper up 8.48% and Polycab India up 7.96%.",
+   "drivers": [
+    {
+     "cause": "US central bank minutes point to possible rate hikes",
+     "effect": "Higher expected US rates pull foreign money out of Indian shares and push Indian bond yields up, lowering stock prices.",
+     "certainty": "likely"
+    },
+    {
+     "cause": "Middle East conflict pushing crude oil prices up",
+     "effect": "Costlier oil raises India's import bill and hurts companies' costs, weighing on shares.",
+     "certainty": "possible"
+    },
+    {
+     "cause": "Foreign fund outflows",
+     "effect": "Selling by foreign investors adds downward pressure on Indian share prices.",
+     "certainty": "possible"
+    }
+   ],
+   "watch": [
+    "The US central bank's January meeting and any decision on raising interest rates",
+    "December wholesale vehicle numbers from Indian car and bike makers, due later this week",
+    "NTPC Green Energy's planned 30 billion rupee bond sale in January"
+   ]
+  },
+  "world": {
+   "summary": "US stocks fell on December 30, with the S&P 500 down 0.84% and the Nasdaq down 0.83% on the day, though both were roughly flat over the week. The US 10-year interest rate rose to 5.07% as of December 29. Brent oil fell 2.24% on the day as of December 29, an earlier date than the stock prices, so these are not same-day moves.",
+   "difference": "The new factor versus earlier in the week is the release of US central bank meeting minutes, which strengthened rate-hike expectations and pushed interest rates up. Separately, cyber security stocks rose sharply, with Palo Alto Networks up 3.0% and CrowdStrike up 3.41% on December 30, amid a wave of reported cyberattacks on banks and firms in India and Italy.",
+   "drivers": [
+    {
+     "cause": "US central bank minutes raised rate-hike expectations",
+     "effect": "Higher expected interest rates make borrowing costlier and reduce the appeal of shares, especially technology stocks.",
+     "certainty": "likely"
+    },
+    {
+     "cause": "Middle East tensions, including Houthi strikes on Saudi sites and possible US action on Iran",
+     "effect": "Conflict risk can push oil prices up, feeding inflation and keeping interest rates higher for longer.",
+     "certainty": "possible"
+    },
+    {
+     "cause": "A series of major cyberattacks on banks and companies",
+     "effect": "Security incidents lift demand for cyber security firms' shares while hurting affected companies.",
+     "certainty": "possible"
+    }
+   ],
+   "watch": [
+    "The US central bank's January meeting on whether it raises rates",
+    "US decisions on possible strikes involving Iran or Cuba",
+    "Brent oil prices, which fell 10.24% over the month to December 29, for signs the direction reverses"
+   ]
+  }
+ }
+}
