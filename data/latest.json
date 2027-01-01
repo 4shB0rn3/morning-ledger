@@ -1,119 +1,119 @@
 {
  "version": 1,
- "date": "2026-12-31",
- "generated_at": "2026-12-31T07:13+00:00",
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T07:34+00:00",
  "writer": "z-ai/glm-5.3-flash",
- "headline": "Cyber incidents hit Indian banks and Zoho as Fed rate-hike bets pressure markets",
- "thread": "Rate-hike expectations in the US lifted yields, weakening the rupee and Indian bonds, while a wave of cyberattacks on banks and software firms showed security demand rising. Both threads matter to a future technology or security founder.",
+ "headline": "Iran-driven oil surge, Fed hike expectations, a Zapier breach and record UPI volumes shaped the new year's start",
+ "thread": "The same few causes run through most of today: the Fed may keep raising rates, pushing US yields and the dollar up, while Iran tensions lift oil. Both raise costs for India, hit the rupee and bonds, and make investors cautious about expensive technology bets. Meanwhile Zapier's breach shows the security problems that create opportunity for builders.",
  "stories": [
   {
-   "title": "Jio Payments Bank reports cyber incident amid bank attack wave",
-   "what": "Jio Payments Bank flagged a cyber incident it says was shut down within 32 minutes, with no material impact, and the RBI issued an advisory. It comes amid a wave of cyberattacks that hit nearly a dozen Indian banks and financial firms in December 2026.",
-   "why": "The cause of the wave is not stated in the news. The RBI's Financial Stability Report separately flags emerging cyber and AI-related risks to the financial system.",
-   "gains": "Cyber security firms and specialists gain because banks under attack need more defence spending.",
-   "loses": "Banks lose customer trust and must spend on incident response; customers face disruption risk.",
-   "for_you": "This is a direct signal for a cyber security founder in India. Banks are being hit repeatedly in one month, which suggests buyers with urgent budgets. Learning how payment banks detect and contain attacks is a market you can study now.",
-   "perspective": "Jio Payments Bank says the impact was contained, but the scale of the wider December wave is unclear. Whether these attacks share one cause is not stated.",
-   "question": "If a dozen banks were attacked in one month, what does that tell you about where security budgets will go in 2027?",
-   "region": "India",
+   "title": "Oil jumps 7% as Trump weighs Iran strikes",
+   "what": "Brent crude surged 7% on 31 December after President Trump said he was weighing resuming strikes on Iran. Oil ended 2026 as the top commodity gainer. Trump later said 'nothing imminent' on strikes while Tehran seeks regional talks.",
+   "why": "Iran sits near the Strait of Hormuz, a key oil shipping route. Traders raise the price of oil when supply could be disrupted, because insurance and shipping costs rise and shipments could stop. The threat itself, before any strike, moves the price.",
+   "gains": "Oil producers and oil-exporting governments gain revenue as the price they receive rises.",
+   "loses": "Importing countries like India pay more for energy, and their import bills and inflation rise.",
+   "for_you": "Energy prices feed into everything you will build or buy in India, from office power to logistics. A security crisis far away can shape your startup's costs through this chain. It is also a reminder that prices move on expectations, not only on events.",
+   "perspective": "Trump's later comment that nothing is imminent shows how fast the signal can change. What is unknown is whether Iran tensions escalate or ease, and how much of the price rise survives either way.",
+   "question": "If you were setting a 2027 budget today, would you assume oil stays near current levels or build in a big upside surprise?",
+   "region": "World",
    "model": {
-    "id": "inversion",
-    "why": "When attacks are frequent, it is easier to study how defences fail than how they succeed.",
-    "apply": "List how a bank cyber defence fails: unmonitored entry points, slow detection, no rehearsed response. Jio Payments Bank claims containment in 32 minutes, which implies detection and response were fast. A founder should build for the failure modes, fast detection and fast containment, rather than promising perfect prevention."
+    "id": "supplydemand",
+    "why": "The story is a clean case of supply-side fear: buyers demand certainty of supply, sellers hold oil, and price rises before any physical shortage.",
+    "apply": "First, identify the good: Brent crude, at 88.09 dollars on 29 December. Second, identify the change: no oil was actually lost, but the chance of losing shipments went up, so sellers could demand more and buyers paid more. Third, follow the chain: higher oil raises India's import cost and inflation, which feeds the rate and currency stories below."
    },
-   "lesson": "problem",
+   "lesson": "inflation",
    "source": {
-    "name": "Mint Companies",
-    "url": "https://www.livemint.com/companies/news/shut-down-within-32-minutes-jio-payments-bank-flags-cyber-incident-says-no-material-impact-rbi-issues-advisory-11798695053503.html",
-    "date": "2026-12-31"
+    "name": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
+    "date": "2027-01-01"
    }
   },
   {
-   "title": "Zoho confirms hackers stole customer data via employee accounts",
-   "what": "Zoho confirmed a data breach after attackers took over two employees' work accounts through social engineering and copied customer records. Customer names, emails, phone numbers and subscription details may be exposed, but the company says passwords, payment data and application data were not.",
-   "why": "The entry method was social engineering, meaning attackers tricked employees rather than breaking the software itself. The news does not state who the attackers were.",
-   "gains": "Security training and identity-protection vendors gain, since human accounts were the weak point.",
-   "loses": "Zoho loses trust and faces questions from business software customers who store sensitive contracts with it.",
-   "for_you": "A major Indian software firm was breached through people, not code. This shows where the durable problem is: identity and human behaviour. A security startup focused on preventing account takeover has a costly, proven problem to sell against.",
-   "perspective": "Zoho says the most sensitive data was untouched, but the full scope of what was copied is still unclear. How customers react over the coming weeks is unknown.",
-   "question": "If your product's security depends on employees not being fooled, how would you design around that?",
-   "region": "India",
-   "model": {
-    "id": "incentives",
-    "why": "Attackers and defenders both respond to rewards; attackers target the cheapest way in, which was people, not systems.",
-    "apply": "Ask who gains from what: attackers gain data by tricking two employees, the cheapest path. Defenders are often rewarded for visible features, not for hardening human processes. To predict future breaches, look for where the cheapest entry point sits, and build a product that raises the attacker's cost there."
-   },
-   "lesson": "problem",
-   "source": {
-    "name": "Mint Companies",
-    "url": "https://www.livemint.com/companies/zoho-data-breach-customer-names-emails-phone-numbers-and-subscription-details-may-be-exposed-11798685752851.html",
-    "date": "2026-12-31"
-   }
-  },
-  {
-   "title": "Indian bonds end worst year in four as Fed hike bets build",
-   "what": "Indian government bonds fell after hawkish Federal Reserve minutes strengthened expectations of US rate hikes. The benchmark 6.94% 2036 bond yield rose 2.5 basis points to 7.2964%, and yields have gained 70 basis points in 2026 amid inflation, high oil prices and tighter policy.",
-   "why": "Traders cited a stronger dollar, rising US Treasury yields, inflation and high oil prices. When US rates look likely to rise, foreign investors can earn more safely in the US, so they demand better returns from Indian bonds.",
-   "gains": "New bond buyers gain because higher yields mean better future payouts.",
-   "loses": "Existing bondholders lose as prices fall, and borrowers face higher funding costs.",
-   "for_you": "If you build a company, this shapes your funding environment. Higher yields mean debt is costlier and investors demand bigger returns from shares, which can cool startup funding. Plan for a world where capital is expensive.",
-   "perspective": "Traders are split on whether the Fed actually raises rates in 2027, so the direction is uncertain. Oil prices and geopolitics could change the picture quickly.",
-   "question": "If borrowing stays expensive for two more years, how would that change how you fund a startup?",
+   "title": "Indian government bonds fall as US yields climb",
+   "what": "Indian government bonds extended losses into 2027, with the 2036 bond yield reaching 7.3376%. The falls tracked rising US Treasury yields, which ended 2026 at about 5%, and rising oil prices. New Delhi planned an auction of 360 billion rupees the same day.",
+   "why": "A bond yield is the return a buyer gets for lending to the government. When US yields climb, global lenders can earn more safely in America, so Indian bonds must offer more, meaning lower prices. Rising oil adds to India's inflation pressure, which pushes yields up too. One trader said volumes would stay thin, so even modest selling moves prices more.",
+   "gains": "New buyers of government bonds gain, because they can lend at higher yields and lock in the return.",
+   "loses": "Existing bondholders lose market value as prices fall, and the government borrows at higher cost.",
+   "for_you": "If you plan to raise money or keep company cash somewhere, this is the base rate everything is priced off. Higher government yields mean bank loans, venture funding and your own fixed deposits all cost or earn differently. A 7.3376% safe government yield is a high bar for any risky project to clear.",
+   "perspective": "The news gives the mechanism, US yields and oil, but not how much of the 7.3376% comes from each. It is also unclear whether the auction succeeded at that level.",
+   "question": "At a 7.3376% risk-free yield on the government bond, what return would you demand before putting money into a risky startup instead?",
    "region": "India",
    "model": {
     "id": "machine",
-    "why": "One change, US rate expectations, travels through a chain: yields, the rupee, foreign flows and borrowing costs.",
-    "apply": "Trace the chain step by step. Fed minutes raise hike expectations. US yields rise, so foreign money leaves Indian bonds. The rupee weakens, reported at 93.85 per dollar in early trade. Imported oil costs more, feeding inflation, and Indian borrowing costs stay high. Each link passes pressure to the next."
+    "why": "The story is best explained by the economy as linked transactions: one country's rate change travels through lenders' choices into another country's bond prices.",
+    "apply": "Step one, see the first transaction: global lenders compare returns and move money toward whichever government pays more safely. Step two, see the chain: US yields rising pulls money toward America, so Indian bonds must yield more, which is the 7.3376% print. Step three, extend the chain: costlier government borrowing raises borrowing costs for banks, firms and households across India, which slows spending everywhere."
    },
    "lesson": "rates",
    "source": {
     "name": "Economic Times Markets",
-    "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-buckle-on-last-day-of-worst-year-in-four/articleshow/137189462.cms",
-    "date": "2026-12-31"
+    "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-extend-losses-into-2027-track-us-treasury-yields-debt-auction/articleshow/137215750.cms",
+    "date": "2027-01-01"
    }
   },
   {
-   "title": "Rupee falls to 93.85 per dollar on Fed and oil pressure",
-   "what": "The rupee weakened 14 paise to 93.85 against the dollar in Thursday morning trade. Traders cited a stronger dollar, rising Treasury yields, higher crude prices, geopolitical uncertainty and expectations of Federal Reserve rate hikes. Brent crude climbed 3.23% to 87.04 dollars a barrel.",
-   "why": "When US rates are expected to rise, the dollar pays more, so money moves toward dollar assets. Higher oil prices also matter because India imports oil and must buy dollars to pay for it.",
-   "gains": "Exporters of software services gain, since their dollar earnings convert into more rupees.",
-   "loses": "Importers of oil and electronics lose, and consumers face higher imported-goods prices.",
-   "for_you": "A weaker rupee raises the cost of imported hardware, chips and cloud credits priced in dollars, which hits your startup's costs. On the other hand, if you sell software abroad, your revenue in rupees grows. Price contracts with this in mind.",
-   "perspective": "The price shown here is from Thursday morning trade, while the earlier listed 92.84 figure is dated December 24, so they are not the same day's move. How long the pressure lasts depends on Fed decisions not yet made.",
-   "question": "If you bill customers in dollars, would a weaker rupee change your pricing or hiring plans?",
+   "title": "UPI hits record ₹32.4 lakh crore in December",
+   "what": "UPI transactions reached a record ₹32.4 lakh crore in December 2026. Average daily count was 834 million transactions and average daily value was ₹1,04,433 crore. The figures come from The Hindu Business on 1 January.",
+   "why": "The report states the numbers but not the cause, so the reason for the record is unclear. Plausibly more merchants and users joined the network, but the news does not say. What is stated is scale: nearly a billion payments a day now run through one government-built system.",
+   "gains": "Merchants gain a low-cost way to accept digital payments, and payment companies gain transaction volume to build services on.",
+   "loses": "Cash-handling businesses lose ground as payments shift, and any payment provider with poor reliability loses customers.",
+   "for_you": "This is the single most important piece of market context for a technology founder in India. Payments are solved at the pipe level, so your edge must come from something else, like a service on top. It also means any product touching money must handle fraud and reliability at that scale.",
+   "perspective": "A record by volume can hide weak value per transaction, and daily averages hide monthly patterns, neither of which the news provides. What is unknown is whether growth came from new users or existing users paying more often.",
+   "question": "With payment rails free and universal, where would you build your own moat in an India where moving money is a commodity?",
    "region": "India",
    "model": {
-    "id": "supplydemand",
-    "why": "The rupee's price is set by demand for dollars versus rupees, and both sides moved.",
-    "apply": "Demand for dollars rose because traders wanted higher US yields and India needed more dollars for costlier oil. Supply of dollars fell as foreign investors sold Indian shares, with sellers reported at 369.08 crore rupees. With more dollar buyers than sellers, the rupee price fell. Watch both sides, not just the exchange rate."
+    "id": "network",
+    "why": "UPI is a textbook network: every new user and merchant makes the system more useful for all others, pulling in still more users.",
+    "apply": "Step one, note the scale: 834 million transactions a day makes UPI the default way Indians pay. Step two, see the loop: merchants accept it because customers use it, and customers use it because merchants accept it, which is why no rival rail has caught up. Step three, draw the lesson: if you build on UPI you inherit this network's reach but not its moat, since the rails are open to every competitor equally."
    },
-   "lesson": "currency",
+   "lesson": "money",
    "source": {
-    "name": "Economic Times Markets",
-    "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-14-paise-to-93-85-against-us-dollar-in-early-trade/articleshow/137187895.cms",
-    "date": "2026-12-31"
+    "name": "The Hindu Business",
+    "url": "https://www.thehindu.com/business/upi-transactions-hit-record-high-of-324-lakh-crore-in-december/article71879279.ece",
+    "date": "2027-01-01"
    }
   },
   {
-   "title": "US agencies move to retire two widely used encryption systems",
-   "what": "The US National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow them for new digital signatures and key establishment after December 31, 2027. The cutoff comes eight years earlier than the plan set on October 27, following AI-related discoveries urged by the NSA and CISA.",
-   "why": "The news says the change follows AI discoveries about these cryptographic systems, though the technical detail of what was found is not stated. Standards bodies act when they judge the risk of waiting higher than the cost of switching.",
-   "gains": "Firms that sell post-quantum or upgraded cryptography gain a forced, dated migration market.",
-   "loses": "Every software maker using P-256 or Ed25519 must rebuild parts of their security, at real cost, on a deadline.",
-   "for_you": "This is a rare case of regulation creating a dated, mandatory market for security work. Every product using these algorithms must migrate before the end of 2027. A founder with migration tooling or expertise has a customer base with a legal deadline.",
-   "perspective": "The exact AI discovery behind the early cutoff is not described in the news. How quickly companies actually migrate, and whether the deadline holds, is unknown.",
-   "question": "Would you build a product on a deprecated algorithm to move fast, or pay the migration cost now?",
+   "title": "Zapier breach exposed customer records and tokens",
+   "what": "Zapier disclosed that an unauthorized third party used an employee's account to reach Looker, its analytics tool, and abused existing permissions to query customer records and Zap configuration data between 30 March and 27 July 2026. The company said API keys and access tokens may have been compromised. The report does not say how many customers were affected.",
+   "why": "The stated cause is a stolen or misused team member's account, not a flaw in customer systems. An internal analytics tool held wide permissions, so one compromised account became a window into many customers' data. Long access windows without tighter limits made the exposure span months.",
+   "gains": "Security vendors and consultants gain, since businesses will spend more on identity controls, monitoring and audits.",
+   "loses": "Zapier loses customer trust and faces cleanup costs, and affected customers face risk from exposed credentials and configuration data.",
+   "for_you": "If you build any software business, your product is also a security product. The lesson is concrete: least privilege, short-lived tokens and alerts on unusual internal queries. An attacker using an employee's account is a pattern you can design against from day one, and it is also the kind of problem a cyber security company can sell protection against.",
+   "perspective": "The disclosure came long after the March-to-July window, so detection lag is the real failure, and the news does not say when Zapier found out. What is unknown is whether customer tokens were actually misused downstream.",
+   "question": "If one employee account in your company were compromised today, how far could an attacker get before anyone noticed?",
    "region": "World",
    "model": {
-    "id": "disruption",
-    "why": "A new standard creates value for new cryptography while making existing systems worthless at the same time.",
-    "apply": "The old way, P-256 and Ed25519, loses official approval after 2027, so products built on it lose compliance value. The new way, replacement algorithms, gains a captive market because buyers must switch. Growth and loss arrive together, and the founder's job is to stand on the gaining side of the switch."
+    "id": "inversion",
+    "why": "Inversion fits because the breach is best understood by listing what had to fail, rather than imagining what good security looks like.",
+    "apply": "Step one, list the failures in order: an employee account was compromised, the analytics tool held broad permissions, access ran for months without detection, and tokens sat exposed. Step two, invert each item into a design rule: strong identity checks, narrow internal permissions, anomaly alerts and rotating tokens. Step three, treat that list as your minimum product checklist before you write features, since each item was a real cause of real damage."
    },
-   "lesson": "defence",
+   "lesson": "problem",
    "source": {
     "name": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
-    "date": "2026-12-31"
+    "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+    "date": "2027-01-01"
+   }
+  },
+  {
+   "title": "Zepto raises ₹444 crore from existing backers, IPO delayed",
+   "what": "Quick-commerce firm Zepto raised ₹444 crore in a pre-IPO round led by Glade Brook, with Goodwater Capital, Avra Fund and other existing investors joining. The company has no immediate plans to revive its IPO listing.",
+   "why": "The report states the round but not the reason for delaying the IPO, so that is unclear. Raising from existing investors suggests insiders were willing to fund it privately, possibly because market conditions for a listing looked unattractive. The news does not state what those conditions were, so any link to market levels is a guess.",
+   "gains": "Zepto gains cash to keep operating without facing public-market scrutiny now, and its existing investors gain from a smaller round they can influence.",
+   "loses": "Any employee or outside buyer hoping for a near-term listing event loses that exit, and new investors stayed out, which may signal caution.",
+   "for_you": "This shows two funding paths you may face as a founder: extend private rounds from existing backers, or list on public markets. Existing investors funding again is easier but often comes with harder terms. Watch that a startup burning cash for growth, like Zepto, must eventually show profits, which is a business lesson independent of funding.",
+   "perspective": "Notably, Epiq Capital, an investor in Zepto, is raising its next fund while seeing opportunity in AI and deep tech, so private money still flows. What is unknown is Zepto's current losses and whether the IPO delay reflects valuation weakness or regulatory timing.",
+   "question": "If public markets refused your valuation, would you keep growing on private money or cut costs to become profitable and list later?",
+   "region": "India",
+   "model": {
+    "id": "owner",
+    "why": "Think like an owner fits because a share, private or public, is a claim on the cash the business can eventually produce, and this story is about choosing when to sell that claim.",
+    "apply": "Step one, separate the two claims: Zepto the business, which must eventually generate cash for owners, and Zepto the share, whose price depends on who is willing to buy today. Step two, note that management chose private money, ₹444 crore, over a public listing, meaning they judged current private offers better than the price public buyers would pay. Step three, ask the owner question the report cannot answer: when do deliveries become profitable per order, because without that, all funding rounds are only buying time."
+   },
+   "lesson": "fundraise",
+   "source": {
+    "name": "Mint Companies",
+    "url": "https://www.livemint.com/companies/zepto-raises-444-crore-from-existing-backers-in-pre-ipo-round-listing-remains-elusive-11798778770354.html",
+    "date": "2027-01-01"
    }
   }
  ],
@@ -122,11 +122,11 @@
    {
     "id": "nifty50",
     "name": "Nifty 50",
-    "value": 25078.65,
+    "value": 25309.9,
     "unit": "",
-    "asof": "2026-12-30",
-    "day": -0.78,
-    "week": -1.52,
+    "asof": "2026-12-31",
+    "day": 0.92,
+    "week": -0.85,
     "month": null,
     "line": [
      25562.55,
@@ -135,17 +135,18 @@
      25280.4,
      25390.65,
      25274.85,
-     25078.65
+     25078.65,
+     25309.9
     ]
    },
    {
     "id": "niftybank",
     "name": "Nifty Bank",
-    "value": 62653.45,
+    "value": 62959.55,
     "unit": "",
-    "asof": "2026-12-30",
-    "day": -0.31,
-    "week": -0.14,
+    "asof": "2026-12-31",
+    "day": 0.49,
+    "week": -0.05,
     "month": null,
     "line": [
      62906.95,
@@ -154,17 +155,18 @@
      62977.1,
      63391.75,
      62849.75,
-     62653.45
+     62653.45,
+     62959.55
     ]
    },
    {
     "id": "niftyit",
     "name": "Nifty IT",
-    "value": 31749.55,
+    "value": 32097.05,
     "unit": "",
-    "asof": "2026-12-30",
-    "day": -0.01,
-    "week": -3.12,
+    "asof": "2026-12-31",
+    "day": 1.09,
+    "week": -0.79,
     "month": null,
     "line": [
      32741.8,
@@ -173,24 +175,26 @@
      31582.5,
      31871.55,
      31752.1,
-     31749.55
+     31749.55,
+     32097.05
     ]
    },
    {
     "id": "inda",
     "name": "India shares fund (US-listed)",
-    "value": 51.13,
+    "value": 51.09,
     "unit": "",
-    "asof": "2026-12-30",
-    "day": -0.8,
-    "week": null,
+    "asof": "2026-12-31",
+    "day": -0.08,
+    "week": -2.24,
     "month": null,
     "line": [
      52.26,
      51.94,
      51.74,
      51.54,
-     51.13
+     51.13,
+     51.09
     ]
    },
    {
@@ -238,18 +242,19 @@
    {
     "id": "infy",
     "name": "Infosys (US-listed)",
-    "value": 11.84,
+    "value": 11.92,
     "unit": "",
-    "asof": "2026-12-30",
-    "day": -0.08,
-    "week": null,
+    "asof": "2026-12-31",
+    "day": 0.68,
+    "week": -0.42,
     "month": null,
     "line": [
      11.97,
      11.93,
      11.82,
      11.85,
-     11.84
+     11.84,
+     11.92
     ]
    }
   ],
@@ -299,14 +304,13 @@
    {
     "id": "nasdaq",
     "name": "Nasdaq",
-    "value": 24729.82,
+    "value": 24493.17,
     "unit": "",
-    "asof": "2026-12-30",
-    "day": -0.83,
-    "week": -0.07,
-    "month": 1.02,
+    "asof": "2026-12-31",
+    "day": -0.96,
+    "week": -2.14,
+    "month": -1.24,
     "line": [
-     24328.38,
      24429.88,
      23879.2,
      22617.73,
@@ -335,24 +339,26 @@
      25187.15,
      25090.63,
      24936.33,
-     24729.82
+     24729.82,
+     24493.17
     ]
    },
    {
     "id": "spy",
     "name": "S&P 500 fund",
-    "value": 729.61,
+    "value": 723.41,
     "unit": "",
-    "asof": "2026-12-30",
-    "day": -0.9,
-    "week": null,
+    "asof": "2026-12-31",
+    "day": -0.85,
+    "week": -1.5,
     "month": null,
     "line": [
      734.44,
      740.23,
      738.58,
      736.27,
-     729.61
+     729.61,
+     723.41
     ]
    },
    {
@@ -400,14 +406,13 @@
    {
     "id": "us10y",
     "name": "US 10-year interest rate",
-    "value": 5.07,
+    "value": 5.06,
     "unit": "%",
-    "asof": "2026-12-29",
-    "day": 0.03,
-    "week": 0.05,
+    "asof": "2026-12-30",
+    "day": -0.01,
+    "week": 0.04,
     "month": 0.13,
     "line": [
-     5.12,
      5.1,
      5.07,
      5.04,
@@ -436,117 +441,122 @@
      5.03,
      5.04,
      5.04,
-     5.07
+     5.07,
+     5.06
     ]
    },
    {
     "id": "gld",
     "name": "Gold fund",
-    "value": 322.23,
+    "value": 326.88,
     "unit": "",
-    "asof": "2026-12-30",
-    "day": -0.62,
-    "week": null,
+    "asof": "2026-12-31",
+    "day": 1.44,
+    "week": -1.34,
     "month": null,
     "line": [
      331.31,
      332.44,
      329.02,
      324.24,
-     322.23
+     322.23,
+     326.88
     ]
    },
    {
     "id": "panw",
     "name": "Palo Alto Networks",
-    "value": 522.92,
+    "value": 514.17,
     "unit": "",
-    "asof": "2026-12-30",
-    "day": 3.0,
-    "week": null,
+    "asof": "2026-12-31",
+    "day": -1.67,
+    "week": 3.54,
     "month": null,
     "line": [
      496.6,
      500.95,
      500.11,
      507.71,
-     522.92
+     522.92,
+     514.17
     ]
    },
    {
     "id": "crwd",
     "name": "CrowdStrike",
-    "value": 272.1,
+    "value": 269.57,
     "unit": "",
-    "asof": "2026-12-30",
-    "day": 3.41,
-    "week": null,
+    "asof": "2026-12-31",
+    "day": -0.93,
+    "week": 4.86,
     "month": null,
     "line": [
      257.07,
      259.64,
      259.28,
      263.13,
-     272.1
+     272.1,
+     269.57
     ]
    }
   ]
  },
  "markets": {
   "india": {
-   "summary": "Indian stocks fell on December 30, with the Nifty 50 down 0.78% on the day and 1.52% over the week, while Nifty Bank fell less at 0.31% on the day. Nifty IT was flat on the day but down 3.12% over the week. The rupee price is from December 24, an earlier date, so it cannot be compared with the December 30 stock moves.",
-   "difference": "Compared with earlier in the week, the main new pressure is hawkish US central bank minutes that raised expectations of a US rate hike, which hit Indian bonds and shares together. Some individual stocks still rose on company-specific news, such as Hindustan Copper up 8.48% and Polycab India up 7.96%.",
+   "summary": "The Nifty 50 rose 0.92% on December 31 to 25309.9, but was still down 0.85% over the week. The Nifty IT index rose 1.09% that day and Nifty Bank rose 0.49%. News reports say the first session of 2027 opened lower as oil prices surged sharply on Iran tensions, and the rupee fell 44 paise to 93.90 on January 1, though that is a later date than the prices shown.",
+   "difference": "Compared with earlier in the week, the last day of December showed a gain, but the week overall was negative. The main new factor reported since then is a jump in oil prices tied to possible US strikes on Iran, which pushed the rupee down and pressured shares at the start of 2027.",
    "drivers": [
     {
-     "cause": "US central bank minutes point to possible rate hikes",
-     "effect": "Higher expected US rates pull foreign money out of Indian shares and push Indian bond yields up, lowering stock prices.",
+     "cause": "Iran tensions pushing oil prices up",
+     "effect": "Higher oil raises India's import bill, weakens the rupee and can pull share prices down.",
      "certainty": "likely"
     },
     {
-     "cause": "Middle East conflict pushing crude oil prices up",
-     "effect": "Costlier oil raises India's import bill and hurts companies' costs, weighing on shares.",
-     "certainty": "possible"
+     "cause": "Rising US Treasury yields (the interest the US government pays on 10-year loans, at 5.06% on December 30)",
+     "effect": "Higher US yields pull money away from emerging markets like India and pressure Indian bonds and shares.",
+     "certainty": "likely"
     },
     {
-     "cause": "Foreign fund outflows",
-     "effect": "Selling by foreign investors adds downward pressure on Indian share prices.",
+     "cause": "Expectations that the RBI (India's central bank) may raise rates to 6.5% or higher in 2027",
+     "effect": "Higher Indian rates make borrowing costlier and can weigh on share and bond prices.",
      "certainty": "possible"
     }
    ],
    "watch": [
-    "The US central bank's January meeting and any decision on raising interest rates",
-    "December wholesale vehicle numbers from Indian car and bike makers, due later this week",
-    "NTPC Green Energy's planned 30 billion rupee bond sale in January"
+    "January 2027 oil prices and any escalation around Iran and the Strait of Hormuz, which news reports link to the rupee's fall to 93.90",
+    "The rupee exchange rate after the January 1 fall to 93.90 per dollar",
+    "The planned Indian government bond auction of 360 billion rupees mentioned in bond market news"
    ]
   },
   "world": {
-   "summary": "US stocks fell on December 30, with the S&P 500 down 0.84% and the Nasdaq down 0.83% on the day, though both were roughly flat over the week. The US 10-year interest rate rose to 5.07% as of December 29. Brent oil fell 2.24% on the day as of December 29, an earlier date than the stock prices, so these are not same-day moves.",
-   "difference": "The new factor versus earlier in the week is the release of US central bank meeting minutes, which strengthened rate-hike expectations and pushed interest rates up. Separately, cyber security stocks rose sharply, with Palo Alto Networks up 3.0% and CrowdStrike up 3.41% on December 30, amid a wave of reported cyberattacks on banks and firms in India and Italy.",
+   "summary": "US stocks ended 2026 lower: the Nasdaq fell 0.96% on December 31 and was down 2.14% over the week, and the S&P 500 fell 0.84% on December 30. Brent oil was at 88.09 dollars on December 29, down 2.24% that day but the news reports a later 7% surge tied to Iran. The US 10-year interest rate stood at 5.06% on December 30.",
+   "difference": "Earlier in the month the story was falling oil and rising yields; the newest reported development is a 7% oil surge on fears the US may resume strikes on Iran, plus traders now expecting three US Fed rate hikes by June because of inflation risks.",
    "drivers": [
     {
-     "cause": "US central bank minutes raised rate-hike expectations",
-     "effect": "Higher expected interest rates make borrowing costlier and reduce the appeal of shares, especially technology stocks.",
+     "cause": "Possible resumption of US strikes on Iran, reported with a 7% oil surge",
+     "effect": "Higher oil raises costs for companies and consumers and can push stock prices down.",
      "certainty": "likely"
     },
     {
-     "cause": "Middle East tensions, including Houthi strikes on Saudi sites and possible US action on Iran",
-     "effect": "Conflict risk can push oil prices up, feeding inflation and keeping interest rates higher for longer.",
-     "certainty": "possible"
+     "cause": "Traders expecting three Fed rate hikes by June as inflation risks rise",
+     "effect": "Higher expected US rates raise borrowing costs and tend to lower share prices, especially technology shares.",
+     "certainty": "likely"
     },
     {
-     "cause": "A series of major cyberattacks on banks and companies",
-     "effect": "Security incidents lift demand for cyber security firms' shares while hurting affected companies.",
+     "cause": "Concerns about AI investment returns and valuations, reported around Anthropic's falling shares",
+     "effect": "Doubts about AI profits can pull down technology-heavy indexes like the Nasdaq.",
      "certainty": "possible"
     }
    ],
    "watch": [
-    "The US central bank's January meeting on whether it raises rates",
-    "US decisions on possible strikes involving Iran or Cuba",
-    "Brent oil prices, which fell 10.24% over the month to December 29, for signs the direction reverses"
+    "Whether the US resumes strikes on Iran, which news reports tie to the oil surge",
+    "US inflation data and Fed decisions, given traders expect three rate hikes by June",
+    "US corporate earnings for 2027, which analysts expect to grow 16.4%"
    ]
   }
  },
  "days": [
+  "2027-01-01",
   "2026-12-31",
   "2026-12-30",
   "2026-12-29",
@@ -753,7 +763,7 @@
   "Mint Markets": "ok, 35 items",
   "Mint Companies": "ok, 35 items",
   "The Hindu Business": "ok, 60 items",
-  "BBC Business": "ok, 49 items",
+  "BBC Business": "ok, 51 items",
   "CNBC": "ok, 30 items",
   "TechCrunch": "ok, 20 items",
   "The Hacker News": "ok, 50 items",
