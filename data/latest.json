@@ -1,119 +1,97 @@
 {
  "version": 1,
- "date": "2027-01-01",
- "generated_at": "2027-01-01T07:34+00:00",
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T07:00+00:00",
  "writer": "z-ai/glm-5.3-flash",
- "headline": "Iran-driven oil surge, Fed hike expectations, a Zapier breach and record UPI volumes shaped the new year's start",
- "thread": "The same few causes run through most of today: the Fed may keep raising rates, pushing US yields and the dollar up, while Iran tensions lift oil. Both raise costs for India, hit the rupee and bonds, and make investors cautious about expensive technology bets. Meanwhile Zapier's breach shows the security problems that create opportunity for builders.",
+ "headline": "US and Israel strike Iran again, oil futures jump",
+ "thread": "4 stories passed today's checks. Stories that did not pass were left out.",
  "stories": [
   {
-   "title": "Oil jumps 7% as Trump weighs Iran strikes",
-   "what": "Brent crude surged 7% on 31 December after President Trump said he was weighing resuming strikes on Iran. Oil ended 2026 as the top commodity gainer. Trump later said 'nothing imminent' on strikes while Tehran seeks regional talks.",
-   "why": "Iran sits near the Strait of Hormuz, a key oil shipping route. Traders raise the price of oil when supply could be disrupted, because insurance and shipping costs rise and shipments could stop. The threat itself, before any strike, moves the price.",
-   "gains": "Oil producers and oil-exporting governments gain revenue as the price they receive rises.",
-   "loses": "Importing countries like India pay more for energy, and their import bills and inflation rise.",
-   "for_you": "Energy prices feed into everything you will build or buy in India, from office power to logistics. A security crisis far away can shape your startup's costs through this chain. It is also a reminder that prices move on expectations, not only on events.",
-   "perspective": "Trump's later comment that nothing is imminent shows how fast the signal can change. What is unknown is whether Iran tensions escalate or ease, and how much of the price rise survives either way.",
-   "question": "If you were setting a 2027 budget today, would you assume oil stays near current levels or build in a big upside surprise?",
+   "title": "US and Israel strike Iran again, oil futures jump",
+   "what": "The US and Israel launched fresh airstrikes on Iran over the weekend, and West Texas Intermediate oil futures rose nearly 8% before Monday's market reopening. Trump said the US used missiles, aircraft and drones. The UK has evacuated diplomats from Iran.",
+   "why": "Iran's region holds critical global energy supply routes, including shipments through the Strait of Hormuz. Strikes raise fears that oil facilities and shipping will be damaged, so traders bid oil prices up in advance of possible shortages.",
+   "gains": "Oil producers and energy exporters gain because they sell the same barrels at higher prices.",
+   "loses": "Countries that import oil, including India, pay more for energy, which raises costs across the economy.",
+   "for_you": "Energy costs feed into everything a startup pays for: cloud bills, logistics, travel. A future founder should expect higher operating costs and more volatile funding conditions while the conflict lasts.",
+   "perspective": "Markets move on expectations before facts are confirmed, so prices already include some war risk. What is unknown is whether strikes will actually disrupt Hormuz shipments or stay limited.",
+   "question": "If oil stays above $90 for months, which parts of your future business plan would you change first?",
    "region": "World",
    "model": {
     "id": "supplydemand",
-    "why": "The story is a clean case of supply-side fear: buyers demand certainty of supply, sellers hold oil, and price rises before any physical shortage.",
-    "apply": "First, identify the good: Brent crude, at 88.09 dollars on 29 December. Second, identify the change: no oil was actually lost, but the chance of losing shipments went up, so sellers could demand more and buyers paid more. Third, follow the chain: higher oil raises India's import cost and inflation, which feeds the rate and currency stories below."
+    "why": "Oil prices move when buyers fear future supply will shrink faster than sellers can replace it.",
+    "apply": "First, identify the supply side: Iranian and regional production and the Hormuz shipping route. Second, the strikes make traders expect less supply, so buyers bid prices up before any barrel is actually lost. Third, watch whether actual shipments stop, because that decides if the price rise lasts."
    },
-   "lesson": "inflation",
-   "source": {
-    "name": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
-    "date": "2027-01-01"
-   }
-  },
-  {
-   "title": "Indian government bonds fall as US yields climb",
-   "what": "Indian government bonds extended losses into 2027, with the 2036 bond yield reaching 7.3376%. The falls tracked rising US Treasury yields, which ended 2026 at about 5%, and rising oil prices. New Delhi planned an auction of 360 billion rupees the same day.",
-   "why": "A bond yield is the return a buyer gets for lending to the government. When US yields climb, global lenders can earn more safely in America, so Indian bonds must offer more, meaning lower prices. Rising oil adds to India's inflation pressure, which pushes yields up too. One trader said volumes would stay thin, so even modest selling moves prices more.",
-   "gains": "New buyers of government bonds gain, because they can lend at higher yields and lock in the return.",
-   "loses": "Existing bondholders lose market value as prices fall, and the government borrows at higher cost.",
-   "for_you": "If you plan to raise money or keep company cash somewhere, this is the base rate everything is priced off. Higher government yields mean bank loans, venture funding and your own fixed deposits all cost or earn differently. A 7.3376% safe government yield is a high bar for any risky project to clear.",
-   "perspective": "The news gives the mechanism, US yields and oil, but not how much of the 7.3376% comes from each. It is also unclear whether the auction succeeded at that level.",
-   "question": "At a 7.3376% risk-free yield on the government bond, what return would you demand before putting money into a risky startup instead?",
-   "region": "India",
-   "model": {
-    "id": "machine",
-    "why": "The story is best explained by the economy as linked transactions: one country's rate change travels through lenders' choices into another country's bond prices.",
-    "apply": "Step one, see the first transaction: global lenders compare returns and move money toward whichever government pays more safely. Step two, see the chain: US yields rising pulls money toward America, so Indian bonds must yield more, which is the 7.3376% print. Step three, extend the chain: costlier government borrowing raises borrowing costs for banks, firms and households across India, which slows spending everywhere."
-   },
-   "lesson": "rates",
+   "lesson": "cause",
    "source": {
     "name": "Economic Times Markets",
-    "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-extend-losses-into-2027-track-us-treasury-yields-debt-auction/articleshow/137215750.cms",
-    "date": "2027-01-01"
+    "url": "https://economictimes.indiatimes.com/markets/commodities/news/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices/articleshow/137241204.cms",
+    "date": "2027-01-02"
    }
   },
   {
-   "title": "UPI hits record ₹32.4 lakh crore in December",
-   "what": "UPI transactions reached a record ₹32.4 lakh crore in December 2026. Average daily count was 834 million transactions and average daily value was ₹1,04,433 crore. The figures come from The Hindu Business on 1 January.",
-   "why": "The report states the numbers but not the cause, so the reason for the record is unclear. Plausibly more merchants and users joined the network, but the news does not say. What is stated is scale: nearly a billion payments a day now run through one government-built system.",
-   "gains": "Merchants gain a low-cost way to accept digital payments, and payment companies gain transaction volume to build services on.",
-   "loses": "Cash-handling businesses lose ground as payments shift, and any payment provider with poor reliability loses customers.",
-   "for_you": "This is the single most important piece of market context for a technology founder in India. Payments are solved at the pipe level, so your edge must come from something else, like a service on top. It also means any product touching money must handle fraud and reliability at that scale.",
-   "perspective": "A record by volume can hide weak value per transaction, and daily averages hide monthly patterns, neither of which the news provides. What is unknown is whether growth came from new users or existing users paying more often.",
-   "question": "With payment rails free and universal, where would you build your own moat in an India where moving money is a commodity?",
+   "title": "Rupee slips to 93.55 on oil and dollar",
+   "what": "The rupee ended the first trading session of 2027 at 93.55 per dollar, weaker than before. Oil jumped 7% after US officials met on Iran, and the dollar index hit a 22-month high. Traders said further rupee falls toward 94 could bring the Reserve Bank of India into the market.",
+   "why": "India imports much of its oil, so costlier oil means more dollars needed to pay for it. At the same time, a stronger dollar makes holding dollars more attractive, so both forces push the rupee down.",
+   "gains": "Exporters such as software firms gain because their foreign earnings convert into more rupees.",
+   "loses": "Importers and consumers lose as fuel, electronics and other imported goods cost more in rupees.",
+   "for_you": "If you build a software company selling abroad, a weaker rupee raises your rupee revenue from dollar contracts. But imported hardware, cloud credits priced in dollars and foreign travel all get costlier.",
+   "perspective": "The rupee's fall has two stated causes, oil and the dollar, and it is unclear which matters more right now. Central bank intervention near 94 could also change the path suddenly.",
+   "question": "Would you price your future product in rupees or dollars, and how would a falling rupee change that choice?",
    "region": "India",
    "model": {
-    "id": "network",
-    "why": "UPI is a textbook network: every new user and merchant makes the system more useful for all others, pulling in still more users.",
-    "apply": "Step one, note the scale: 834 million transactions a day makes UPI the default way Indians pay. Step two, see the loop: merchants accept it because customers use it, and customers use it because merchants accept it, which is why no rival rail has caught up. Step three, draw the lesson: if you build on UPI you inherit this network's reach but not its moat, since the rails are open to every competitor equally."
+    "id": "lollapalooza",
+    "why": "Several forces, oil costs and a strong dollar, push the rupee down at the same time.",
+    "apply": "List each force separately: oil imports need more dollars, and Fed expectations strengthen the dollar. Each alone moves the rupee a little. Together they produced a 22-month dollar high and a weak rupee on the same day, which is why the combined effect is larger."
    },
-   "lesson": "money",
+   "lesson": "currency",
    "source": {
-    "name": "The Hindu Business",
-    "url": "https://www.thehindu.com/business/upi-transactions-hit-record-high-of-324-lakh-crore-in-december/article71879279.ece",
+    "name": "Economic Times Markets",
+    "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-starts-2027-on-the-defensive-slips-on-oil-and-dollar-worries/articleshow/137222567.cms",
     "date": "2027-01-01"
    }
   },
   {
-   "title": "Zapier breach exposed customer records and tokens",
-   "what": "Zapier disclosed that an unauthorized third party used an employee's account to reach Looker, its analytics tool, and abused existing permissions to query customer records and Zap configuration data between 30 March and 27 July 2026. The company said API keys and access tokens may have been compromised. The report does not say how many customers were affected.",
-   "why": "The stated cause is a stolen or misused team member's account, not a flaw in customer systems. An internal analytics tool held wide permissions, so one compromised account became a window into many customers' data. Long access windows without tighter limits made the exposure span months.",
-   "gains": "Security vendors and consultants gain, since businesses will spend more on identity controls, monitoring and audits.",
-   "loses": "Zapier loses customer trust and faces cleanup costs, and affected customers face risk from exposed credentials and configuration data.",
-   "for_you": "If you build any software business, your product is also a security product. The lesson is concrete: least privilege, short-lived tokens and alerts on unusual internal queries. An attacker using an employee's account is a pattern you can design against from day one, and it is also the kind of problem a cyber security company can sell protection against.",
-   "perspective": "The disclosure came long after the March-to-July window, so detection lag is the real failure, and the news does not say when Zapier found out. What is unknown is whether customer tokens were actually misused downstream.",
-   "question": "If one employee account in your company were compromised today, how far could an attacker get before anyone noticed?",
+   "title": "India's record 2026 IPO year, big names queued for 2027",
+   "what": "Indian companies raised a record ₹1,97,887 crore through 141 mainboard IPOs in 2026, with new capital making up nearly half of the proceeds. About ₹2 lakh crore of offerings await approval, and 2027 could feature PhonePe, Razorpay, Zepto and other large companies listing.",
+   "why": "Strong retail participation and recovering market volumes, as noted in broker commentary on exchanges and platforms, give companies a willing pool of buyers. Founders and early investors use IPOs to sell shares and raise fresh money while demand is high.",
+   "gains": "Founders and early investors gain a way to sell part of their stakes, and companies gain fresh capital to grow.",
+   "loses": "Retail buyers who pay high prices at listing can lose if the businesses later earn less than the price assumed.",
+   "for_you": "Razorpay and PhonePe listing shows fintech companies can reach the public markets in India, a possible exit path for a future founder. Studying their filings when they list is a free education in how Indian tech businesses actually make money.",
+   "perspective": "Record fundraising shows demand, not that every listing will succeed. What is unknown is whether the ₹2 lakh crore pipeline will actually list in 2027 or wait for better market conditions.",
+   "question": "If you built a profitable tech company, would you list it early to raise capital or stay private longer, and what would decide it?",
+   "region": "India",
+   "model": {
+    "id": "incentives",
+    "why": "Founders, bankers and early investors are rewarded for listing when market demand is strong, which explains the record pipeline.",
+    "apply": "First, identify who gains: founders sell stakes, bankers earn fees, early investors exit. Second, when 141 IPOs raised a record sum, everyone in that chain is incentivised to bring more deals. Third, this predicts a busy 2027 pipeline regardless of whether each business is genuinely ready, so buyers should judge each one independently."
+   },
+   "lesson": "fundraise",
+   "source": {
+    "name": "Mint Markets",
+    "url": "https://www.livemint.com/market/stock-market-news/ipo-outlook-2027-141-ipos-raised-rs-1-98-lakh-cr-in-2026-will-indias-record-run-continue-phonepe-razorpay-in-focus-11798866602005.html",
+    "date": "2027-01-02"
+   }
+  },
+  {
+   "title": "First exploit kit attacks iOS 27 via hacked websites",
+   "what": "Researchers at iVerify and Report URI found the first known exploit chain targeting iOS 27, called d0wnp0ur. Attackers use it to infect iPhone users through hacked websites running Apple's Safari browser, with no action needed from the user.",
+   "why": "Attackers chain together working exploits, including one for CVE-2026-132519, so that simply visiting a compromised site installs malicious code. Hacked websites are the delivery method because they reach many victims at once.",
+   "gains": "Attackers gain silent access to victims' devices, and security researchers and vendors gain demand for detection and patching work.",
+   "loses": "iPhone users lose security without any mistake of their own, and Apple must rush fixes to protect its reputation for safety.",
+   "for_you": "This is a live example of the market you may enter: zero-interaction browser exploits are among the most valuable attack tools, and defending against them is a real business. It also shows security products must assume the user did nothing wrong.",
+   "perspective": "The finding comes from named researchers, which makes it more credible than an anonymous claim. What is unknown is how widely d0wnp0ur has been used and which victims were targeted.",
+   "question": "If users can be hacked with zero interaction, what would you build that actually helps defenders, not just reports vulnerabilities?",
    "region": "World",
    "model": {
     "id": "inversion",
-    "why": "Inversion fits because the breach is best understood by listing what had to fail, rather than imagining what good security looks like.",
-    "apply": "Step one, list the failures in order: an employee account was compromised, the analytics tool held broad permissions, access ran for months without detection, and tokens sat exposed. Step two, invert each item into a design rule: strong identity checks, narrow internal permissions, anomaly alerts and rotating tokens. Step three, treat that list as your minimum product checklist before you write features, since each item was a real cause of real damage."
+    "why": "The exploit works by finding every way a defence can fail, which is exactly the inversion approach.",
+    "apply": "First, ask how an iPhone could be compromised without user error: via the browser rendering untrusted web content. Second, attackers found one such failure, CVE-2026-132519, and chained it with others. Third, defenders should work backwards the same way, listing each place their system trusts outside input and hardening those first."
    },
    "lesson": "problem",
    "source": {
     "name": "The Hacker News",
-    "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
-    "date": "2027-01-01"
-   }
-  },
-  {
-   "title": "Zepto raises ₹444 crore from existing backers, IPO delayed",
-   "what": "Quick-commerce firm Zepto raised ₹444 crore in a pre-IPO round led by Glade Brook, with Goodwater Capital, Avra Fund and other existing investors joining. The company has no immediate plans to revive its IPO listing.",
-   "why": "The report states the round but not the reason for delaying the IPO, so that is unclear. Raising from existing investors suggests insiders were willing to fund it privately, possibly because market conditions for a listing looked unattractive. The news does not state what those conditions were, so any link to market levels is a guess.",
-   "gains": "Zepto gains cash to keep operating without facing public-market scrutiny now, and its existing investors gain from a smaller round they can influence.",
-   "loses": "Any employee or outside buyer hoping for a near-term listing event loses that exit, and new investors stayed out, which may signal caution.",
-   "for_you": "This shows two funding paths you may face as a founder: extend private rounds from existing backers, or list on public markets. Existing investors funding again is easier but often comes with harder terms. Watch that a startup burning cash for growth, like Zepto, must eventually show profits, which is a business lesson independent of funding.",
-   "perspective": "Notably, Epiq Capital, an investor in Zepto, is raising its next fund while seeing opportunity in AI and deep tech, so private money still flows. What is unknown is Zepto's current losses and whether the IPO delay reflects valuation weakness or regulatory timing.",
-   "question": "If public markets refused your valuation, would you keep growing on private money or cut costs to become profitable and list later?",
-   "region": "India",
-   "model": {
-    "id": "owner",
-    "why": "Think like an owner fits because a share, private or public, is a claim on the cash the business can eventually produce, and this story is about choosing when to sell that claim.",
-    "apply": "Step one, separate the two claims: Zepto the business, which must eventually generate cash for owners, and Zepto the share, whose price depends on who is willing to buy today. Step two, note that management chose private money, ₹444 crore, over a public listing, meaning they judged current private offers better than the price public buyers would pay. Step three, ask the owner question the report cannot answer: when do deliveries become profitable per order, because without that, all funding rounds are only buying time."
-   },
-   "lesson": "fundraise",
-   "source": {
-    "name": "Mint Companies",
-    "url": "https://www.livemint.com/companies/zepto-raises-444-crore-from-existing-backers-in-pre-ipo-round-listing-remains-elusive-11798778770354.html",
-    "date": "2027-01-01"
+    "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+    "date": "2027-01-02"
    }
   }
  ],
@@ -122,11 +100,11 @@
    {
     "id": "nifty50",
     "name": "Nifty 50",
-    "value": 25309.9,
+    "value": 25275.5,
     "unit": "",
-    "asof": "2026-12-31",
-    "day": 0.92,
-    "week": -0.85,
+    "asof": "2027-01-01",
+    "day": -0.14,
+    "week": -0.02,
     "month": null,
     "line": [
      25562.55,
@@ -136,17 +114,18 @@
      25390.65,
      25274.85,
      25078.65,
-     25309.9
+     25309.9,
+     25275.5
     ]
    },
    {
     "id": "niftybank",
     "name": "Nifty Bank",
-    "value": 62959.55,
+    "value": 62838.0,
     "unit": "",
-    "asof": "2026-12-31",
-    "day": 0.49,
-    "week": -0.05,
+    "asof": "2027-01-01",
+    "day": -0.19,
+    "week": -0.22,
     "month": null,
     "line": [
      62906.95,
@@ -156,17 +135,18 @@
      63391.75,
      62849.75,
      62653.45,
-     62959.55
+     62959.55,
+     62838.0
     ]
    },
    {
     "id": "niftyit",
     "name": "Nifty IT",
-    "value": 32097.05,
+    "value": 31888.05,
     "unit": "",
-    "asof": "2026-12-31",
-    "day": 1.09,
-    "week": -0.79,
+    "asof": "2027-01-01",
+    "day": -0.65,
+    "week": 0.97,
     "month": null,
     "line": [
      32741.8,
@@ -176,7 +156,8 @@
      31871.55,
      31752.1,
      31749.55,
-     32097.05
+     32097.05,
+     31888.05
     ]
    },
    {
@@ -503,59 +484,70 @@
  },
  "markets": {
   "india": {
-   "summary": "The Nifty 50 rose 0.92% on December 31 to 25309.9, but was still down 0.85% over the week. The Nifty IT index rose 1.09% that day and Nifty Bank rose 0.49%. News reports say the first session of 2027 opened lower as oil prices surged sharply on Iran tensions, and the rupee fell 44 paise to 93.90 on January 1, though that is a later date than the prices shown.",
-   "difference": "Compared with earlier in the week, the last day of December showed a gain, but the week overall was negative. The main new factor reported since then is a jump in oil prices tied to possible US strikes on Iran, which pushed the rupee down and pressured shares at the start of 2027.",
+   "summary": "Indian shares slipped on the first session of 2027, with the Nifty 50 down 0.14% to 25275.5 and Nifty Bank down 0.19% as of 2027-01-01, while Nifty IT fell 0.65% on the day but was still up 0.97% for the week. The rupee weakened to 93.55 per dollar in the first session of 2027, per news, though the quoted price of 92.84 is from an earlier date (2026-12-24) and shows a 0.6% weekly rise before that. Indian government bond yields rose to a two-month high of 7.3418% for the 2036 bond.",
+   "difference": "Compared with the quiet end of 2026, the change is the renewed Iran conflict, which lifted oil prices and pushed the rupee and bonds weaker, while equity falls stayed small.",
    "drivers": [
     {
-     "cause": "Iran tensions pushing oil prices up",
-     "effect": "Higher oil raises India's import bill, weakens the rupee and can pull share prices down.",
+     "cause": "US and Israeli strikes on Iran and Iran's response raised war risk in West Asia",
+     "effect": "Higher oil prices raise India's import bill, pressuring the rupee and weighing on shares.",
      "certainty": "likely"
     },
     {
-     "cause": "Rising US Treasury yields (the interest the US government pays on 10-year loans, at 5.06% on December 30)",
-     "effect": "Higher US yields pull money away from emerging markets like India and pressure Indian bonds and shares.",
+     "cause": "Rising US Treasury yields (10-year at 5.06% as of 2026-12-30)",
+     "effect": "Higher US yields pull money toward US bonds and push Indian bond yields and borrowing costs up.",
      "certainty": "likely"
     },
     {
-     "cause": "Expectations that the RBI (India's central bank) may raise rates to 6.5% or higher in 2027",
-     "effect": "Higher Indian rates make borrowing costlier and can weigh on share and bond prices.",
+     "cause": "Analysts expect stronger earnings for exchanges and brokers, plus record IPO activity (141 IPOs raised ₹1.98 lakh crore in 2026)",
+     "effect": "This supports sentiment for financial stocks and new listings.",
+     "certainty": "possible"
+    },
+    {
+     "cause": "Banks PNB and Bank of India raised lending rates from January 1",
+     "effect": "Higher lending rates can slow loan growth and squeeze bank margins, weighing on bank stocks.",
      "certainty": "possible"
     }
    ],
    "watch": [
-    "January 2027 oil prices and any escalation around Iran and the Strait of Hormuz, which news reports link to the rupee's fall to 93.90",
-    "The rupee exchange rate after the January 1 fall to 93.90 per dollar",
-    "The planned Indian government bond auction of 360 billion rupees mentioned in bond market news"
+    "Oil prices after the weekend jump of nearly 8% in West Texas Intermediate futures ahead of Monday's reopening",
+    "The rupee, which ended the first 2027 session at 93.55 per dollar, and whether it weakens further",
+    "DMart Q3 results on January 9, 2027, and the Ambuja-ACC merger record date of January 13"
    ]
   },
   "world": {
-   "summary": "US stocks ended 2026 lower: the Nasdaq fell 0.96% on December 31 and was down 2.14% over the week, and the S&P 500 fell 0.84% on December 30. Brent oil was at 88.09 dollars on December 29, down 2.24% that day but the news reports a later 7% surge tied to Iran. The US 10-year interest rate stood at 5.06% on December 30.",
-   "difference": "Earlier in the month the story was falling oil and rising yields; the newest reported development is a 7% oil surge on fears the US may resume strikes on Iran, plus traders now expecting three US Fed rate hikes by June because of inflation risks.",
+   "summary": "US stocks fell on their last sessions of 2026: the S&P 500 dropped 0.84% on 2026-12-30 and the Nasdaq fell 0.96% on 2026-12-31, with the Nasdaq down 2.14% over the week. Brent oil fell 2.24% on 2026-12-29 to 88.09 dollars but is down 10.24% over the month, while news reports a weekend jump of nearly 8% in WTI futures after strikes on Iran. Gold rose 1.44% on 2026-12-31 and Bitcoin dropped below 50,000 dollars after a US strike on military sites in Cuba.",
+   "difference": "The difference from the prior calm is the sudden flare-up of the Iran war plus a separate US strike on Cuba, which pushed investors toward gold and away from riskier assets like tech stocks and crypto.",
    "drivers": [
     {
-     "cause": "Possible resumption of US strikes on Iran, reported with a 7% oil surge",
-     "effect": "Higher oil raises costs for companies and consumers and can push stock prices down.",
+     "cause": "US and Israeli strikes on Iran and Iran's 'Operation Manifest Triumph' response",
+     "effect": "War risk lifts oil and gold and pulls money out of stocks.",
      "certainty": "likely"
     },
     {
-     "cause": "Traders expecting three Fed rate hikes by June as inflation risks rise",
-     "effect": "Higher expected US rates raise borrowing costs and tend to lower share prices, especially technology shares.",
+     "cause": "US 10-year interest rate at 5.06%, up 0.13 over the month",
+     "effect": "Higher risk-free rates reduce the appeal of growth stocks like those on the Nasdaq.",
      "certainty": "likely"
     },
     {
-     "cause": "Concerns about AI investment returns and valuations, reported around Anthropic's falling shares",
-     "effect": "Doubts about AI profits can pull down technology-heavy indexes like the Nasdaq.",
+     "cause": "A US airstrike on military sites in Cuba, per the Bitcoin news item",
+     "effect": "Added geopolitical risk pushed Bitcoin below 50,000 dollars.",
+     "certainty": "likely"
+    },
+    {
+     "cause": "Anthropic's 74% rally and questions about AI valuations and computing costs ahead of OpenAI's IPO",
+     "effect": "Doubts about AI company valuations can weigh on tech shares.",
      "certainty": "possible"
     }
    ],
    "watch": [
-    "Whether the US resumes strikes on Iran, which news reports tie to the oil surge",
-    "US inflation data and Fed decisions, given traders expect three rate hikes by June",
-    "US corporate earnings for 2027, which analysts expect to grow 16.4%"
+    "Oil trading when markets reopen Monday after the near-8% weekend WTI jump",
+    "Whether the US 10-year rate stays above 5% and keeps pressuring stocks",
+    "Anthropic results as a valuation benchmark for AI companies and OpenAI's planned 2027 IPO"
    ]
   }
  },
  "days": [
+  "2027-01-02",
   "2027-01-01",
   "2026-12-31",
   "2026-12-30",

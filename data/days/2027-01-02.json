@@ -1,0 +1,549 @@
+{
+ "version": 1,
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T07:00+00:00",
+ "writer": "z-ai/glm-5.3-flash",
+ "headline": "US and Israel strike Iran again, oil futures jump",
+ "thread": "4 stories passed today's checks. Stories that did not pass were left out.",
+ "stories": [
+  {
+   "title": "US and Israel strike Iran again, oil futures jump",
+   "what": "The US and Israel launched fresh airstrikes on Iran over the weekend, and West Texas Intermediate oil futures rose nearly 8% before Monday's market reopening. Trump said the US used missiles, aircraft and drones. The UK has evacuated diplomats from Iran.",
+   "why": "Iran's region holds critical global energy supply routes, including shipments through the Strait of Hormuz. Strikes raise fears that oil facilities and shipping will be damaged, so traders bid oil prices up in advance of possible shortages.",
+   "gains": "Oil producers and energy exporters gain because they sell the same barrels at higher prices.",
+   "loses": "Countries that import oil, including India, pay more for energy, which raises costs across the economy.",
+   "for_you": "Energy costs feed into everything a startup pays for: cloud bills, logistics, travel. A future founder should expect higher operating costs and more volatile funding conditions while the conflict lasts.",
+   "perspective": "Markets move on expectations before facts are confirmed, so prices already include some war risk. What is unknown is whether strikes will actually disrupt Hormuz shipments or stay limited.",
+   "question": "If oil stays above $90 for months, which parts of your future business plan would you change first?",
+   "region": "World",
+   "model": {
+    "id": "supplydemand",
+    "why": "Oil prices move when buyers fear future supply will shrink faster than sellers can replace it.",
+    "apply": "First, identify the supply side: Iranian and regional production and the Hormuz shipping route. Second, the strikes make traders expect less supply, so buyers bid prices up before any barrel is actually lost. Third, watch whether actual shipments stop, because that decides if the price rise lasts."
+   },
+   "lesson": "cause",
+   "source": {
+    "name": "Economic Times Markets",
+    "url": "https://economictimes.indiatimes.com/markets/commodities/news/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices/articleshow/137241204.cms",
+    "date": "2027-01-02"
+   }
+  },
+  {
+   "title": "Rupee slips to 93.55 on oil and dollar",
+   "what": "The rupee ended the first trading session of 2027 at 93.55 per dollar, weaker than before. Oil jumped 7% after US officials met on Iran, and the dollar index hit a 22-month high. Traders said further rupee falls toward 94 could bring the Reserve Bank of India into the market.",
+   "why": "India imports much of its oil, so costlier oil means more dollars needed to pay for it. At the same time, a stronger dollar makes holding dollars more attractive, so both forces push the rupee down.",
+   "gains": "Exporters such as software firms gain because their foreign earnings convert into more rupees.",
+   "loses": "Importers and consumers lose as fuel, electronics and other imported goods cost more in rupees.",
+   "for_you": "If you build a software company selling abroad, a weaker rupee raises your rupee revenue from dollar contracts. But imported hardware, cloud credits priced in dollars and foreign travel all get costlier.",
+   "perspective": "The rupee's fall has two stated causes, oil and the dollar, and it is unclear which matters more right now. Central bank intervention near 94 could also change the path suddenly.",
+   "question": "Would you price your future product in rupees or dollars, and how would a falling rupee change that choice?",
+   "region": "India",
+   "model": {
+    "id": "lollapalooza",
+    "why": "Several forces, oil costs and a strong dollar, push the rupee down at the same time.",
+    "apply": "List each force separately: oil imports need more dollars, and Fed expectations strengthen the dollar. Each alone moves the rupee a little. Together they produced a 22-month dollar high and a weak rupee on the same day, which is why the combined effect is larger."
+   },
+   "lesson": "currency",
+   "source": {
+    "name": "Economic Times Markets",
+    "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-starts-2027-on-the-defensive-slips-on-oil-and-dollar-worries/articleshow/137222567.cms",
+    "date": "2027-01-01"
+   }
+  },
+  {
+   "title": "India's record 2026 IPO year, big names queued for 2027",
+   "what": "Indian companies raised a record ₹1,97,887 crore through 141 mainboard IPOs in 2026, with new capital making up nearly half of the proceeds. About ₹2 lakh crore of offerings await approval, and 2027 could feature PhonePe, Razorpay, Zepto and other large companies listing.",
+   "why": "Strong retail participation and recovering market volumes, as noted in broker commentary on exchanges and platforms, give companies a willing pool of buyers. Founders and early investors use IPOs to sell shares and raise fresh money while demand is high.",
+   "gains": "Founders and early investors gain a way to sell part of their stakes, and companies gain fresh capital to grow.",
+   "loses": "Retail buyers who pay high prices at listing can lose if the businesses later earn less than the price assumed.",
+   "for_you": "Razorpay and PhonePe listing shows fintech companies can reach the public markets in India, a possible exit path for a future founder. Studying their filings when they list is a free education in how Indian tech businesses actually make money.",
+   "perspective": "Record fundraising shows demand, not that every listing will succeed. What is unknown is whether the ₹2 lakh crore pipeline will actually list in 2027 or wait for better market conditions.",
+   "question": "If you built a profitable tech company, would you list it early to raise capital or stay private longer, and what would decide it?",
+   "region": "India",
+   "model": {
+    "id": "incentives",
+    "why": "Founders, bankers and early investors are rewarded for listing when market demand is strong, which explains the record pipeline.",
+    "apply": "First, identify who gains: founders sell stakes, bankers earn fees, early investors exit. Second, when 141 IPOs raised a record sum, everyone in that chain is incentivised to bring more deals. Third, this predicts a busy 2027 pipeline regardless of whether each business is genuinely ready, so buyers should judge each one independently."
+   },
+   "lesson": "fundraise",
+   "source": {
+    "name": "Mint Markets",
+    "url": "https://www.livemint.com/market/stock-market-news/ipo-outlook-2027-141-ipos-raised-rs-1-98-lakh-cr-in-2026-will-indias-record-run-continue-phonepe-razorpay-in-focus-11798866602005.html",
+    "date": "2027-01-02"
+   }
+  },
+  {
+   "title": "First exploit kit attacks iOS 27 via hacked websites",
+   "what": "Researchers at iVerify and Report URI found the first known exploit chain targeting iOS 27, called d0wnp0ur. Attackers use it to infect iPhone users through hacked websites running Apple's Safari browser, with no action needed from the user.",
+   "why": "Attackers chain together working exploits, including one for CVE-2026-132519, so that simply visiting a compromised site installs malicious code. Hacked websites are the delivery method because they reach many victims at once.",
+   "gains": "Attackers gain silent access to victims' devices, and security researchers and vendors gain demand for detection and patching work.",
+   "loses": "iPhone users lose security without any mistake of their own, and Apple must rush fixes to protect its reputation for safety.",
+   "for_you": "This is a live example of the market you may enter: zero-interaction browser exploits are among the most valuable attack tools, and defending against them is a real business. It also shows security products must assume the user did nothing wrong.",
+   "perspective": "The finding comes from named researchers, which makes it more credible than an anonymous claim. What is unknown is how widely d0wnp0ur has been used and which victims were targeted.",
+   "question": "If users can be hacked with zero interaction, what would you build that actually helps defenders, not just reports vulnerabilities?",
+   "region": "World",
+   "model": {
+    "id": "inversion",
+    "why": "The exploit works by finding every way a defence can fail, which is exactly the inversion approach.",
+    "apply": "First, ask how an iPhone could be compromised without user error: via the browser rendering untrusted web content. Second, attackers found one such failure, CVE-2026-132519, and chained it with others. Third, defenders should work backwards the same way, listing each place their system trusts outside input and hardening those first."
+   },
+   "lesson": "problem",
+   "source": {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+    "date": "2027-01-02"
+   }
+  }
+ ],
+ "prices": {
+  "india": [
+   {
+    "id": "nifty50",
+    "name": "Nifty 50",
+    "value": 25275.5,
+    "unit": "",
+    "asof": "2027-01-01",
+    "day": -0.14,
+    "week": -0.02,
+    "month": null,
+    "line": [
+     25562.55,
+     25465.2,
+     25526.0,
+     25280.4,
+     25390.65,
+     25274.85,
+     25078.65,
+     25309.9,
+     25275.5
+    ]
+   },
+   {
+    "id": "niftybank",
+    "name": "Nifty Bank",
+    "value": 62838.0,
+    "unit": "",
+    "asof": "2027-01-01",
+    "day": -0.19,
+    "week": -0.22,
+    "month": null,
+    "line": [
+     62906.95,
+     62739.0,
+     62990.5,
+     62977.1,
+     63391.75,
+     62849.75,
+     62653.45,
+     62959.55,
+     62838.0
+    ]
+   },
+   {
+    "id": "niftyit",
+    "name": "Nifty IT",
+    "value": 31888.05,
+    "unit": "",
+    "asof": "2027-01-01",
+    "day": -0.65,
+    "week": 0.97,
+    "month": null,
+    "line": [
+     32741.8,
+     32772.1,
+     32353.1,
+     31582.5,
+     31871.55,
+     31752.1,
+     31749.55,
+     32097.05,
+     31888.05
+    ]
+   },
+   {
+    "id": "inda",
+    "name": "India shares fund (US-listed)",
+    "value": 51.09,
+    "unit": "",
+    "asof": "2026-12-31",
+    "day": -0.08,
+    "week": -2.24,
+    "month": null,
+    "line": [
+     52.26,
+     51.94,
+     51.74,
+     51.54,
+     51.13,
+     51.09
+    ]
+   },
+   {
+    "id": "usdinr",
+    "name": "Rupees per dollar",
+    "value": 92.84,
+    "unit": "",
+    "asof": "2026-12-24",
+    "day": -0.01,
+    "week": 0.6,
+    "month": -0.08,
+    "line": [
+     94.04,
+     94.24,
+     93.92,
+     93.47,
+     93.47,
+     93.29,
+     92.67,
+     92.91,
+     92.91,
+     92.23,
+     92.99,
+     92.3,
+     92.5,
+     92.98,
+     92.87,
+     92.97,
+     92.73,
+     92.54,
+     92.44,
+     92.67,
+     92.33,
+     92.18,
+     91.99,
+     92.09,
+     92.29,
+     92.31,
+     92.37,
+     92.76,
+     92.85,
+     92.84
+    ]
+   },
+   {
+    "id": "infy",
+    "name": "Infosys (US-listed)",
+    "value": 11.92,
+    "unit": "",
+    "asof": "2026-12-31",
+    "day": 0.68,
+    "week": -0.42,
+    "month": null,
+    "line": [
+     11.97,
+     11.93,
+     11.82,
+     11.85,
+     11.84,
+     11.92
+    ]
+   }
+  ],
+  "world": [
+   {
+    "id": "sp500",
+    "name": "S&P 500",
+    "value": 7331.44,
+    "unit": "",
+    "asof": "2026-12-30",
+    "day": -0.84,
+    "week": 0.18,
+    "month": -0.18,
+    "line": [
+     7340.53,
+     7323.63,
+     7175.83,
+     6910.39,
+     7237.17,
+     7201.09,
+     7182.78,
+     7297.49,
+     7344.73,
+     7404.2,
+     7401.26,
+     7405.98,
+     7297.07,
+     7222.54,
+     7257.08,
+     7258.07,
+     7046.57,
+     7066.17,
+     6984.58,
+     6893.46,
+     6974.08,
+     7196.6,
+     7301.33,
+     7349.16,
+     7318.07,
+     7378.44,
+     7430.93,
+     7418.97,
+     7393.4,
+     7331.44
+    ]
+   },
+   {
+    "id": "nasdaq",
+    "name": "Nasdaq",
+    "value": 24493.17,
+    "unit": "",
+    "asof": "2026-12-31",
+    "day": -0.96,
+    "week": -2.14,
+    "month": -1.24,
+    "line": [
+     24429.88,
+     23879.2,
+     22617.73,
+     24089.56,
+     23733.54,
+     23585.8,
+     24129.5,
+     24479.21,
+     24800.05,
+     24689.01,
+     24773.02,
+     24186.78,
+     23826.04,
+     24026.1,
+     24063.38,
+     23334.34,
+     23587.96,
+     23308.75,
+     23106.43,
+     23448.5,
+     24420.18,
+     24888.18,
+     25017.28,
+     24745.98,
+     25028.96,
+     25187.15,
+     25090.63,
+     24936.33,
+     24729.82,
+     24493.17
+    ]
+   },
+   {
+    "id": "spy",
+    "name": "S&P 500 fund",
+    "value": 723.41,
+    "unit": "",
+    "asof": "2026-12-31",
+    "day": -0.85,
+    "week": -1.5,
+    "month": null,
+    "line": [
+     734.44,
+     740.23,
+     738.58,
+     736.27,
+     729.61,
+     723.41
+    ]
+   },
+   {
+    "id": "brent",
+    "name": "Brent oil, dollars",
+    "value": 88.09,
+    "unit": "",
+    "asof": "2026-12-29",
+    "day": -2.24,
+    "week": -2.54,
+    "month": -10.24,
+    "line": [
+     92.9,
+     92.94,
+     92.88,
+     95.17,
+     92.76,
+     91.2,
+     91.8,
+     96.11,
+     98.14,
+     99.91,
+     99.13,
+     98.28,
+     101.81,
+     99.52,
+     96.89,
+     95.19,
+     101.36,
+     95.7,
+     90.83,
+     84.37,
+     84.28,
+     83.33,
+     85.39,
+     92.59,
+     90.39,
+     92.01,
+     93.05,
+     90.23,
+     90.11,
+     88.09
+    ]
+   },
+   {
+    "id": "us10y",
+    "name": "US 10-year interest rate",
+    "value": 5.06,
+    "unit": "%",
+    "asof": "2026-12-30",
+    "day": -0.01,
+    "week": 0.04,
+    "month": 0.13,
+    "line": [
+     5.1,
+     5.07,
+     5.04,
+     4.92,
+     4.92,
+     4.91,
+     4.85,
+     4.94,
+     4.93,
+     5.06,
+     5.07,
+     5.08,
+     5.01,
+     5.01,
+     5.01,
+     4.92,
+     4.93,
+     4.88,
+     4.86,
+     4.84,
+     4.9,
+     4.99,
+     4.98,
+     5.02,
+     5.02,
+     5.03,
+     5.04,
+     5.04,
+     5.07,
+     5.06
+    ]
+   },
+   {
+    "id": "gld",
+    "name": "Gold fund",
+    "value": 326.88,
+    "unit": "",
+    "asof": "2026-12-31",
+    "day": 1.44,
+    "week": -1.34,
+    "month": null,
+    "line": [
+     331.31,
+     332.44,
+     329.02,
+     324.24,
+     322.23,
+     326.88
+    ]
+   },
+   {
+    "id": "panw",
+    "name": "Palo Alto Networks",
+    "value": 514.17,
+    "unit": "",
+    "asof": "2026-12-31",
+    "day": -1.67,
+    "week": 3.54,
+    "month": null,
+    "line": [
+     496.6,
+     500.95,
+     500.11,
+     507.71,
+     522.92,
+     514.17
+    ]
+   },
+   {
+    "id": "crwd",
+    "name": "CrowdStrike",
+    "value": 269.57,
+    "unit": "",
+    "asof": "2026-12-31",
+    "day": -0.93,
+    "week": 4.86,
+    "month": null,
+    "line": [
+     257.07,
+     259.64,
+     259.28,
+     263.13,
+     272.1,
+     269.57
+    ]
+   }
+  ]
+ },
+ "markets": {
+  "india": {
+   "summary": "Indian shares slipped on the first session of 2027, with the Nifty 50 down 0.14% to 25275.5 and Nifty Bank down 0.19% as of 2027-01-01, while Nifty IT fell 0.65% on the day but was still up 0.97% for the week. The rupee weakened to 93.55 per dollar in the first session of 2027, per news, though the quoted price of 92.84 is from an earlier date (2026-12-24) and shows a 0.6% weekly rise before that. Indian government bond yields rose to a two-month high of 7.3418% for the 2036 bond.",
+   "difference": "Compared with the quiet end of 2026, the change is the renewed Iran conflict, which lifted oil prices and pushed the rupee and bonds weaker, while equity falls stayed small.",
+   "drivers": [
+    {
+     "cause": "US and Israeli strikes on Iran and Iran's response raised war risk in West Asia",
+     "effect": "Higher oil prices raise India's import bill, pressuring the rupee and weighing on shares.",
+     "certainty": "likely"
+    },
+    {
+     "cause": "Rising US Treasury yields (10-year at 5.06% as of 2026-12-30)",
+     "effect": "Higher US yields pull money toward US bonds and push Indian bond yields and borrowing costs up.",
+     "certainty": "likely"
+    },
+    {
+     "cause": "Analysts expect stronger earnings for exchanges and brokers, plus record IPO activity (141 IPOs raised ₹1.98 lakh crore in 2026)",
+     "effect": "This supports sentiment for financial stocks and new listings.",
+     "certainty": "possible"
+    },
+    {
+     "cause": "Banks PNB and Bank of India raised lending rates from January 1",
+     "effect": "Higher lending rates can slow loan growth and squeeze bank margins, weighing on bank stocks.",
+     "certainty": "possible"
+    }
+   ],
+   "watch": [
+    "Oil prices after the weekend jump of nearly 8% in West Texas Intermediate futures ahead of Monday's reopening",
+    "The rupee, which ended the first 2027 session at 93.55 per dollar, and whether it weakens further",
+    "DMart Q3 results on January 9, 2027, and the Ambuja-ACC merger record date of January 13"
+   ]
+  },
+  "world": {
+   "summary": "US stocks fell on their last sessions of 2026: the S&P 500 dropped 0.84% on 2026-12-30 and the Nasdaq fell 0.96% on 2026-12-31, with the Nasdaq down 2.14% over the week. Brent oil fell 2.24% on 2026-12-29 to 88.09 dollars but is down 10.24% over the month, while news reports a weekend jump of nearly 8% in WTI futures after strikes on Iran. Gold rose 1.44% on 2026-12-31 and Bitcoin dropped below 50,000 dollars after a US strike on military sites in Cuba.",
+   "difference": "The difference from the prior calm is the sudden flare-up of the Iran war plus a separate US strike on Cuba, which pushed investors toward gold and away from riskier assets like tech stocks and crypto.",
+   "drivers": [
+    {
+     "cause": "US and Israeli strikes on Iran and Iran's 'Operation Manifest Triumph' response",
+     "effect": "War risk lifts oil and gold and pulls money out of stocks.",
+     "certainty": "likely"
+    },
+    {
+     "cause": "US 10-year interest rate at 5.06%, up 0.13 over the month",
+     "effect": "Higher risk-free rates reduce the appeal of growth stocks like those on the Nasdaq.",
+     "certainty": "likely"
+    },
+    {
+     "cause": "A US airstrike on military sites in Cuba, per the Bitcoin news item",
+     "effect": "Added geopolitical risk pushed Bitcoin below 50,000 dollars.",
+     "certainty": "likely"
+    },
+    {
+     "cause": "Anthropic's 74% rally and questions about AI valuations and computing costs ahead of OpenAI's IPO",
+     "effect": "Doubts about AI company valuations can weigh on tech shares.",
+     "certainty": "possible"
+    }
+   ],
+   "watch": [
+    "Oil trading when markets reopen Monday after the near-8% weekend WTI jump",
+    "Whether the US 10-year rate stays above 5% and keeps pressuring stocks",
+    "Anthropic results as a valuation benchmark for AI companies and OpenAI's planned 2027 IPO"
+   ]
+  }
+ }
+}
